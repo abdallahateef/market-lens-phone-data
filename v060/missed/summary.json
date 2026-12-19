@@ -1,0 +1,2463 @@
+{
+ "id": "MISS-1",
+ "generatedAt": "2026-12-10T22:37:33.233Z",
+ "label": "past, not odds",
+ "window": "validation (reused) + H-C spent (training)",
+ "thresholds": {
+  "profitATR": 3,
+  "stopATR": 1,
+  "lateATR": 1.5,
+  "classWindowBars": 2,
+  "shrinkK": 180,
+  "minN": 30,
+  "horizon": {
+   "15m": 48,
+   "4h": 30
+  }
+ },
+ "counts": {
+  "15m": {
+   "labelled": 350415,
+   "opp": 80875,
+   "kept": 5272,
+   "assets": 5,
+   "bars": 352265
+  },
+  "4h": {
+   "labelled": 169235,
+   "opp": 36915,
+   "kept": 3303,
+   "assets": 33,
+   "bars": 443230
+  }
+ },
+ "classification": [
+  {
+   "tf": "15m",
+   "engine": "RP",
+   "n": 5272,
+   "caught": 3,
+   "blocked": 0,
+   "late": 72,
+   "notSeen": 5197,
+   "notSeenNearMiss": 39,
+   "notSeenDifferentPattern": 5158,
+   "share": {
+    "caught": 0.0006,
+    "blocked": 0,
+    "late": 0.0137,
+    "notSeen": 0.9858
+   }
+  },
+  {
+   "tf": "15m",
+   "engine": "H-PB1",
+   "n": 5272,
+   "caught": 168,
+   "blocked": 637,
+   "late": 1703,
+   "notSeen": 2764,
+   "notSeenNearMiss": 764,
+   "notSeenDifferentPattern": 2000,
+   "share": {
+    "caught": 0.0319,
+    "blocked": 0.1208,
+    "late": 0.323,
+    "notSeen": 0.5243
+   }
+  },
+  {
+   "tf": "15m",
+   "engine": "squeeze",
+   "n": 5272,
+   "caught": 143,
+   "blocked": 21,
+   "late": 2053,
+   "notSeen": 3055,
+   "notSeenNearMiss": 892,
+   "notSeenDifferentPattern": 2163,
+   "share": {
+    "caught": 0.0271,
+    "blocked": 0.004,
+    "late": 0.3894,
+    "notSeen": 0.5795
+   }
+  },
+  {
+   "tf": "15m",
+   "engine": "breakout",
+   "n": 5272,
+   "caught": 37,
+   "blocked": 111,
+   "late": 2719,
+   "notSeen": 2405,
+   "notSeenNearMiss": 1015,
+   "notSeenDifferentPattern": 1390,
+   "share": {
+    "caught": 0.007,
+    "blocked": 0.0211,
+    "late": 0.5157,
+    "notSeen": 0.4562
+   }
+  },
+  {
+   "tf": "4h",
+   "engine": "RP",
+   "n": 3303,
+   "caught": 29,
+   "blocked": 0,
+   "late": 393,
+   "notSeen": 2881,
+   "notSeenNearMiss": 263,
+   "notSeenDifferentPattern": 2618,
+   "share": {
+    "caught": 0.0088,
+    "blocked": 0,
+    "late": 0.119,
+    "notSeen": 0.8722
+   }
+  },
+  {
+   "tf": "4h",
+   "engine": "H-PB1",
+   "n": 3303,
+   "caught": 104,
+   "blocked": 297,
+   "late": 780,
+   "notSeen": 2122,
+   "notSeenNearMiss": 325,
+   "notSeenDifferentPattern": 1797,
+   "share": {
+    "caught": 0.0315,
+    "blocked": 0.0899,
+    "late": 0.2361,
+    "notSeen": 0.6424
+   }
+  },
+  {
+   "tf": "4h",
+   "engine": "H-VT1",
+   "n": 3303,
+   "caught": 154,
+   "blocked": 16,
+   "late": 1029,
+   "notSeen": 2104,
+   "notSeenNearMiss": 429,
+   "notSeenDifferentPattern": 1675,
+   "share": {
+    "caught": 0.0466,
+    "blocked": 0.0048,
+    "late": 0.3115,
+    "notSeen": 0.637
+   }
+  },
+  {
+   "tf": "4h",
+   "engine": "squeeze",
+   "n": 3303,
+   "caught": 112,
+   "blocked": 16,
+   "late": 1052,
+   "notSeen": 2123,
+   "notSeenNearMiss": 424,
+   "notSeenDifferentPattern": 1699,
+   "share": {
+    "caught": 0.0339,
+    "blocked": 0.0048,
+    "late": 0.3185,
+    "notSeen": 0.6427
+   }
+  },
+  {
+   "tf": "4h",
+   "engine": "breakout",
+   "n": 3303,
+   "caught": 32,
+   "blocked": 101,
+   "late": 1192,
+   "notSeen": 1978,
+   "notSeenNearMiss": 484,
+   "notSeenDifferentPattern": 1494,
+   "share": {
+    "caught": 0.0097,
+    "blocked": 0.0306,
+    "late": 0.3609,
+    "notSeen": 0.5988
+   }
+  }
+ ],
+ "engineScope": {
+  "15m": [
+   "RP",
+   "H-PB1",
+   "squeeze",
+   "breakout"
+  ],
+  "4h": [
+   "RP",
+   "H-PB1",
+   "H-VT1",
+   "squeeze",
+   "breakout"
+  ]
+ },
+ "notClassified": [
+  "trend_ride (the registered 1d detector returns null on 15m and 4h; the 15m/4h trend ride display variant is forward only and not part of this batch)",
+  "H-VT1 on 15m (its detector returns null on 15m)",
+  "structure (no detector in DETECTORS)",
+  "Universal selector (no detector in DETECTORS)"
+ ],
+ "reasons": {
+  "15m": {
+   "RP": [
+    {
+     "tag": "not_seen:different_pattern",
+     "n": 5158,
+     "share": 0.9784
+    },
+    {
+     "tag": "late",
+     "n": 72,
+     "share": 0.0137
+    },
+    {
+     "tag": "not_seen:near_miss",
+     "n": 39,
+     "share": 0.0074
+    }
+   ],
+   "H-PB1": [
+    {
+     "tag": "not_seen:different_pattern",
+     "n": 2000,
+     "share": 0.3794
+    },
+    {
+     "tag": "late",
+     "n": 1703,
+     "share": 0.323
+    },
+    {
+     "tag": "not_seen:near_miss",
+     "n": 764,
+     "share": 0.1449
+    }
+   ],
+   "squeeze": [
+    {
+     "tag": "not_seen:different_pattern",
+     "n": 2163,
+     "share": 0.4103
+    },
+    {
+     "tag": "late",
+     "n": 2053,
+     "share": 0.3894
+    },
+    {
+     "tag": "not_seen:near_miss",
+     "n": 892,
+     "share": 0.1692
+    }
+   ],
+   "breakout": [
+    {
+     "tag": "late",
+     "n": 2719,
+     "share": 0.5157
+    },
+    {
+     "tag": "not_seen:different_pattern",
+     "n": 1390,
+     "share": 0.2637
+    },
+    {
+     "tag": "not_seen:near_miss",
+     "n": 1015,
+     "share": 0.1925
+    }
+   ]
+  },
+  "4h": {
+   "RP": [
+    {
+     "tag": "not_seen:different_pattern",
+     "n": 2618,
+     "share": 0.7926
+    },
+    {
+     "tag": "late",
+     "n": 393,
+     "share": 0.119
+    },
+    {
+     "tag": "not_seen:near_miss",
+     "n": 263,
+     "share": 0.0796
+    }
+   ],
+   "H-PB1": [
+    {
+     "tag": "not_seen:different_pattern",
+     "n": 1797,
+     "share": 0.5441
+    },
+    {
+     "tag": "late",
+     "n": 780,
+     "share": 0.2361
+    },
+    {
+     "tag": "not_seen:near_miss",
+     "n": 325,
+     "share": 0.0984
+    }
+   ],
+   "H-VT1": [
+    {
+     "tag": "not_seen:different_pattern",
+     "n": 1675,
+     "share": 0.5071
+    },
+    {
+     "tag": "late",
+     "n": 1029,
+     "share": 0.3115
+    },
+    {
+     "tag": "not_seen:near_miss",
+     "n": 429,
+     "share": 0.1299
+    }
+   ],
+   "squeeze": [
+    {
+     "tag": "not_seen:different_pattern",
+     "n": 1699,
+     "share": 0.5144
+    },
+    {
+     "tag": "late",
+     "n": 1052,
+     "share": 0.3185
+    },
+    {
+     "tag": "not_seen:near_miss",
+     "n": 424,
+     "share": 0.1284
+    }
+   ],
+   "breakout": [
+    {
+     "tag": "not_seen:different_pattern",
+     "n": 1494,
+     "share": 0.4523
+    },
+    {
+     "tag": "late",
+     "n": 1192,
+     "share": 0.3609
+    },
+    {
+     "tag": "not_seen:near_miss",
+     "n": 484,
+     "share": 0.1465
+    }
+   ]
+  }
+ },
+ "precision": [
+  {
+   "tf": "15m",
+   "engine": "RP",
+   "n": 75,
+   "hits": 21,
+   "hitRate": 0.28,
+   "baseRate": 0.2308
+  },
+  {
+   "tf": "15m",
+   "engine": "H-PB1",
+   "n": 2755,
+   "hits": 911,
+   "hitRate": 0.3307,
+   "baseRate": 0.2308
+  },
+  {
+   "tf": "15m",
+   "engine": "squeeze",
+   "n": 2610,
+   "hits": 636,
+   "hitRate": 0.2437,
+   "baseRate": 0.2308
+  },
+  {
+   "tf": "15m",
+   "engine": "breakout",
+   "n": 1219,
+   "hits": 407,
+   "hitRate": 0.3339,
+   "baseRate": 0.2308
+  },
+  {
+   "tf": "4h",
+   "engine": "RP",
+   "n": 544,
+   "hits": 117,
+   "hitRate": 0.2151,
+   "baseRate": 0.2181
+  },
+  {
+   "tf": "4h",
+   "engine": "H-PB1",
+   "n": 1108,
+   "hits": 369,
+   "hitRate": 0.333,
+   "baseRate": 0.2181
+  },
+  {
+   "tf": "4h",
+   "engine": "H-VT1",
+   "n": 1402,
+   "hits": 369,
+   "hitRate": 0.2632,
+   "baseRate": 0.2181
+  },
+  {
+   "tf": "4h",
+   "engine": "squeeze",
+   "n": 1316,
+   "hits": 371,
+   "hitRate": 0.2819,
+   "baseRate": 0.2181
+  },
+  {
+   "tf": "4h",
+   "engine": "breakout",
+   "n": 489,
+   "hits": 188,
+   "hitRate": 0.3845,
+   "baseRate": 0.2181
+  }
+ ],
+ "relax": [
+  {
+   "tf": "15m",
+   "engine": "RP",
+   "gate": "no_chase",
+   "regime": "all",
+   "nB": 150,
+   "nA": 0,
+   "meanB": 0.2833521722978439,
+   "delta": null,
+   "ci": null,
+   "weeks": 0,
+   "extraLosers": 0,
+   "catches": 0
+  },
+  {
+   "tf": "15m",
+   "engine": "RP",
+   "gate": "no_chase",
+   "regime": "trend",
+   "nB": 2,
+   "nA": 0,
+   "meanB": 2.999722581838328,
+   "delta": null,
+   "ci": null,
+   "weeks": 0,
+   "extraLosers": 0,
+   "catches": 0
+  },
+  {
+   "tf": "15m",
+   "engine": "RP",
+   "gate": "no_chase",
+   "regime": "range",
+   "nB": 148,
+   "nA": 0,
+   "meanB": 0.2466444640608102,
+   "delta": null,
+   "ci": null,
+   "weeks": 0,
+   "extraLosers": 0,
+   "catches": 0
+  },
+  {
+   "tf": "15m",
+   "engine": "RP",
+   "gate": "no_chase",
+   "regime": "unknown",
+   "nB": 0,
+   "nA": 0,
+   "meanB": null,
+   "delta": null,
+   "ci": null,
+   "weeks": 0,
+   "extraLosers": 0,
+   "catches": 0
+  },
+  {
+   "tf": "15m",
+   "engine": "RP",
+   "gate": "trigger_not_confirmed",
+   "regime": "all",
+   "nB": 150,
+   "nA": 0,
+   "meanB": 0.2833521722978439,
+   "delta": null,
+   "ci": null,
+   "weeks": 0,
+   "extraLosers": 0,
+   "catches": 0
+  },
+  {
+   "tf": "15m",
+   "engine": "RP",
+   "gate": "trigger_not_confirmed",
+   "regime": "trend",
+   "nB": 2,
+   "nA": 0,
+   "meanB": 2.999722581838328,
+   "delta": null,
+   "ci": null,
+   "weeks": 0,
+   "extraLosers": 0,
+   "catches": 0
+  },
+  {
+   "tf": "15m",
+   "engine": "RP",
+   "gate": "trigger_not_confirmed",
+   "regime": "range",
+   "nB": 148,
+   "nA": 0,
+   "meanB": 0.2466444640608102,
+   "delta": null,
+   "ci": null,
+   "weeks": 0,
+   "extraLosers": 0,
+   "catches": 0
+  },
+  {
+   "tf": "15m",
+   "engine": "RP",
+   "gate": "trigger_not_confirmed",
+   "regime": "unknown",
+   "nB": 0,
+   "nA": 0,
+   "meanB": null,
+   "delta": null,
+   "ci": null,
+   "weeks": 0,
+   "extraLosers": 0,
+   "catches": 0
+  },
+  {
+   "tf": "15m",
+   "engine": "RP",
+   "gate": "in_position",
+   "regime": "all",
+   "nB": 150,
+   "nA": 1,
+   "meanB": 0.2834,
+   "delta": 0.0015,
+   "ci": [
+    -0.0005,
+    0.0059
+   ],
+   "weeks": 50,
+   "extraLosers": 0,
+   "catches": 0
+  },
+  {
+   "tf": "15m",
+   "engine": "RP",
+   "gate": "in_position",
+   "regime": "trend",
+   "nB": 2,
+   "nA": 0,
+   "meanB": 2.999722581838328,
+   "delta": null,
+   "ci": null,
+   "weeks": 0,
+   "extraLosers": 0,
+   "catches": 0
+  },
+  {
+   "tf": "15m",
+   "engine": "RP",
+   "gate": "in_position",
+   "regime": "range",
+   "nB": 148,
+   "nA": 1,
+   "meanB": 0.2466,
+   "delta": 0.0017,
+   "ci": [
+    0,
+    0.0064
+   ],
+   "weeks": 50,
+   "extraLosers": 0,
+   "catches": 0
+  },
+  {
+   "tf": "15m",
+   "engine": "RP",
+   "gate": "in_position",
+   "regime": "unknown",
+   "nB": 0,
+   "nA": 0,
+   "meanB": null,
+   "delta": null,
+   "ci": null,
+   "weeks": 0,
+   "extraLosers": 0,
+   "catches": 0
+  },
+  {
+   "tf": "15m",
+   "engine": "H-PB1",
+   "gate": "no_chase",
+   "regime": "all",
+   "nB": 2755,
+   "nA": 1259,
+   "meanB": 0.0086,
+   "delta": -0.0003,
+   "ci": [
+    -0.0231,
+    0.0207
+   ],
+   "weeks": 103,
+   "extraLosers": 660,
+   "catches": 538
+  },
+  {
+   "tf": "15m",
+   "engine": "H-PB1",
+   "gate": "no_chase",
+   "regime": "trend",
+   "nB": 250,
+   "nA": 126,
+   "meanB": -0.0937,
+   "delta": 0.0282,
+   "ci": [
+    -0.0418,
+    0.0995
+   ],
+   "weeks": 96,
+   "extraLosers": 63,
+   "catches": 57
+  },
+  {
+   "tf": "15m",
+   "engine": "H-PB1",
+   "gate": "no_chase",
+   "regime": "range",
+   "nB": 2505,
+   "nA": 1133,
+   "meanB": 0.0188,
+   "delta": -0.0028,
+   "ci": [
+    -0.0271,
+    0.0202
+   ],
+   "weeks": 103,
+   "extraLosers": 597,
+   "catches": 481
+  },
+  {
+   "tf": "15m",
+   "engine": "H-PB1",
+   "gate": "no_chase",
+   "regime": "unknown",
+   "nB": 0,
+   "nA": 0,
+   "meanB": null,
+   "delta": null,
+   "ci": null,
+   "weeks": 0,
+   "extraLosers": 0,
+   "catches": 0
+  },
+  {
+   "tf": "15m",
+   "engine": "H-PB1",
+   "gate": "trigger_not_confirmed",
+   "regime": "all",
+   "nB": 2755,
+   "nA": 3675,
+   "meanB": 0.0086,
+   "delta": -0.2214,
+   "ci": [
+    -0.2588,
+    -0.1822
+   ],
+   "weeks": 104,
+   "extraLosers": 2908,
+   "catches": 299
+  },
+  {
+   "tf": "15m",
+   "engine": "H-PB1",
+   "gate": "trigger_not_confirmed",
+   "regime": "trend",
+   "nB": 250,
+   "nA": 293,
+   "meanB": -0.0937,
+   "delta": -0.1945,
+   "ci": [
+    -0.342,
+    -0.0695
+   ],
+   "weeks": 99,
+   "extraLosers": 241,
+   "catches": 21
+  },
+  {
+   "tf": "15m",
+   "engine": "H-PB1",
+   "gate": "trigger_not_confirmed",
+   "regime": "range",
+   "nB": 2505,
+   "nA": 3382,
+   "meanB": 0.0188,
+   "delta": -0.2247,
+   "ci": [
+    -0.2661,
+    -0.184
+   ],
+   "weeks": 104,
+   "extraLosers": 2667,
+   "catches": 278
+  },
+  {
+   "tf": "15m",
+   "engine": "H-PB1",
+   "gate": "trigger_not_confirmed",
+   "regime": "unknown",
+   "nB": 0,
+   "nA": 0,
+   "meanB": null,
+   "delta": null,
+   "ci": null,
+   "weeks": 0,
+   "extraLosers": 0,
+   "catches": 0
+  },
+  {
+   "tf": "15m",
+   "engine": "H-PB1",
+   "gate": "in_position",
+   "regime": "all",
+   "nB": 2755,
+   "nA": 4889,
+   "meanB": 0.0086,
+   "delta": 0.0087,
+   "ci": [
+    -0.0302,
+    0.049
+   ],
+   "weeks": 103,
+   "extraLosers": 2920,
+   "catches": 1643
+  },
+  {
+   "tf": "15m",
+   "engine": "H-PB1",
+   "gate": "in_position",
+   "regime": "trend",
+   "nB": 250,
+   "nA": 307,
+   "meanB": -0.0937,
+   "delta": -0.0018,
+   "ci": [
+    -0.1399,
+    0.1367
+   ],
+   "weeks": 92,
+   "extraLosers": 200,
+   "catches": 92
+  },
+  {
+   "tf": "15m",
+   "engine": "H-PB1",
+   "gate": "in_position",
+   "regime": "range",
+   "nB": 2505,
+   "nA": 4582,
+   "meanB": 0.0188,
+   "delta": 0.0073,
+   "ci": [
+    -0.033,
+    0.0462
+   ],
+   "weeks": 103,
+   "extraLosers": 2720,
+   "catches": 1551
+  },
+  {
+   "tf": "15m",
+   "engine": "H-PB1",
+   "gate": "in_position",
+   "regime": "unknown",
+   "nB": 0,
+   "nA": 0,
+   "meanB": null,
+   "delta": null,
+   "ci": null,
+   "weeks": 0,
+   "extraLosers": 0,
+   "catches": 0
+  },
+  {
+   "tf": "15m",
+   "engine": "squeeze",
+   "gate": "no_chase",
+   "regime": "all",
+   "nB": 2610,
+   "nA": 0,
+   "meanB": -0.019424441441696118,
+   "delta": null,
+   "ci": null,
+   "weeks": 0,
+   "extraLosers": 0,
+   "catches": 0
+  },
+  {
+   "tf": "15m",
+   "engine": "squeeze",
+   "gate": "no_chase",
+   "regime": "trend",
+   "nB": 899,
+   "nA": 0,
+   "meanB": 0.03443132953458353,
+   "delta": null,
+   "ci": null,
+   "weeks": 0,
+   "extraLosers": 0,
+   "catches": 0
+  },
+  {
+   "tf": "15m",
+   "engine": "squeeze",
+   "gate": "no_chase",
+   "regime": "range",
+   "nB": 1711,
+   "nA": 0,
+   "meanB": -0.04772154144618205,
+   "delta": null,
+   "ci": null,
+   "weeks": 0,
+   "extraLosers": 0,
+   "catches": 0
+  },
+  {
+   "tf": "15m",
+   "engine": "squeeze",
+   "gate": "no_chase",
+   "regime": "unknown",
+   "nB": 0,
+   "nA": 0,
+   "meanB": null,
+   "delta": null,
+   "ci": null,
+   "weeks": 0,
+   "extraLosers": 0,
+   "catches": 0
+  },
+  {
+   "tf": "15m",
+   "engine": "squeeze",
+   "gate": "trigger_not_confirmed",
+   "regime": "all",
+   "nB": 2610,
+   "nA": 0,
+   "meanB": -0.019424441441696118,
+   "delta": null,
+   "ci": null,
+   "weeks": 0,
+   "extraLosers": 0,
+   "catches": 0
+  },
+  {
+   "tf": "15m",
+   "engine": "squeeze",
+   "gate": "trigger_not_confirmed",
+   "regime": "trend",
+   "nB": 899,
+   "nA": 0,
+   "meanB": 0.03443132953458353,
+   "delta": null,
+   "ci": null,
+   "weeks": 0,
+   "extraLosers": 0,
+   "catches": 0
+  },
+  {
+   "tf": "15m",
+   "engine": "squeeze",
+   "gate": "trigger_not_confirmed",
+   "regime": "range",
+   "nB": 1711,
+   "nA": 0,
+   "meanB": -0.04772154144618205,
+   "delta": null,
+   "ci": null,
+   "weeks": 0,
+   "extraLosers": 0,
+   "catches": 0
+  },
+  {
+   "tf": "15m",
+   "engine": "squeeze",
+   "gate": "trigger_not_confirmed",
+   "regime": "unknown",
+   "nB": 0,
+   "nA": 0,
+   "meanB": null,
+   "delta": null,
+   "ci": null,
+   "weeks": 0,
+   "extraLosers": 0,
+   "catches": 0
+  },
+  {
+   "tf": "15m",
+   "engine": "squeeze",
+   "gate": "in_position",
+   "regime": "all",
+   "nB": 2610,
+   "nA": 1408,
+   "meanB": -0.0194,
+   "delta": -0.0174,
+   "ci": [
+    -0.0497,
+    0.0147
+   ],
+   "weeks": 105,
+   "extraLosers": 959,
+   "catches": 316
+  },
+  {
+   "tf": "15m",
+   "engine": "squeeze",
+   "gate": "in_position",
+   "regime": "trend",
+   "nB": 899,
+   "nA": 939,
+   "meanB": 0.0344,
+   "delta": -0.064,
+   "ci": [
+    -0.1337,
+    0.0023
+   ],
+   "weeks": 105,
+   "extraLosers": 645,
+   "catches": 205
+  },
+  {
+   "tf": "15m",
+   "engine": "squeeze",
+   "gate": "in_position",
+   "regime": "range",
+   "nB": 1711,
+   "nA": 469,
+   "meanB": -0.0477,
+   "delta": 0.0048,
+   "ci": [
+    -0.0259,
+    0.0356
+   ],
+   "weeks": 105,
+   "extraLosers": 314,
+   "catches": 111
+  },
+  {
+   "tf": "15m",
+   "engine": "squeeze",
+   "gate": "in_position",
+   "regime": "unknown",
+   "nB": 0,
+   "nA": 0,
+   "meanB": null,
+   "delta": null,
+   "ci": null,
+   "weeks": 0,
+   "extraLosers": 0,
+   "catches": 0
+  },
+  {
+   "tf": "15m",
+   "engine": "breakout",
+   "gate": "no_chase",
+   "regime": "all",
+   "nB": 1219,
+   "nA": 440,
+   "meanB": -0.0105,
+   "delta": -0.008,
+   "ci": [
+    -0.0417,
+    0.021
+   ],
+   "weeks": 104,
+   "extraLosers": 226,
+   "catches": 194
+  },
+  {
+   "tf": "15m",
+   "engine": "breakout",
+   "gate": "no_chase",
+   "regime": "trend",
+   "nB": 506,
+   "nA": 219,
+   "meanB": -0.0733,
+   "delta": 0.0056,
+   "ci": [
+    -0.0491,
+    0.0651
+   ],
+   "weeks": 103,
+   "extraLosers": 114,
+   "catches": 96
+  },
+  {
+   "tf": "15m",
+   "engine": "breakout",
+   "gate": "no_chase",
+   "regime": "range",
+   "nB": 713,
+   "nA": 221,
+   "meanB": 0.0341,
+   "delta": -0.0143,
+   "ci": [
+    -0.0492,
+    0.0233
+   ],
+   "weeks": 104,
+   "extraLosers": 112,
+   "catches": 98
+  },
+  {
+   "tf": "15m",
+   "engine": "breakout",
+   "gate": "no_chase",
+   "regime": "unknown",
+   "nB": 0,
+   "nA": 0,
+   "meanB": null,
+   "delta": null,
+   "ci": null,
+   "weeks": 0,
+   "extraLosers": 0,
+   "catches": 0
+  },
+  {
+   "tf": "15m",
+   "engine": "breakout",
+   "gate": "trigger_not_confirmed",
+   "regime": "all",
+   "nB": 1219,
+   "nA": 1508,
+   "meanB": -0.0105,
+   "delta": -0.2202,
+   "ci": [
+    -0.2789,
+    -0.169
+   ],
+   "weeks": 104,
+   "extraLosers": 1274,
+   "catches": 162
+  },
+  {
+   "tf": "15m",
+   "engine": "breakout",
+   "gate": "trigger_not_confirmed",
+   "regime": "trend",
+   "nB": 506,
+   "nA": 695,
+   "meanB": -0.0733,
+   "delta": -0.1946,
+   "ci": [
+    -0.2776,
+    -0.1078
+   ],
+   "weeks": 103,
+   "extraLosers": 581,
+   "catches": 72
+  },
+  {
+   "tf": "15m",
+   "engine": "breakout",
+   "gate": "trigger_not_confirmed",
+   "regime": "range",
+   "nB": 713,
+   "nA": 813,
+   "meanB": 0.0341,
+   "delta": -0.2356,
+   "ci": [
+    -0.3095,
+    -0.1641
+   ],
+   "weeks": 104,
+   "extraLosers": 693,
+   "catches": 90
+  },
+  {
+   "tf": "15m",
+   "engine": "breakout",
+   "gate": "trigger_not_confirmed",
+   "regime": "unknown",
+   "nB": 0,
+   "nA": 0,
+   "meanB": null,
+   "delta": null,
+   "ci": null,
+   "weeks": 0,
+   "extraLosers": 0,
+   "catches": 0
+  },
+  {
+   "tf": "15m",
+   "engine": "breakout",
+   "gate": "in_position",
+   "regime": "all",
+   "nB": 1219,
+   "nA": 195,
+   "meanB": -0.0105,
+   "delta": 0.0029,
+   "ci": [
+    -0.0219,
+    0.0278
+   ],
+   "weeks": 104,
+   "extraLosers": 115,
+   "catches": 68
+  },
+  {
+   "tf": "15m",
+   "engine": "breakout",
+   "gate": "in_position",
+   "regime": "trend",
+   "nB": 506,
+   "nA": 127,
+   "meanB": -0.0733,
+   "delta": 0.024,
+   "ci": [
+    -0.0254,
+    0.0768
+   ],
+   "weeks": 103,
+   "extraLosers": 73,
+   "catches": 48
+  },
+  {
+   "tf": "15m",
+   "engine": "breakout",
+   "gate": "in_position",
+   "regime": "range",
+   "nB": 713,
+   "nA": 68,
+   "meanB": 0.0341,
+   "delta": -0.0079,
+   "ci": [
+    -0.0379,
+    0.0187
+   ],
+   "weeks": 104,
+   "extraLosers": 42,
+   "catches": 20
+  },
+  {
+   "tf": "15m",
+   "engine": "breakout",
+   "gate": "in_position",
+   "regime": "unknown",
+   "nB": 0,
+   "nA": 0,
+   "meanB": null,
+   "delta": null,
+   "ci": null,
+   "weeks": 0,
+   "extraLosers": 0,
+   "catches": 0
+  },
+  {
+   "tf": "4h",
+   "engine": "RP",
+   "gate": "no_chase",
+   "regime": "all",
+   "nB": 1088,
+   "nA": 0,
+   "meanB": -0.03360480588397299,
+   "delta": null,
+   "ci": null,
+   "weeks": 0,
+   "extraLosers": 0,
+   "catches": 0
+  },
+  {
+   "tf": "4h",
+   "engine": "RP",
+   "gate": "no_chase",
+   "regime": "trend",
+   "nB": 48,
+   "nA": 0,
+   "meanB": 0.10382010977706851,
+   "delta": null,
+   "ci": null,
+   "weeks": 0,
+   "extraLosers": 0,
+   "catches": 0
+  },
+  {
+   "tf": "4h",
+   "engine": "RP",
+   "gate": "no_chase",
+   "regime": "range",
+   "nB": 1040,
+   "nA": 0,
+   "meanB": -0.03994749429909797,
+   "delta": null,
+   "ci": null,
+   "weeks": 0,
+   "extraLosers": 0,
+   "catches": 0
+  },
+  {
+   "tf": "4h",
+   "engine": "RP",
+   "gate": "no_chase",
+   "regime": "unknown",
+   "nB": 0,
+   "nA": 0,
+   "meanB": null,
+   "delta": null,
+   "ci": null,
+   "weeks": 0,
+   "extraLosers": 0,
+   "catches": 0
+  },
+  {
+   "tf": "4h",
+   "engine": "RP",
+   "gate": "trigger_not_confirmed",
+   "regime": "all",
+   "nB": 1088,
+   "nA": 0,
+   "meanB": -0.03360480588397299,
+   "delta": null,
+   "ci": null,
+   "weeks": 0,
+   "extraLosers": 0,
+   "catches": 0
+  },
+  {
+   "tf": "4h",
+   "engine": "RP",
+   "gate": "trigger_not_confirmed",
+   "regime": "trend",
+   "nB": 48,
+   "nA": 0,
+   "meanB": 0.10382010977706851,
+   "delta": null,
+   "ci": null,
+   "weeks": 0,
+   "extraLosers": 0,
+   "catches": 0
+  },
+  {
+   "tf": "4h",
+   "engine": "RP",
+   "gate": "trigger_not_confirmed",
+   "regime": "range",
+   "nB": 1040,
+   "nA": 0,
+   "meanB": -0.03994749429909797,
+   "delta": null,
+   "ci": null,
+   "weeks": 0,
+   "extraLosers": 0,
+   "catches": 0
+  },
+  {
+   "tf": "4h",
+   "engine": "RP",
+   "gate": "trigger_not_confirmed",
+   "regime": "unknown",
+   "nB": 0,
+   "nA": 0,
+   "meanB": null,
+   "delta": null,
+   "ci": null,
+   "weeks": 0,
+   "extraLosers": 0,
+   "catches": 0
+  },
+  {
+   "tf": "4h",
+   "engine": "RP",
+   "gate": "in_position",
+   "regime": "all",
+   "nB": 1088,
+   "nA": 4,
+   "meanB": -0.0336,
+   "delta": 0.0002,
+   "ci": [
+    -0.0038,
+    0.006
+   ],
+   "weeks": 100,
+   "extraLosers": 3,
+   "catches": 0
+  },
+  {
+   "tf": "4h",
+   "engine": "RP",
+   "gate": "in_position",
+   "regime": "trend",
+   "nB": 48,
+   "nA": 2,
+   "meanB": 0.1038,
+   "delta": 0.038,
+   "ci": [
+    -0.0237,
+    0.1561
+   ],
+   "weeks": 14,
+   "extraLosers": 1,
+   "catches": 0
+  },
+  {
+   "tf": "4h",
+   "engine": "RP",
+   "gate": "in_position",
+   "regime": "range",
+   "nB": 1040,
+   "nA": 2,
+   "meanB": -0.0399,
+   "delta": -0.0018,
+   "ci": [
+    -0.0047,
+    0
+   ],
+   "weeks": 100,
+   "extraLosers": 2,
+   "catches": 0
+  },
+  {
+   "tf": "4h",
+   "engine": "RP",
+   "gate": "in_position",
+   "regime": "unknown",
+   "nB": 0,
+   "nA": 0,
+   "meanB": null,
+   "delta": null,
+   "ci": null,
+   "weeks": 0,
+   "extraLosers": 0,
+   "catches": 0
+  },
+  {
+   "tf": "4h",
+   "engine": "H-PB1",
+   "gate": "no_chase",
+   "regime": "all",
+   "nB": 1108,
+   "nA": 555,
+   "meanB": -0.0302,
+   "delta": 0.0227,
+   "ci": [
+    -0.0163,
+    0.057
+   ],
+   "weeks": 113,
+   "extraLosers": 289,
+   "catches": 241
+  },
+  {
+   "tf": "4h",
+   "engine": "H-PB1",
+   "gate": "no_chase",
+   "regime": "trend",
+   "nB": 131,
+   "nA": 44,
+   "meanB": 0.08,
+   "delta": 0.0895,
+   "ci": [
+    -0.0114,
+    0.2147
+   ],
+   "weeks": 62,
+   "extraLosers": 13,
+   "catches": 29
+  },
+  {
+   "tf": "4h",
+   "engine": "H-PB1",
+   "gate": "no_chase",
+   "regime": "range",
+   "nB": 977,
+   "nA": 511,
+   "meanB": -0.045,
+   "delta": 0.0166,
+   "ci": [
+    -0.0201,
+    0.0542
+   ],
+   "weeks": 112,
+   "extraLosers": 276,
+   "catches": 212
+  },
+  {
+   "tf": "4h",
+   "engine": "H-PB1",
+   "gate": "no_chase",
+   "regime": "unknown",
+   "nB": 0,
+   "nA": 0,
+   "meanB": null,
+   "delta": null,
+   "ci": null,
+   "weeks": 0,
+   "extraLosers": 0,
+   "catches": 0
+  },
+  {
+   "tf": "4h",
+   "engine": "H-PB1",
+   "gate": "trigger_not_confirmed",
+   "regime": "all",
+   "nB": 1108,
+   "nA": 1857,
+   "meanB": -0.0302,
+   "delta": -0.2541,
+   "ci": [
+    -0.3347,
+    -0.1808
+   ],
+   "weeks": 118,
+   "extraLosers": 1502,
+   "catches": 136
+  },
+  {
+   "tf": "4h",
+   "engine": "H-PB1",
+   "gate": "trigger_not_confirmed",
+   "regime": "trend",
+   "nB": 131,
+   "nA": 154,
+   "meanB": 0.08,
+   "delta": -0.3569,
+   "ci": [
+    -0.5096,
+    -0.1909
+   ],
+   "weeks": 81,
+   "extraLosers": 132,
+   "catches": 7
+  },
+  {
+   "tf": "4h",
+   "engine": "H-PB1",
+   "gate": "trigger_not_confirmed",
+   "regime": "range",
+   "nB": 977,
+   "nA": 1703,
+   "meanB": -0.045,
+   "delta": -0.2401,
+   "ci": [
+    -0.312,
+    -0.167
+   ],
+   "weeks": 117,
+   "extraLosers": 1370,
+   "catches": 129
+  },
+  {
+   "tf": "4h",
+   "engine": "H-PB1",
+   "gate": "trigger_not_confirmed",
+   "regime": "unknown",
+   "nB": 0,
+   "nA": 0,
+   "meanB": null,
+   "delta": null,
+   "ci": null,
+   "weeks": 0,
+   "extraLosers": 0,
+   "catches": 0
+  },
+  {
+   "tf": "4h",
+   "engine": "H-PB1",
+   "gate": "in_position",
+   "regime": "all",
+   "nB": 1108,
+   "nA": 1388,
+   "meanB": -0.0302,
+   "delta": 0.0423,
+   "ci": [
+    -0.0257,
+    0.1156
+   ],
+   "weeks": 110,
+   "extraLosers": 810,
+   "catches": 464
+  },
+  {
+   "tf": "4h",
+   "engine": "H-PB1",
+   "gate": "in_position",
+   "regime": "trend",
+   "nB": 131,
+   "nA": 110,
+   "meanB": 0.08,
+   "delta": 0.02,
+   "ci": [
+    -0.1226,
+    0.1464
+   ],
+   "weeks": 65,
+   "extraLosers": 63,
+   "catches": 40
+  },
+  {
+   "tf": "4h",
+   "engine": "H-PB1",
+   "gate": "in_position",
+   "regime": "range",
+   "nB": 977,
+   "nA": 1278,
+   "meanB": -0.045,
+   "delta": 0.0477,
+   "ci": [
+    -0.027,
+    0.1217
+   ],
+   "weeks": 110,
+   "extraLosers": 747,
+   "catches": 424
+  },
+  {
+   "tf": "4h",
+   "engine": "H-PB1",
+   "gate": "in_position",
+   "regime": "unknown",
+   "nB": 0,
+   "nA": 0,
+   "meanB": null,
+   "delta": null,
+   "ci": null,
+   "weeks": 0,
+   "extraLosers": 0,
+   "catches": 0
+  },
+  {
+   "tf": "4h",
+   "engine": "H-VT1",
+   "gate": "no_chase",
+   "regime": "all",
+   "nB": 1402,
+   "nA": 0,
+   "meanB": 0.04214673771286062,
+   "delta": null,
+   "ci": null,
+   "weeks": 0,
+   "extraLosers": 0,
+   "catches": 0
+  },
+  {
+   "tf": "4h",
+   "engine": "H-VT1",
+   "gate": "no_chase",
+   "regime": "trend",
+   "nB": 716,
+   "nA": 0,
+   "meanB": 0.1874563798303716,
+   "delta": null,
+   "ci": null,
+   "weeks": 0,
+   "extraLosers": 0,
+   "catches": 0
+  },
+  {
+   "tf": "4h",
+   "engine": "H-VT1",
+   "gate": "no_chase",
+   "regime": "range",
+   "nB": 686,
+   "nA": 0,
+   "meanB": -0.1095175534768446,
+   "delta": null,
+   "ci": null,
+   "weeks": 0,
+   "extraLosers": 0,
+   "catches": 0
+  },
+  {
+   "tf": "4h",
+   "engine": "H-VT1",
+   "gate": "no_chase",
+   "regime": "unknown",
+   "nB": 0,
+   "nA": 0,
+   "meanB": null,
+   "delta": null,
+   "ci": null,
+   "weeks": 0,
+   "extraLosers": 0,
+   "catches": 0
+  },
+  {
+   "tf": "4h",
+   "engine": "H-VT1",
+   "gate": "trigger_not_confirmed",
+   "regime": "all",
+   "nB": 1402,
+   "nA": 0,
+   "meanB": 0.04214673771286062,
+   "delta": null,
+   "ci": null,
+   "weeks": 0,
+   "extraLosers": 0,
+   "catches": 0
+  },
+  {
+   "tf": "4h",
+   "engine": "H-VT1",
+   "gate": "trigger_not_confirmed",
+   "regime": "trend",
+   "nB": 716,
+   "nA": 0,
+   "meanB": 0.1874563798303716,
+   "delta": null,
+   "ci": null,
+   "weeks": 0,
+   "extraLosers": 0,
+   "catches": 0
+  },
+  {
+   "tf": "4h",
+   "engine": "H-VT1",
+   "gate": "trigger_not_confirmed",
+   "regime": "range",
+   "nB": 686,
+   "nA": 0,
+   "meanB": -0.1095175534768446,
+   "delta": null,
+   "ci": null,
+   "weeks": 0,
+   "extraLosers": 0,
+   "catches": 0
+  },
+  {
+   "tf": "4h",
+   "engine": "H-VT1",
+   "gate": "trigger_not_confirmed",
+   "regime": "unknown",
+   "nB": 0,
+   "nA": 0,
+   "meanB": null,
+   "delta": null,
+   "ci": null,
+   "weeks": 0,
+   "extraLosers": 0,
+   "catches": 0
+  },
+  {
+   "tf": "4h",
+   "engine": "H-VT1",
+   "gate": "in_position",
+   "regime": "all",
+   "nB": 1402,
+   "nA": 425,
+   "meanB": 0.0421,
+   "delta": 0.0342,
+   "ci": [
+    0.0032,
+    0.0681
+   ],
+   "weeks": 126,
+   "extraLosers": 248,
+   "catches": 116
+  },
+  {
+   "tf": "4h",
+   "engine": "H-VT1",
+   "gate": "in_position",
+   "regime": "trend",
+   "nB": 716,
+   "nA": 337,
+   "meanB": 0.1875,
+   "delta": 0.0182,
+   "ci": [
+    -0.0369,
+    0.0686
+   ],
+   "weeks": 116,
+   "extraLosers": 190,
+   "catches": 90
+  },
+  {
+   "tf": "4h",
+   "engine": "H-VT1",
+   "gate": "in_position",
+   "regime": "range",
+   "nB": 686,
+   "nA": 88,
+   "meanB": -0.1095,
+   "delta": 0.01,
+   "ci": [
+    -0.0175,
+    0.0445
+   ],
+   "weeks": 123,
+   "extraLosers": 58,
+   "catches": 26
+  },
+  {
+   "tf": "4h",
+   "engine": "H-VT1",
+   "gate": "in_position",
+   "regime": "unknown",
+   "nB": 0,
+   "nA": 0,
+   "meanB": null,
+   "delta": null,
+   "ci": null,
+   "weeks": 0,
+   "extraLosers": 0,
+   "catches": 0
+  },
+  {
+   "tf": "4h",
+   "engine": "squeeze",
+   "gate": "no_chase",
+   "regime": "all",
+   "nB": 1316,
+   "nA": 0,
+   "meanB": 0.06551120889755083,
+   "delta": null,
+   "ci": null,
+   "weeks": 0,
+   "extraLosers": 0,
+   "catches": 0
+  },
+  {
+   "tf": "4h",
+   "engine": "squeeze",
+   "gate": "no_chase",
+   "regime": "trend",
+   "nB": 542,
+   "nA": 0,
+   "meanB": 0.16800968658447862,
+   "delta": null,
+   "ci": null,
+   "weeks": 0,
+   "extraLosers": 0,
+   "catches": 0
+  },
+  {
+   "tf": "4h",
+   "engine": "squeeze",
+   "gate": "no_chase",
+   "regime": "range",
+   "nB": 774,
+   "nA": 0,
+   "meanB": -0.006264210878049823,
+   "delta": null,
+   "ci": null,
+   "weeks": 0,
+   "extraLosers": 0,
+   "catches": 0
+  },
+  {
+   "tf": "4h",
+   "engine": "squeeze",
+   "gate": "no_chase",
+   "regime": "unknown",
+   "nB": 0,
+   "nA": 0,
+   "meanB": null,
+   "delta": null,
+   "ci": null,
+   "weeks": 0,
+   "extraLosers": 0,
+   "catches": 0
+  },
+  {
+   "tf": "4h",
+   "engine": "squeeze",
+   "gate": "trigger_not_confirmed",
+   "regime": "all",
+   "nB": 1316,
+   "nA": 0,
+   "meanB": 0.06551120889755083,
+   "delta": null,
+   "ci": null,
+   "weeks": 0,
+   "extraLosers": 0,
+   "catches": 0
+  },
+  {
+   "tf": "4h",
+   "engine": "squeeze",
+   "gate": "trigger_not_confirmed",
+   "regime": "trend",
+   "nB": 542,
+   "nA": 0,
+   "meanB": 0.16800968658447862,
+   "delta": null,
+   "ci": null,
+   "weeks": 0,
+   "extraLosers": 0,
+   "catches": 0
+  },
+  {
+   "tf": "4h",
+   "engine": "squeeze",
+   "gate": "trigger_not_confirmed",
+   "regime": "range",
+   "nB": 774,
+   "nA": 0,
+   "meanB": -0.006264210878049823,
+   "delta": null,
+   "ci": null,
+   "weeks": 0,
+   "extraLosers": 0,
+   "catches": 0
+  },
+  {
+   "tf": "4h",
+   "engine": "squeeze",
+   "gate": "trigger_not_confirmed",
+   "regime": "unknown",
+   "nB": 0,
+   "nA": 0,
+   "meanB": null,
+   "delta": null,
+   "ci": null,
+   "weeks": 0,
+   "extraLosers": 0,
+   "catches": 0
+  },
+  {
+   "tf": "4h",
+   "engine": "squeeze",
+   "gate": "in_position",
+   "regime": "all",
+   "nB": 1316,
+   "nA": 699,
+   "meanB": 0.0655,
+   "delta": 0.0454,
+   "ci": [
+    -0.0235,
+    0.1137
+   ],
+   "weeks": 117,
+   "extraLosers": 415,
+   "catches": 231
+  },
+  {
+   "tf": "4h",
+   "engine": "squeeze",
+   "gate": "in_position",
+   "regime": "trend",
+   "nB": 542,
+   "nA": 539,
+   "meanB": 0.168,
+   "delta": 0.0397,
+   "ci": [
+    -0.0706,
+    0.1438
+   ],
+   "weeks": 106,
+   "extraLosers": 311,
+   "catches": 183
+  },
+  {
+   "tf": "4h",
+   "engine": "squeeze",
+   "gate": "in_position",
+   "regime": "range",
+   "nB": 774,
+   "nA": 160,
+   "meanB": -0.0063,
+   "delta": 0.0052,
+   "ci": [
+    -0.0479,
+    0.0675
+   ],
+   "weeks": 113,
+   "extraLosers": 104,
+   "catches": 48
+  },
+  {
+   "tf": "4h",
+   "engine": "squeeze",
+   "gate": "in_position",
+   "regime": "unknown",
+   "nB": 0,
+   "nA": 0,
+   "meanB": null,
+   "delta": null,
+   "ci": null,
+   "weeks": 0,
+   "extraLosers": 0,
+   "catches": 0
+  },
+  {
+   "tf": "4h",
+   "engine": "breakout",
+   "gate": "no_chase",
+   "regime": "all",
+   "nB": 489,
+   "nA": 195,
+   "meanB": 0.0815,
+   "delta": -0.0277,
+   "ci": [
+    -0.0764,
+    0.0219
+   ],
+   "weeks": 109,
+   "extraLosers": 96,
+   "catches": 89
+  },
+  {
+   "tf": "4h",
+   "engine": "breakout",
+   "gate": "no_chase",
+   "regime": "trend",
+   "nB": 283,
+   "nA": 123,
+   "meanB": 0.0962,
+   "delta": -0.0311,
+   "ci": [
+    -0.1081,
+    0.0504
+   ],
+   "weeks": 92,
+   "extraLosers": 60,
+   "catches": 55
+  },
+  {
+   "tf": "4h",
+   "engine": "breakout",
+   "gate": "no_chase",
+   "regime": "range",
+   "nB": 206,
+   "nA": 72,
+   "meanB": 0.0613,
+   "delta": -0.0242,
+   "ci": [
+    -0.0992,
+    0.0516
+   ],
+   "weeks": 92,
+   "extraLosers": 36,
+   "catches": 34
+  },
+  {
+   "tf": "4h",
+   "engine": "breakout",
+   "gate": "no_chase",
+   "regime": "unknown",
+   "nB": 0,
+   "nA": 0,
+   "meanB": null,
+   "delta": null,
+   "ci": null,
+   "weeks": 0,
+   "extraLosers": 0,
+   "catches": 0
+  },
+  {
+   "tf": "4h",
+   "engine": "breakout",
+   "gate": "trigger_not_confirmed",
+   "regime": "all",
+   "nB": 489,
+   "nA": 672,
+   "meanB": 0.0815,
+   "delta": -0.2473,
+   "ci": [
+    -0.3347,
+    -0.1611
+   ],
+   "weeks": 120,
+   "extraLosers": 557,
+   "catches": 86
+  },
+  {
+   "tf": "4h",
+   "engine": "breakout",
+   "gate": "trigger_not_confirmed",
+   "regime": "trend",
+   "nB": 283,
+   "nA": 381,
+   "meanB": 0.0962,
+   "delta": -0.2159,
+   "ci": [
+    -0.3264,
+    -0.0988
+   ],
+   "weeks": 100,
+   "extraLosers": 308,
+   "catches": 51
+  },
+  {
+   "tf": "4h",
+   "engine": "breakout",
+   "gate": "trigger_not_confirmed",
+   "regime": "range",
+   "nB": 206,
+   "nA": 291,
+   "meanB": 0.0613,
+   "delta": -0.2886,
+   "ci": [
+    -0.4197,
+    -0.1513
+   ],
+   "weeks": 113,
+   "extraLosers": 249,
+   "catches": 35
+  },
+  {
+   "tf": "4h",
+   "engine": "breakout",
+   "gate": "trigger_not_confirmed",
+   "regime": "unknown",
+   "nB": 0,
+   "nA": 0,
+   "meanB": null,
+   "delta": null,
+   "ci": null,
+   "weeks": 0,
+   "extraLosers": 0,
+   "catches": 0
+  },
+  {
+   "tf": "4h",
+   "engine": "breakout",
+   "gate": "in_position",
+   "regime": "all",
+   "nB": 489,
+   "nA": 59,
+   "meanB": 0.0815,
+   "delta": 0.0199,
+   "ci": [
+    -0.0093,
+    0.0509
+   ],
+   "weeks": 105,
+   "extraLosers": 28,
+   "catches": 24
+  },
+  {
+   "tf": "4h",
+   "engine": "breakout",
+   "gate": "in_position",
+   "regime": "trend",
+   "nB": 283,
+   "nA": 42,
+   "meanB": 0.0962,
+   "delta": 0.0027,
+   "ci": [
+    -0.0449,
+    0.0487
+   ],
+   "weeks": 83,
+   "extraLosers": 22,
+   "catches": 16
+  },
+  {
+   "tf": "4h",
+   "engine": "breakout",
+   "gate": "in_position",
+   "regime": "range",
+   "nB": 206,
+   "nA": 17,
+   "meanB": 0.0613,
+   "delta": 0.0438,
+   "ci": [
+    0.0001,
+    0.086
+   ],
+   "weeks": 84,
+   "extraLosers": 6,
+   "catches": 8
+  },
+  {
+   "tf": "4h",
+   "engine": "breakout",
+   "gate": "in_position",
+   "regime": "unknown",
+   "nB": 0,
+   "nA": 0,
+   "meanB": null,
+   "delta": null,
+   "ci": null,
+   "weeks": 0,
+   "extraLosers": 0,
+   "catches": 0
+  }
+ ],
+ "bestRelax": [
+  {
+   "tf": "4h",
+   "engine": "squeeze",
+   "gate": "in_position",
+   "regime": "all",
+   "nB": 1316,
+   "nA": 699,
+   "meanB": 0.0655,
+   "delta": 0.0454,
+   "ci": [
+    -0.0235,
+    0.1137
+   ],
+   "weeks": 117,
+   "extraLosers": 415,
+   "catches": 231
+  },
+  {
+   "tf": "4h",
+   "engine": "H-PB1",
+   "gate": "in_position",
+   "regime": "all",
+   "nB": 1108,
+   "nA": 1388,
+   "meanB": -0.0302,
+   "delta": 0.0423,
+   "ci": [
+    -0.0257,
+    0.1156
+   ],
+   "weeks": 110,
+   "extraLosers": 810,
+   "catches": 464
+  },
+  {
+   "tf": "4h",
+   "engine": "H-VT1",
+   "gate": "in_position",
+   "regime": "all",
+   "nB": 1402,
+   "nA": 425,
+   "meanB": 0.0421,
+   "delta": 0.0342,
+   "ci": [
+    0.0032,
+    0.0681
+   ],
+   "weeks": 126,
+   "extraLosers": 248,
+   "catches": 116
+  }
+ ],
+ "hcRpRelax": [
+  {
+   "tf": "4h",
+   "engine": "RP",
+   "gate": "no_chase",
+   "regime": "all",
+   "nB": 12031,
+   "nA": 2,
+   "meanB": -0.0047,
+   "delta": 0.0002,
+   "ci": [
+    0,
+    0.0005
+   ],
+   "weeks": 411,
+   "extraLosers": 0,
+   "catches": 0
+  },
+  {
+   "tf": "4h",
+   "engine": "RP",
+   "gate": "trigger_not_confirmed",
+   "regime": "all",
+   "nB": 12031,
+   "nA": 0,
+   "meanB": -0.004675971290695582,
+   "delta": null,
+   "ci": null,
+   "weeks": 0,
+   "extraLosers": 0,
+   "catches": 0
+  },
+  {
+   "tf": "4h",
+   "engine": "RP",
+   "gate": "in_position",
+   "regime": "all",
+   "nB": 12031,
+   "nA": 211,
+   "meanB": -0.0047,
+   "delta": 0.0023,
+   "ci": [
+    -0.0005,
+    0.0054
+   ],
+   "weeks": 411,
+   "extraLosers": 117,
+   "catches": 55
+  }
+ ],
+ "hcRpClassification": [
+  {
+   "tf": "4h",
+   "engine": "RP",
+   "n": 75730,
+   "caught": 469,
+   "blocked": 23,
+   "late": 8854,
+   "notSeen": 66384,
+   "notSeenNearMiss": 6457,
+   "notSeenDifferentPattern": 59927,
+   "share": {
+    "caught": 0.0062,
+    "blocked": 0.0003,
+    "late": 0.1169,
+    "notSeen": 0.8766
+   }
+  }
+ ],
+ "model": {
+  "rows": 34437,
+  "oof": {
+   "pooled": {
+    "n": 34437,
+    "base": 0.2299,
+    "aucCell": 0.6566,
+    "aucCellWeighted": 0.6574,
+    "aucGate": 0.6588,
+    "brierCell": 0.1631,
+    "brierGate": 0.1627,
+    "calibration": [
+     {
+      "decile": 1,
+      "n": 3443,
+      "meanPred": 0.0368,
+      "observed": 0.0473
+     },
+     {
+      "decile": 2,
+      "n": 3444,
+      "meanPred": 0.0943,
+      "observed": 0.0949
+     },
+     {
+      "decile": 3,
+      "n": 3444,
+      "meanPred": 0.1511,
+      "observed": 0.1466
+     },
+     {
+      "decile": 4,
+      "n": 3443,
+      "meanPred": 0.2239,
+      "observed": 0.2594
+     },
+     {
+      "decile": 5,
+      "n": 3444,
+      "meanPred": 0.2398,
+      "observed": 0.2587
+     },
+     {
+      "decile": 6,
+      "n": 3444,
+      "meanPred": 0.2462,
+      "observed": 0.2648
+     },
+     {
+      "decile": 7,
+      "n": 3443,
+      "meanPred": 0.253,
+      "observed": 0.2631
+     },
+     {
+      "decile": 8,
+      "n": 3444,
+      "meanPred": 0.2615,
+      "observed": 0.2314
+     },
+     {
+      "decile": 9,
+      "n": 3444,
+      "meanPred": 0.2733,
+      "observed": 0.241
+     },
+     {
+      "decile": 10,
+      "n": 3444,
+      "meanPred": 0.4986,
+      "observed": 0.4919
+     }
+    ],
+    "topDecileLift": 2.1394
+   },
+   "15m": {
+    "n": 24567,
+    "base": 0.2321,
+    "aucCell": 0.6574,
+    "aucCellWeighted": 0.6574,
+    "aucGate": 0.6499,
+    "brierCell": 0.1646,
+    "brierGate": 0.1645,
+    "calibration": [
+     {
+      "decile": 1,
+      "n": 2456,
+      "meanPred": 0.0408,
+      "observed": 0.0415
+     },
+     {
+      "decile": 2,
+      "n": 2457,
+      "meanPred": 0.096,
+      "observed": 0.0973
+     },
+     {
+      "decile": 3,
+      "n": 2457,
+      "meanPred": 0.1641,
+      "observed": 0.1705
+     },
+     {
+      "decile": 4,
+      "n": 2456,
+      "meanPred": 0.2253,
+      "observed": 0.2406
+     },
+     {
+      "decile": 5,
+      "n": 2457,
+      "meanPred": 0.2435,
+      "observed": 0.2625
+     },
+     {
+      "decile": 6,
+      "n": 2457,
+      "meanPred": 0.2527,
+      "observed": 0.2589
+     },
+     {
+      "decile": 7,
+      "n": 2456,
+      "meanPred": 0.26,
+      "observed": 0.2598
+     },
+     {
+      "decile": 8,
+      "n": 2457,
+      "meanPred": 0.2665,
+      "observed": 0.2548
+     },
+     {
+      "decile": 9,
+      "n": 2457,
+      "meanPred": 0.2776,
+      "observed": 0.2503
+     },
+     {
+      "decile": 10,
+      "n": 2457,
+      "meanPred": 0.4943,
+      "observed": 0.4851
+     }
+    ],
+    "topDecileLift": 2.0897
+   },
+   "4h": {
+    "n": 9870,
+    "base": 0.2244,
+    "aucCell": 0.6606,
+    "aucCellWeighted": 0.6606,
+    "aucGate": 0.6607,
+    "brierCell": 0.16,
+    "brierGate": 0.1593,
+    "calibration": [
+     {
+      "decile": 1,
+      "n": 987,
+      "meanPred": 0.0278,
+      "observed": 0.0375
+     },
+     {
+      "decile": 2,
+      "n": 987,
+      "meanPred": 0.0911,
+      "observed": 0.1013
+     },
+     {
+      "decile": 3,
+      "n": 987,
+      "meanPred": 0.1253,
+      "observed": 0.1358
+     },
+     {
+      "decile": 4,
+      "n": 987,
+      "meanPred": 0.1976,
+      "observed": 0.227
+     },
+     {
+      "decile": 5,
+      "n": 987,
+      "meanPred": 0.2266,
+      "observed": 0.2573
+     },
+     {
+      "decile": 6,
+      "n": 987,
+      "meanPred": 0.2373,
+      "observed": 0.2665
+     },
+     {
+      "decile": 7,
+      "n": 987,
+      "meanPred": 0.2477,
+      "observed": 0.2867
+     },
+     {
+      "decile": 8,
+      "n": 987,
+      "meanPred": 0.259,
+      "observed": 0.2239
+     },
+     {
+      "decile": 9,
+      "n": 987,
+      "meanPred": 0.2809,
+      "observed": 0.1955
+     },
+     {
+      "decile": 10,
+      "n": 987,
+      "meanPred": 0.5175,
+      "observed": 0.5127
+     }
+    ],
+    "topDecileLift": 2.2846
+   }
+  },
+  "note": "OOF: five time folds, 7-day embargo, purged. Baseline = gate-tag-only table. Shadow; not a trigger."
+ },
+ "notes": {
+  "keptOpportunities": 8575,
+  "newNotes": 8575,
+  "storeMB": 3.7972
+ },
+ "limitations": [
+  "Structure and the Universal selector are not classified (no detector in DETECTORS).",
+  "Regime and quality gates inside a detector's own condition are not in the replay: they show as not seen, not as a blocked gate.",
+  "Stop-width limits inside planCandidate also show as not seen.",
+  "Gold is excluded (not in the cache run)."
+ ],
+ "runSeconds": 43.813
+}

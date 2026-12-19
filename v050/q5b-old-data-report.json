@@ -1,0 +1,124 @@
+{
+ "hRpA_descriptive": {
+  "nGated": 531,
+  "nUngated": 30,
+  "meanGated": 0.0973,
+  "meanUngated": -0.2087,
+  "gatedMinusUngated": 0.306,
+  "ci98": [
+   -0.677,
+   0.931
+  ],
+  "upper99": 0.931
+ },
+ "generatedAt": "2026-12-10T17:20:15.884Z",
+ "records": {
+  "total": 2478,
+  "openAtDataEnd": 1,
+  "excludedPurgeOrForward": 0
+ },
+ "perEngine": {
+  "revpro": {
+   "rows": 561,
+   "oofRows": 351,
+   "oofRowsWithCellSignal": 337,
+   "cellSignalShare": 0.9601,
+   "trainN": 561,
+   "cellsWithN100": 1,
+   "engineMeanR": -0.024465,
+   "oofTopThirdMeanR": 0.0685,
+   "oofBottomThirdMeanR": -0.0063,
+   "oofTopN": 110,
+   "oofBottomN": 110,
+   "note": "descriptive, old data; tiers use only rows with a context cell of n ≥ 100 (none on old data means no context ranking is possible)"
+  },
+  "pullback": {
+   "rows": 73,
+   "oofRows": 41,
+   "oofRowsWithCellSignal": 0,
+   "cellSignalShare": 0,
+   "trainN": 73,
+   "cellsWithN100": 0,
+   "engineMeanR": 0.009245,
+   "oofTopThirdMeanR": null,
+   "oofBottomThirdMeanR": null,
+   "oofTopN": 0,
+   "oofBottomN": 0,
+   "note": "descriptive, old data; tiers use only rows with a context cell of n ≥ 100 (none on old data means no context ranking is possible)"
+  },
+  "thrust": {
+   "rows": 1843,
+   "oofRows": 1128,
+   "oofRowsWithCellSignal": 1128,
+   "cellSignalShare": 1,
+   "trainN": 1843,
+   "cellsWithN100": 2,
+   "engineMeanR": 0.008702,
+   "oofTopThirdMeanR": 0.0309,
+   "oofBottomThirdMeanR": 0.0212,
+   "oofTopN": 373,
+   "oofBottomN": 373,
+   "note": "descriptive, old data; tiers use only rows with a context cell of n ≥ 100 (none on old data means no context ranking is possible)"
+  }
+ },
+ "selectorOldData": {
+  "bars": 1499,
+  "selectedTrades": 1188,
+  "meanR_selector": 0.0508,
+  "vsRpAlone": {
+   "meanDiff": 0.0655,
+   "lowerBound99": -0.072,
+   "n": 1499
+  },
+  "vsEqualWeight": {
+   "meanDiff": 0.0718,
+   "lowerBound99": -0.107,
+   "n": 1499
+  },
+  "pfSelector": {
+   "pf": 1.136,
+   "ci": [
+    0.757,
+    1.633
+   ],
+   "n": 1188,
+   "weeks": 76
+  },
+  "dsrWeekly": {
+   "weeks": 76,
+   "ledgerN": 750,
+   "sr": 0.0701,
+   "sr0": 0.3668,
+   "dsr": 0.0023,
+   "n": 76,
+   "recordedN": 250,
+   "dsrRecorded": 0.0068,
+   "sr0Recorded": 0.3281
+  },
+  "note": "descriptive on old data (OOF). Not a trial, not a verdict. Forward trial #141 is the judged test."
+ },
+ "psi": {
+  "reference": "2025-07-01..2025-12-31",
+  "current": "2026-01-01..2026-12-06",
+  "threshold": "0.10 watch, 0.25 shift (descriptive)",
+  "values": {
+   "stopAtr": 0.0679,
+   "gapAtr": 0.0546,
+   "atr": 0.2152,
+   "er20": 0.0121,
+   "trendRegime": 0.0096,
+   "atrRankTercile": 0.003,
+   "clv": 0.0305,
+   "rangeToVolume": 0.032,
+   "volRatio20": 0.0598,
+   "climax": 0.0109,
+   "emaDist200Atr": 0.0146,
+   "htfTrend1d": 0.4108,
+   "resistDistAtr": 0.0251,
+   "sessionBlock": 0.0046,
+   "fundingZ": 0.2348,
+   "oiChange": null
+  }
+ },
+ "runtimeSec": 9
+}

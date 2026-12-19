@@ -1,0 +1,341 @@
+{
+ "id": "selector-hist@1",
+ "descriptive": true,
+ "shadow": true,
+ "alpha": null,
+ "verdictRole": "none",
+ "k": 100,
+ "minCellN": 100,
+ "erCells": [
+  "ER<0.1",
+  "ER 0.1–0.2",
+  "ER 0.2–0.3",
+  "ER 0.3–0.4",
+  "ER≥0.4"
+ ],
+ "rowsWithEr": 29203,
+ "rowsWithoutEr": 0,
+ "cellsReachingMinN": {
+  "validation_reused_only": 22,
+  "with_hc": 24,
+  "cellsTotal": 30
+ },
+ "cells": [
+  {
+   "engine": "H-PB1",
+   "cell": 0,
+   "label": "ER<0.1",
+   "n": 2069,
+   "rawMeanR": 0.012,
+   "expectedR": 0.013,
+   "reachesMinN": true
+  },
+  {
+   "engine": "H-PB1",
+   "cell": 1,
+   "label": "ER 0.1–0.2",
+   "n": 1592,
+   "rawMeanR": 0.031,
+   "expectedR": 0.03,
+   "reachesMinN": true
+  },
+  {
+   "engine": "H-PB1",
+   "cell": 2,
+   "label": "ER 0.2–0.3",
+   "n": 1152,
+   "rawMeanR": 0.051,
+   "expectedR": 0.049,
+   "reachesMinN": true
+  },
+  {
+   "engine": "H-PB1",
+   "cell": 3,
+   "label": "ER 0.3–0.4",
+   "n": 535,
+   "rawMeanR": -0.017,
+   "expectedR": -0.011,
+   "reachesMinN": true
+  },
+  {
+   "engine": "H-PB1",
+   "cell": 4,
+   "label": "ER≥0.4",
+   "n": 169,
+   "rawMeanR": 0.065,
+   "expectedR": 0.05,
+   "reachesMinN": true
+  },
+  {
+   "engine": "H-VT1",
+   "cell": 0,
+   "label": "ER<0.1",
+   "n": 371,
+   "rawMeanR": -0.011,
+   "expectedR": 0.01,
+   "reachesMinN": true
+  },
+  {
+   "engine": "H-VT1",
+   "cell": 1,
+   "label": "ER 0.1–0.2",
+   "n": 409,
+   "rawMeanR": -0.123,
+   "expectedR": -0.081,
+   "reachesMinN": true
+  },
+  {
+   "engine": "H-VT1",
+   "cell": 2,
+   "label": "ER 0.2–0.3",
+   "n": 444,
+   "rawMeanR": 0.061,
+   "expectedR": 0.066,
+   "reachesMinN": true
+  },
+  {
+   "engine": "H-VT1",
+   "cell": 3,
+   "label": "ER 0.3–0.4",
+   "n": 434,
+   "rawMeanR": 0.182,
+   "expectedR": 0.164,
+   "reachesMinN": true
+  },
+  {
+   "engine": "H-VT1",
+   "cell": 4,
+   "label": "ER≥0.4",
+   "n": 879,
+   "rawMeanR": 0.199,
+   "expectedR": 0.187,
+   "reachesMinN": true
+  },
+  {
+   "engine": "RP",
+   "cell": 0,
+   "label": "ER<0.1",
+   "n": 5826,
+   "rawMeanR": -0.014,
+   "expectedR": -0.014,
+   "reachesMinN": true
+  },
+  {
+   "engine": "RP",
+   "cell": 1,
+   "label": "ER 0.1–0.2",
+   "n": 4404,
+   "rawMeanR": -0.034,
+   "expectedR": -0.035,
+   "reachesMinN": true
+  },
+  {
+   "engine": "RP",
+   "cell": 2,
+   "label": "ER 0.2–0.3",
+   "n": 2009,
+   "rawMeanR": -0.087,
+   "expectedR": -0.085,
+   "reachesMinN": true
+  },
+  {
+   "engine": "RP",
+   "cell": 3,
+   "label": "ER 0.3–0.4",
+   "n": 637,
+   "rawMeanR": -0.247,
+   "expectedR": -0.22,
+   "reachesMinN": true
+  },
+  {
+   "engine": "RP",
+   "cell": 4,
+   "label": "ER≥0.4",
+   "n": 182,
+   "rawMeanR": -0.335,
+   "expectedR": -0.233,
+   "reachesMinN": true
+  },
+  {
+   "engine": "breakout",
+   "cell": 0,
+   "label": "ER<0.1",
+   "n": 24,
+   "rawMeanR": 0.029,
+   "expectedR": 0.015,
+   "reachesMinN": false
+  },
+  {
+   "engine": "breakout",
+   "cell": 1,
+   "label": "ER 0.1–0.2",
+   "n": 304,
+   "rawMeanR": 0.068,
+   "expectedR": 0.055,
+   "reachesMinN": true
+  },
+  {
+   "engine": "breakout",
+   "cell": 2,
+   "label": "ER 0.2–0.3",
+   "n": 588,
+   "rawMeanR": -0.116,
+   "expectedR": -0.097,
+   "reachesMinN": true
+  },
+  {
+   "engine": "breakout",
+   "cell": 3,
+   "label": "ER 0.3–0.4",
+   "n": 580,
+   "rawMeanR": 0.137,
+   "expectedR": 0.119,
+   "reachesMinN": true
+  },
+  {
+   "engine": "breakout",
+   "cell": 4,
+   "label": "ER≥0.4",
+   "n": 851,
+   "rawMeanR": 0.003,
+   "expectedR": 0.004,
+   "reachesMinN": true
+  },
+  {
+   "engine": "squeeze",
+   "cell": 0,
+   "label": "ER<0.1",
+   "n": 265,
+   "rawMeanR": 0.157,
+   "expectedR": 0.125,
+   "reachesMinN": true
+  },
+  {
+   "engine": "squeeze",
+   "cell": 1,
+   "label": "ER 0.1–0.2",
+   "n": 1360,
+   "rawMeanR": -0.028,
+   "expectedR": -0.023,
+   "reachesMinN": true
+  },
+  {
+   "engine": "squeeze",
+   "cell": 2,
+   "label": "ER 0.2–0.3",
+   "n": 1828,
+   "rawMeanR": 0.034,
+   "expectedR": 0.034,
+   "reachesMinN": true
+  },
+  {
+   "engine": "squeeze",
+   "cell": 3,
+   "label": "ER 0.3–0.4",
+   "n": 1214,
+   "rawMeanR": 0.011,
+   "expectedR": 0.013,
+   "reachesMinN": true
+  },
+  {
+   "engine": "squeeze",
+   "cell": 4,
+   "label": "ER≥0.4",
+   "n": 921,
+   "rawMeanR": 0.147,
+   "expectedR": 0.136,
+   "reachesMinN": true
+  },
+  {
+   "engine": "trend_ride",
+   "cell": 0,
+   "label": "ER<0.1",
+   "n": 41,
+   "rawMeanR": -0.077,
+   "expectedR": 0.107,
+   "reachesMinN": false
+  },
+  {
+   "engine": "trend_ride",
+   "cell": 1,
+   "label": "ER 0.1–0.2",
+   "n": 32,
+   "rawMeanR": 0.358,
+   "expectedR": 0.107,
+   "reachesMinN": false
+  },
+  {
+   "engine": "trend_ride",
+   "cell": 2,
+   "label": "ER 0.2–0.3",
+   "n": 30,
+   "rawMeanR": -0.074,
+   "expectedR": 0.107,
+   "reachesMinN": false
+  },
+  {
+   "engine": "trend_ride",
+   "cell": 3,
+   "label": "ER 0.3–0.4",
+   "n": 17,
+   "rawMeanR": 0.332,
+   "expectedR": 0.107,
+   "reachesMinN": false
+  },
+  {
+   "engine": "trend_ride",
+   "cell": 4,
+   "label": "ER≥0.4",
+   "n": 36,
+   "rawMeanR": 0.138,
+   "expectedR": 0.107,
+   "reachesMinN": false
+  }
+ ],
+ "oof": {
+  "folds": 5,
+  "embargoDays": 7,
+  "byEngine": {
+   "RP": {
+    "n": 13058,
+    "corrPredR": -0.037,
+    "meanPred": -0.05,
+    "meanR": -0.048
+   },
+   "H-PB1": {
+    "n": 5517,
+    "corrPredR": -0.041,
+    "meanPred": 0.02,
+    "meanR": 0.024
+   },
+   "H-VT1": {
+    "n": 2537,
+    "corrPredR": 0.004,
+    "meanPred": 0.09,
+    "meanR": 0.089
+   },
+   "trend_ride": {
+    "n": 156,
+    "corrPredR": -0.117,
+    "meanPred": 0.088,
+    "meanR": 0.107
+   },
+   "squeeze": {
+    "n": 5588,
+    "corrPredR": -0.024,
+    "meanPred": 0.042,
+    "meanR": 0.038
+   },
+   "breakout": {
+    "n": 2347,
+    "corrPredR": 0.055,
+    "meanPred": 0.013,
+    "meanR": 0.015
+   }
+  }
+ },
+ "label": "past, not odds",
+ "notes": [
+  "Shadow and descriptive. No α, no verdict role, no change to any frozen model (q5b-freeze, #141 selector, #143 challenger)."
+ ]
+}

@@ -1,0 +1,1481 @@
+{
+ "generatedAt": "2026-12-07T17:37:02.389Z",
+ "basis": "pure price (no fees)",
+ "sample": "in-sample only: revpro@1 closed trades with signal before 2024-07-01",
+ "isBefore": "2024-07-01T00:00:00.000Z",
+ "crypto": {
+  "all": {
+   "n": 947,
+   "avgR": 0.163,
+   "ci": [
+    0.09,
+    0.235
+   ],
+   "win": 0.289,
+   "mfe": 1.552,
+   "mae": -0.836
+  },
+  "dims": {
+   "regime": {
+    "down_highvol": {
+     "n": 171,
+     "avgR": 0.151,
+     "ci": [
+      -0.009,
+      0.306
+     ],
+     "win": 0.316,
+     "mfe": 1.509,
+     "mae": -0.78
+    },
+    "down_lowvol": {
+     "n": 292,
+     "avgR": 0.261,
+     "ci": [
+      0.136,
+      0.389
+     ],
+     "win": 0.318,
+     "mfe": 1.638,
+     "mae": -0.757
+    },
+    "unknown": {
+     "n": 4,
+     "avgR": 0.184,
+     "ci": [
+      -0.429,
+      0.797
+     ],
+     "win": 0.5,
+     "mfe": 1.081,
+     "mae": -0.814
+    },
+    "up_highvol": {
+     "n": 210,
+     "avgR": 0.19,
+     "ci": [
+      0.06,
+      0.331
+     ],
+     "win": 0.324,
+     "mfe": 1.508,
+     "mae": -0.871
+    },
+    "up_lowvol": {
+     "n": 270,
+     "avgR": 0.042,
+     "ci": [
+      -0.12,
+      0.214
+     ],
+     "win": 0.211,
+     "mfe": 1.527,
+     "mae": -0.93
+    }
+   },
+   "htf": {
+    "htf_down": {
+     "n": 732,
+     "avgR": 0.117,
+     "ci": [
+      0.038,
+      0.202
+     ],
+     "win": 0.272,
+     "mfe": 1.504,
+     "mae": -0.854
+    },
+    "htf_none": {
+     "n": 53,
+     "avgR": 0.354,
+     "ci": [
+      -0.068,
+      0.823
+     ],
+     "win": 0.245,
+     "mfe": 2.01,
+     "mae": -0.746
+    },
+    "htf_up": {
+     "n": 162,
+     "avgR": 0.306,
+     "ci": [
+      0.134,
+      0.481
+     ],
+     "win": 0.383,
+     "mfe": 1.62,
+     "mae": -0.785
+    }
+   },
+   "group": {
+    "large_alt": {
+     "n": 285,
+     "avgR": 0.185,
+     "ci": [
+      0.037,
+      0.337
+     ],
+     "win": 0.302,
+     "mfe": 1.542,
+     "mae": -0.794
+    },
+    "major": {
+     "n": 230,
+     "avgR": 0.184,
+     "ci": [
+      0.043,
+      0.324
+     ],
+     "win": 0.33,
+     "mfe": 1.498,
+     "mae": -0.857
+    },
+    "small_alt": {
+     "n": 432,
+     "avgR": 0.137,
+     "ci": [
+      0.025,
+      0.243
+     ],
+     "win": 0.259,
+     "mfe": 1.587,
+     "mae": -0.852
+    }
+   },
+   "atrBucket": {
+    "high": {
+     "n": 111,
+     "avgR": 0.261,
+     "ci": [
+      -0.016,
+      0.559
+     ],
+     "win": 0.36,
+     "mfe": 1.507,
+     "mae": -0.806
+    },
+    "low": {
+     "n": 471,
+     "avgR": 0.333,
+     "ci": [
+      0.217,
+      0.439
+     ],
+     "win": 0.312,
+     "mfe": 1.79,
+     "mae": -0.844
+    },
+    "mid": {
+     "n": 365,
+     "avgR": -0.087,
+     "ci": [
+      -0.171,
+      0.003
+     ],
+     "win": 0.238,
+     "mfe": 1.259,
+     "mae": -0.835
+    }
+   },
+   "session": {
+    "asia": {
+     "n": 260,
+     "avgR": -0.033,
+     "ci": [
+      -0.139,
+      0.079
+     ],
+     "win": 0.246,
+     "mfe": 1.383,
+     "mae": -0.893
+    },
+    "daily": {
+     "n": 125,
+     "avgR": 0.803,
+     "ci": [
+      0.496,
+      1.085
+     ],
+     "win": 0.328,
+     "mfe": 2.39,
+     "mae": -0.747
+    },
+    "europe": {
+     "n": 229,
+     "avgR": 0.127,
+     "ci": [
+      -0.027,
+      0.31
+     ],
+     "win": 0.306,
+     "mfe": 1.477,
+     "mae": -0.839
+    },
+    "us": {
+     "n": 333,
+     "avgR": 0.099,
+     "ci": [
+      0.001,
+      0.205
+     ],
+     "win": 0.297,
+     "mfe": 1.421,
+     "mae": -0.822
+    }
+   },
+   "trend": {
+    "down": {
+     "n": 449,
+     "avgR": 0.036,
+     "ci": [
+      -0.084,
+      0.162
+     ],
+     "win": 0.234,
+     "mfe": 1.476,
+     "mae": -0.901
+    },
+    "mixed": {
+     "n": 351,
+     "avgR": 0.252,
+     "ci": [
+      0.139,
+      0.363
+     ],
+     "win": 0.313,
+     "mfe": 1.608,
+     "mae": -0.792
+    },
+    "up": {
+     "n": 147,
+     "avgR": 0.336,
+     "ci": [
+      0.168,
+      0.507
+     ],
+     "win": 0.401,
+     "mfe": 1.652,
+     "mae": -0.741
+    }
+   },
+   "confPos": {
+    "confirmed": {
+     "n": 156,
+     "avgR": 0.159,
+     "ci": [
+      -0.011,
+      0.326
+     ],
+     "win": 0.301,
+     "mfe": 1.562,
+     "mae": -0.797
+    },
+    "unconfirmed": {
+     "n": 791,
+     "avgR": 0.163,
+     "ci": [
+      0.082,
+      0.246
+     ],
+     "win": 0.287,
+     "mfe": 1.55,
+     "mae": -0.843
+    }
+   },
+   "confNeg": {
+    "no_other": {
+     "n": 498,
+     "avgR": 0.104,
+     "ci": [
+      0,
+      0.209
+     ],
+     "win": 0.265,
+     "mfe": 1.527,
+     "mae": -0.852
+    },
+    "other_fired": {
+     "n": 449,
+     "avgR": 0.227,
+     "ci": [
+      0.127,
+      0.332
+     ],
+     "win": 0.316,
+     "mfe": 1.579,
+     "mae": -0.818
+    }
+   },
+   "rpQ": {
+    "q0": {
+     "n": 23,
+     "avgR": -0.266,
+     "ci": [
+      -0.558,
+      0.034
+     ],
+     "win": 0.174,
+     "mfe": 1.512,
+     "mae": -0.888
+    },
+    "q1": {
+     "n": 141,
+     "avgR": 0.015,
+     "ci": [
+      -0.22,
+      0.28
+     ],
+     "win": 0.206,
+     "mfe": 1.383,
+     "mae": -0.896
+    },
+    "q2": {
+     "n": 489,
+     "avgR": 0.215,
+     "ci": [
+      0.115,
+      0.321
+     ],
+     "win": 0.301,
+     "mfe": 1.589,
+     "mae": -0.829
+    },
+    "q3": {
+     "n": 268,
+     "avgR": 0.189,
+     "ci": [
+      0.08,
+      0.314
+     ],
+     "win": 0.325,
+     "mfe": 1.562,
+     "mae": -0.814
+    },
+    "q4": {
+     "n": 26,
+     "avgR": 0.088,
+     "ci": [
+      -0.312,
+      0.518
+     ],
+     "win": 0.269,
+     "mfe": 1.704,
+     "mae": -0.82
+    }
+   },
+   "room": {
+    "1to3R": {
+     "n": 425,
+     "avgR": 0.043,
+     "ci": [
+      -0.071,
+      0.16
+     ],
+     "win": 0.238,
+     "mfe": 1.455,
+     "mae": -0.874
+    },
+    "gt3R": {
+     "n": 40,
+     "avgR": 0.351,
+     "ci": [
+      -0.178,
+      0.841
+     ],
+     "win": 0.225,
+     "mfe": 2.315,
+     "mae": -0.949
+    },
+    "lt1R": {
+     "n": 482,
+     "avgR": 0.252,
+     "ci": [
+      0.154,
+      0.343
+     ],
+     "win": 0.34,
+     "mfe": 1.574,
+     "mae": -0.793
+    }
+   },
+   "tf": {
+    "4h": {
+     "n": 822,
+     "avgR": 0.065,
+     "ci": [
+      -0.007,
+      0.136
+     ],
+     "win": 0.283,
+     "mfe": null,
+     "mae": null
+    },
+    "1d": {
+     "n": 125,
+     "avgR": 0.803,
+     "ci": [
+      0.496,
+      1.085
+     ],
+     "win": 0.328,
+     "mfe": null,
+     "mae": null
+    }
+   }
+  },
+  "detectors": {
+   "volume_thrust": {
+    "with": {
+     "n": 74,
+     "avgR": 0.293,
+     "ci": [
+      0.044,
+      0.566
+     ],
+     "win": 0.338,
+     "mfe": null,
+     "mae": null
+    },
+    "without": {
+     "n": 873,
+     "avgR": 0.151,
+     "ci": [
+      0.074,
+      0.228
+     ],
+     "win": 0.285,
+     "mfe": null,
+     "mae": null
+    }
+   },
+   "fvg_fill": {
+    "with": {
+     "n": 2,
+     "avgR": -0.428,
+     "ci": [
+      -1,
+      0.143
+     ],
+     "win": 0.5,
+     "mfe": null,
+     "mae": null
+    },
+    "without": {
+     "n": 945,
+     "avgR": 0.164,
+     "ci": [
+      0.089,
+      0.236
+     ],
+     "win": 0.289,
+     "mfe": null,
+     "mae": null
+    }
+   },
+   "squeeze_release": {
+    "with": {
+     "n": 107,
+     "avgR": 0.151,
+     "ci": [
+      -0.055,
+      0.351
+     ],
+     "win": 0.308,
+     "mfe": null,
+     "mae": null
+    },
+    "without": {
+     "n": 840,
+     "avgR": 0.164,
+     "ci": [
+      0.085,
+      0.243
+     ],
+     "win": 0.287,
+     "mfe": null,
+     "mae": null
+    }
+   },
+   "breakout_retest": {
+    "with": {
+     "n": 1,
+     "avgR": 0,
+     "ci": [
+      0,
+      0
+     ],
+     "win": 0,
+     "mfe": null,
+     "mae": null
+    },
+    "without": {
+     "n": 946,
+     "avgR": 0.163,
+     "ci": [
+      0.089,
+      0.235
+     ],
+     "win": 0.29,
+     "mfe": null,
+     "mae": null
+    }
+   },
+   "pullback_trend": {
+    "with": {
+     "n": 138,
+     "avgR": 0.352,
+     "ci": [
+      0.173,
+      0.533
+     ],
+     "win": 0.399,
+     "mfe": null,
+     "mae": null
+    },
+    "without": {
+     "n": 809,
+     "avgR": 0.13,
+     "ci": [
+      0.049,
+      0.209
+     ],
+     "win": 0.271,
+     "mfe": null,
+     "mae": null
+    }
+   },
+   "sweep_spring": {
+    "with": {
+     "n": 149,
+     "avgR": 0.306,
+     "ci": [
+      0.108,
+      0.49
+     ],
+     "win": 0.322,
+     "mfe": null,
+     "mae": null
+    },
+    "without": {
+     "n": 798,
+     "avgR": 0.136,
+     "ci": [
+      0.048,
+      0.21
+     ],
+     "win": 0.283,
+     "mfe": null,
+     "mae": null
+    }
+   },
+   "divergence": {
+    "with": {
+     "n": 81,
+     "avgR": -0.09,
+     "ci": [
+      -0.263,
+      0.09
+     ],
+     "win": 0.272,
+     "mfe": null,
+     "mae": null
+    },
+    "without": {
+     "n": 866,
+     "avgR": 0.186,
+     "ci": [
+      0.11,
+      0.259
+     ],
+     "win": 0.291,
+     "mfe": null,
+     "mae": null
+    }
+   },
+   "rs_leader": {
+    "with": {
+     "n": 65,
+     "avgR": 0.359,
+     "ci": [
+      0.108,
+      0.655
+     ],
+     "win": 0.369,
+     "mfe": null,
+     "mae": null
+    },
+    "without": {
+     "n": 882,
+     "avgR": 0.148,
+     "ci": [
+      0.07,
+      0.227
+     ],
+     "win": 0.283,
+     "mfe": null,
+     "mae": null
+    }
+   },
+   "trend_ride": {
+    "with": {
+     "n": 4,
+     "avgR": 0.372,
+     "ci": [
+      -0.5,
+      1.243
+     ],
+     "win": 0.25,
+     "mfe": null,
+     "mae": null
+    },
+    "without": {
+     "n": 943,
+     "avgR": 0.162,
+     "ci": [
+      0.088,
+      0.24
+     ],
+     "win": 0.29,
+     "mfe": null,
+     "mae": null
+    }
+   },
+   "funding_reset": {
+    "with": {
+     "n": 176,
+     "avgR": 0.194,
+     "ci": [
+      0.032,
+      0.366
+     ],
+     "win": 0.278,
+     "mfe": null,
+     "mae": null
+    },
+    "without": {
+     "n": 771,
+     "avgR": 0.155,
+     "ci": [
+      0.076,
+      0.244
+     ],
+     "win": 0.292,
+     "mfe": null,
+     "mae": null
+    }
+   }
+  },
+  "signalsWorst": [
+   {
+    "signal": "rsi-divergence-confirmed.bull",
+    "n": 65,
+    "avgR": -0.158,
+    "ci": [
+     -0.344,
+     0.034
+    ],
+    "win": 0.277,
+    "mfe": null,
+    "mae": null
+   },
+   {
+    "signal": "double-bottom-top.bottom",
+    "n": 133,
+    "avgR": -0.057,
+    "ci": [
+     -0.224,
+     0.109
+    ],
+    "win": 0.248,
+    "mfe": null,
+    "mae": null
+   },
+   {
+    "signal": "round-number-proximity.break-up",
+    "n": 144,
+    "avgR": 0.004,
+    "ci": [
+     -0.151,
+     0.175
+    ],
+    "win": 0.243,
+    "mfe": null,
+    "mae": null
+   },
+   {
+    "signal": "tsmom-return.L6.bull",
+    "n": 162,
+    "avgR": 0.027,
+    "ci": [
+     -0.121,
+     0.166
+    ],
+    "win": 0.253,
+    "mfe": null,
+    "mae": null
+   },
+   {
+    "signal": "ma-ratio.N5.bull",
+    "n": 209,
+    "avgR": 0.087,
+    "ci": [
+     -0.058,
+     0.241
+    ],
+    "win": 0.244,
+    "mfe": null,
+    "mae": null
+   }
+  ],
+  "signalsBest": [
+   {
+    "signal": "donchian-ensemble-breakout.bull",
+    "n": 69,
+    "avgR": 0.883,
+    "ci": [
+     0.512,
+     1.235
+    ],
+    "win": 0.362,
+    "mfe": null,
+    "mae": null
+   },
+   {
+    "signal": "taker-buy-imbalance.n3.bull",
+    "n": 102,
+    "avgR": 0.568,
+    "ci": [
+     0.244,
+     0.919
+    ],
+    "win": 0.353,
+    "mfe": null,
+    "mae": null
+   },
+   {
+    "signal": "supertrend-flip.bull",
+    "n": 181,
+    "avgR": 0.443,
+    "ci": [
+     0.297,
+     0.606
+    ],
+    "win": 0.414,
+    "mfe": null,
+    "mae": null
+   },
+   {
+    "signal": "ma-ratio.N50.bull",
+    "n": 246,
+    "avgR": 0.426,
+    "ci": [
+     0.282,
+     0.58
+    ],
+    "win": 0.382,
+    "mfe": null,
+    "mae": null
+   },
+   {
+    "signal": "volume-thrust.bull",
+    "n": 57,
+    "avgR": 0.421,
+    "ci": [
+     0.167,
+     0.667
+    ],
+    "win": 0.421,
+    "mfe": null,
+    "mae": null
+   }
+  ],
+  "signalsTested": 21,
+  "losers": {
+   "n": 453,
+   "reached1R": 0.002,
+   "reachedHalfR": 0.331,
+   "medianMfe": 0.346,
+   "highAtr": 0.115,
+   "htfDown": 0.786,
+   "trendDown": 0.521,
+   "confirmed": 0.163,
+   "roomLt1R": 0.453,
+   "downHighVol": 0.181,
+   "q4": 0.026
+  },
+  "winners": {
+   "n": 274,
+   "reached1R": 0.942,
+   "reachedHalfR": 0.993,
+   "medianMfe": 2.764,
+   "highAtr": 0.146,
+   "htfDown": 0.726,
+   "trendDown": 0.383,
+   "confirmed": 0.172,
+   "roomLt1R": 0.599,
+   "downHighVol": 0.197,
+   "q4": 0.026
+  }
+ },
+ "gold": {
+  "all": {
+   "n": 36,
+   "avgR": 0.225,
+   "ci": [
+    -0.088,
+    0.566
+   ],
+   "win": 0.333,
+   "mfe": 1.56,
+   "mae": -0.848
+  },
+  "dims": {
+   "regime": {
+    "down_highvol": {
+     "n": 6,
+     "avgR": -0.59,
+     "ci": [
+      -0.833,
+      -0.271
+     ],
+     "win": 0.167,
+     "mfe": 0.603,
+     "mae": -1.101
+    },
+    "down_lowvol": {
+     "n": 10,
+     "avgR": 0.801,
+     "ci": [
+      0.013,
+      1.634
+     ],
+     "win": 0.4,
+     "mfe": 2.416,
+     "mae": -0.828
+    },
+    "up_highvol": {
+     "n": 10,
+     "avgR": 0.249,
+     "ci": [
+      -0.129,
+      0.624
+     ],
+     "win": 0.5,
+     "mfe": 1.392,
+     "mae": -0.732
+    },
+    "up_lowvol": {
+     "n": 10,
+     "avgR": 0.116,
+     "ci": [
+      -0.5,
+      0.828
+     ],
+     "win": 0.2,
+     "mfe": 1.445,
+     "mae": -0.83
+    }
+   },
+   "htf": {
+    "htf_down": {
+     "n": 24,
+     "avgR": 0.39,
+     "ci": [
+      -0.047,
+      0.835
+     ],
+     "win": 0.333,
+     "mfe": 1.739,
+     "mae": -0.811
+    },
+    "htf_none": {
+     "n": 2,
+     "avgR": 0.264,
+     "ci": [
+      -1,
+      1.528
+     ],
+     "win": 0.5,
+     "mfe": 2.174,
+     "mae": -1.403
+    },
+    "htf_up": {
+     "n": 10,
+     "avgR": -0.178,
+     "ci": [
+      -0.456,
+      0.132
+     ],
+     "win": 0.3,
+     "mfe": 1.007,
+     "mae": -0.826
+    }
+   },
+   "group": {
+    "gold": {
+     "n": 36,
+     "avgR": 0.225,
+     "ci": [
+      -0.088,
+      0.566
+     ],
+     "win": 0.333,
+     "mfe": 1.56,
+     "mae": -0.848
+    }
+   },
+   "atrBucket": {
+    "high": {
+     "n": 10,
+     "avgR": 0.103,
+     "ci": [
+      -0.356,
+      0.573
+     ],
+     "win": 0.3,
+     "mfe": 1.27,
+     "mae": -0.774
+    },
+    "low": {
+     "n": 8,
+     "avgR": -0.274,
+     "ci": [
+      -0.777,
+      0.203
+     ],
+     "win": 0.25,
+     "mfe": 1,
+     "mae": -1.117
+    },
+    "mid": {
+     "n": 18,
+     "avgR": 0.515,
+     "ci": [
+      -0.03,
+      1.03
+     ],
+     "win": 0.389,
+     "mfe": 1.969,
+     "mae": -0.769
+    }
+   },
+   "session": {
+    "asia": {
+     "n": 1,
+     "avgR": -1,
+     "ci": [
+      -1,
+      -1
+     ],
+     "win": 0,
+     "mfe": 0.486,
+     "mae": -1.296
+    },
+    "daily": {
+     "n": 6,
+     "avgR": 0.259,
+     "ci": [
+      -0.329,
+      0.931
+     ],
+     "win": 0.333,
+     "mfe": 1.686,
+     "mae": -0.93
+    },
+    "europe": {
+     "n": 9,
+     "avgR": -0.067,
+     "ci": [
+      -0.59,
+      0.451
+     ],
+     "win": 0.333,
+     "mfe": 1.276,
+     "mae": -0.899
+    },
+    "us": {
+     "n": 20,
+     "avgR": 0.408,
+     "ci": [
+      -0.034,
+      0.878
+     ],
+     "win": 0.35,
+     "mfe": 1.703,
+     "mae": -0.778
+    }
+   },
+   "trend": {
+    "down": {
+     "n": 11,
+     "avgR": 0.939,
+     "ci": [
+      0.201,
+      1.8
+     ],
+     "win": 0.364,
+     "mfe": 2.587,
+     "mae": -0.776
+    },
+    "mixed": {
+     "n": 17,
+     "avgR": -0.275,
+     "ci": [
+      -0.569,
+      0.008
+     ],
+     "win": 0.176,
+     "mfe": 0.958,
+     "mae": -0.908
+    },
+    "up": {
+     "n": 8,
+     "avgR": 0.307,
+     "ci": [
+      -0.236,
+      0.784
+     ],
+     "win": 0.625,
+     "mfe": 1.424,
+     "mae": -0.818
+    }
+   },
+   "confPos": {
+    "confirmed": {
+     "n": 8,
+     "avgR": 0.946,
+     "ci": [
+      0.199,
+      1.714
+     ],
+     "win": 0.625,
+     "mfe": 2.064,
+     "mae": -0.722
+    },
+    "unconfirmed": {
+     "n": 28,
+     "avgR": 0.019,
+     "ci": [
+      -0.292,
+      0.374
+     ],
+     "win": 0.25,
+     "mfe": 1.415,
+     "mae": -0.884
+    }
+   },
+   "confNeg": {
+    "no_other": {
+     "n": 22,
+     "avgR": 0.172,
+     "ci": [
+      -0.255,
+      0.656
+     ],
+     "win": 0.227,
+     "mfe": 1.636,
+     "mae": -0.873
+    },
+    "other_fired": {
+     "n": 14,
+     "avgR": 0.309,
+     "ci": [
+      -0.099,
+      0.692
+     ],
+     "win": 0.5,
+     "mfe": 1.44,
+     "mae": -0.808
+    }
+   },
+   "rpQ": {
+    "q0": {
+     "n": 1,
+     "avgR": -1,
+     "ci": [
+      -1,
+      -1
+     ],
+     "win": 0,
+     "mfe": 0.338,
+     "mae": -1.015
+    },
+    "q1": {
+     "n": 12,
+     "avgR": 0.381,
+     "ci": [
+      -0.23,
+      1.06
+     ],
+     "win": 0.333,
+     "mfe": 1.955,
+     "mae": -0.881
+    },
+    "q2": {
+     "n": 14,
+     "avgR": 0.291,
+     "ci": [
+      -0.164,
+      0.782
+     ],
+     "win": 0.357,
+     "mfe": 1.512,
+     "mae": -0.795
+    },
+    "q3": {
+     "n": 8,
+     "avgR": 0.064,
+     "ci": [
+      -0.454,
+      0.607
+     ],
+     "win": 0.375,
+     "mfe": 1.337,
+     "mae": -0.867
+    },
+    "q4": {
+     "n": 1,
+     "avgR": -0.047,
+     "ci": [
+      -0.047,
+      -0.047
+     ],
+     "win": 0,
+     "mfe": 0.47,
+     "mae": -0.869
+    }
+   },
+   "room": {
+    "1to3R": {
+     "n": 15,
+     "avgR": 0.736,
+     "ci": [
+      0.07,
+      1.396
+     ],
+     "win": 0.4,
+     "mfe": 2.246,
+     "mae": -0.859
+    },
+    "gt3R": {
+     "n": 2,
+     "avgR": -0.5,
+     "ci": [
+      -1,
+      0
+     ],
+     "win": 0,
+     "mfe": 0.804,
+     "mae": -0.723
+    },
+    "lt1R": {
+     "n": 19,
+     "avgR": -0.102,
+     "ci": [
+      -0.409,
+      0.218
+     ],
+     "win": 0.316,
+     "mfe": 1.098,
+     "mae": -0.852
+    }
+   },
+   "tf": {
+    "4h": {
+     "n": 30,
+     "avgR": 0.218,
+     "ci": [
+      -0.128,
+      0.586
+     ],
+     "win": 0.333,
+     "mfe": null,
+     "mae": null
+    },
+    "1d": {
+     "n": 6,
+     "avgR": 0.259,
+     "ci": [
+      -0.329,
+      0.931
+     ],
+     "win": 0.333,
+     "mfe": null,
+     "mae": null
+    }
+   }
+  },
+  "detectors": {
+   "volume_thrust": {
+    "with": {
+     "n": 4,
+     "avgR": 2.061,
+     "ci": [
+      1.225,
+      2.897
+     ],
+     "win": 1,
+     "mfe": null,
+     "mae": null
+    },
+    "without": {
+     "n": 32,
+     "avgR": -0.004,
+     "ci": [
+      -0.299,
+      0.329
+     ],
+     "win": 0.25,
+     "mfe": null,
+     "mae": null
+    }
+   },
+   "fvg_fill": {
+    "with": {
+     "n": 0,
+     "avgR": null,
+     "ci": [
+      0,
+      0
+     ],
+     "win": 0,
+     "mfe": null,
+     "mae": null
+    },
+    "without": {
+     "n": 36,
+     "avgR": 0.225,
+     "ci": [
+      -0.088,
+      0.566
+     ],
+     "win": 0.333,
+     "mfe": null,
+     "mae": null
+    }
+   },
+   "squeeze_release": {
+    "with": {
+     "n": 5,
+     "avgR": 0.024,
+     "ci": [
+      -0.526,
+      0.667
+     ],
+     "win": 0.4,
+     "mfe": null,
+     "mae": null
+    },
+    "without": {
+     "n": 31,
+     "avgR": 0.258,
+     "ci": [
+      -0.093,
+      0.639
+     ],
+     "win": 0.323,
+     "mfe": null,
+     "mae": null
+    }
+   },
+   "breakout_retest": {
+    "with": {
+     "n": 0,
+     "avgR": null,
+     "ci": [
+      0,
+      0
+     ],
+     "win": 0,
+     "mfe": null,
+     "mae": null
+    },
+    "without": {
+     "n": 36,
+     "avgR": 0.225,
+     "ci": [
+      -0.088,
+      0.566
+     ],
+     "win": 0.333,
+     "mfe": null,
+     "mae": null
+    }
+   },
+   "pullback_trend": {
+    "with": {
+     "n": 8,
+     "avgR": 0.307,
+     "ci": [
+      -0.236,
+      0.784
+     ],
+     "win": 0.625,
+     "mfe": null,
+     "mae": null
+    },
+    "without": {
+     "n": 28,
+     "avgR": 0.202,
+     "ci": [
+      -0.173,
+      0.591
+     ],
+     "win": 0.25,
+     "mfe": null,
+     "mae": null
+    }
+   },
+   "sweep_spring": {
+    "with": {
+     "n": 9,
+     "avgR": 0.512,
+     "ci": [
+      0.054,
+      0.993
+     ],
+     "win": 0.556,
+     "mfe": null,
+     "mae": null
+    },
+    "without": {
+     "n": 27,
+     "avgR": 0.13,
+     "ci": [
+      -0.267,
+      0.531
+     ],
+     "win": 0.259,
+     "mfe": null,
+     "mae": null
+    }
+   },
+   "divergence": {
+    "with": {
+     "n": 2,
+     "avgR": 0.185,
+     "ci": [
+      -1,
+      1.371
+     ],
+     "win": 0.5,
+     "mfe": null,
+     "mae": null
+    },
+    "without": {
+     "n": 34,
+     "avgR": 0.228,
+     "ci": [
+      -0.096,
+      0.572
+     ],
+     "win": 0.324,
+     "mfe": null,
+     "mae": null
+    }
+   },
+   "rs_leader": {
+    "with": {
+     "n": 0,
+     "avgR": null,
+     "ci": [
+      0,
+      0
+     ],
+     "win": 0,
+     "mfe": null,
+     "mae": null
+    },
+    "without": {
+     "n": 36,
+     "avgR": 0.225,
+     "ci": [
+      -0.088,
+      0.566
+     ],
+     "win": 0.333,
+     "mfe": null,
+     "mae": null
+    }
+   },
+   "trend_ride": {
+    "with": {
+     "n": 1,
+     "avgR": 2.028,
+     "ci": [
+      2.0277,
+      2.0277
+     ],
+     "win": 1,
+     "mfe": null,
+     "mae": null
+    },
+    "without": {
+     "n": 35,
+     "avgR": 0.174,
+     "ci": [
+      -0.118,
+      0.512
+     ],
+     "win": 0.314,
+     "mfe": null,
+     "mae": null
+    }
+   },
+   "funding_reset": {
+    "with": {
+     "n": 0,
+     "avgR": null,
+     "ci": [
+      0,
+      0
+     ],
+     "win": 0,
+     "mfe": null,
+     "mae": null
+    },
+    "without": {
+     "n": 36,
+     "avgR": 0.225,
+     "ci": [
+      -0.088,
+      0.566
+     ],
+     "win": 0.333,
+     "mfe": null,
+     "mae": null
+    }
+   }
+  },
+  "signalsWorst": [],
+  "signalsBest": [],
+  "signalsTested": 0,
+  "losers": {
+   "n": 16,
+   "reached1R": 0,
+   "reachedHalfR": 0.188,
+   "medianMfe": 0.389,
+   "highAtr": 0.313,
+   "htfDown": 0.625,
+   "trendDown": 0.188,
+   "confirmed": 0.188,
+   "roomLt1R": 0.625,
+   "downHighVol": 0.25,
+   "q4": 0.063
+  },
+  "winners": {
+   "n": 12,
+   "reached1R": 1,
+   "reachedHalfR": 1,
+   "medianMfe": 3.166,
+   "highAtr": 0.25,
+   "htfDown": 0.667,
+   "trendDown": 0.333,
+   "confirmed": 0.417,
+   "roomLt1R": 0.5,
+   "downHighVol": 0.083,
+   "q4": 0
+  }
+ }
+}

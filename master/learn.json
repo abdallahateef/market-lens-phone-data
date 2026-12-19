@@ -1,0 +1,10 @@
+{
+  "schema": "learn@1",
+  "asOf": 1796889600000,
+  "k": 180,
+  "minN": 30,
+  "cells": [],
+  "suppressedCells": 2,
+  "notes": 4,
+  "statement": "Descriptions of past trades, not odds and not an input to any verdict. Shares are shrunk toward the engine and TF pool."
+}

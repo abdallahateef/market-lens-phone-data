@@ -1,0 +1,3554 @@
+{
+  "version": 1,
+  "blocks": [
+    {
+      "detector": "revpro",
+      "regime": "up_lowvol",
+      "tf": "15m",
+      "market": "crypto",
+      "n": 22,
+      "meanR": 0.332,
+      "blocked": false,
+      "window": {
+        "from": "2024-12-12",
+        "to": "2026-11-03"
+      }
+    },
+    {
+      "detector": "revpro",
+      "regime": "up_highvol",
+      "tf": "15m",
+      "market": "crypto",
+      "n": 11,
+      "meanR": 1.087,
+      "blocked": false,
+      "window": {
+        "from": "2025-03-04",
+        "to": "2026-09-25"
+      }
+    },
+    {
+      "detector": "revpro",
+      "regime": "down_lowvol",
+      "tf": "15m",
+      "market": "crypto",
+      "n": 18,
+      "meanR": 0.202,
+      "blocked": false,
+      "window": {
+        "from": "2025-11-16",
+        "to": "2026-11-10"
+      }
+    },
+    {
+      "detector": "revpro",
+      "regime": "down_highvol",
+      "tf": "15m",
+      "market": "crypto",
+      "n": 24,
+      "meanR": 0.202,
+      "blocked": false,
+      "window": {
+        "from": "2025-03-12",
+        "to": "2026-12-04"
+      }
+    },
+    {
+      "detector": "breakout_retest",
+      "regime": "up_lowvol",
+      "tf": "15m",
+      "market": "crypto",
+      "n": 551,
+      "meanR": -0.021,
+      "blocked": true,
+      "window": {
+        "from": "2024-12-12",
+        "to": "2026-11-05"
+      }
+    },
+    {
+      "detector": "breakout_retest",
+      "regime": "up_highvol",
+      "tf": "15m",
+      "market": "crypto",
+      "n": 142,
+      "meanR": -0.006,
+      "blocked": true,
+      "window": {
+        "from": "2024-12-11",
+        "to": "2026-09-25"
+      }
+    },
+    {
+      "detector": "breakout_retest",
+      "regime": "down_lowvol",
+      "tf": "15m",
+      "market": "crypto",
+      "n": 205,
+      "meanR": -0.122,
+      "blocked": true,
+      "window": {
+        "from": "2025-02-27",
+        "to": "2026-11-11"
+      }
+    },
+    {
+      "detector": "breakout_retest",
+      "regime": "down_highvol",
+      "tf": "15m",
+      "market": "crypto",
+      "n": 319,
+      "meanR": 0.027,
+      "blocked": false,
+      "window": {
+        "from": "2025-03-10",
+        "to": "2026-12-01"
+      }
+    },
+    {
+      "detector": "pullback_trend",
+      "regime": "up_lowvol",
+      "tf": "15m",
+      "market": "crypto",
+      "n": 1132,
+      "meanR": 0.042,
+      "blocked": false,
+      "window": {
+        "from": "2024-12-12",
+        "to": "2026-11-05"
+      }
+    },
+    {
+      "detector": "pullback_trend",
+      "regime": "up_highvol",
+      "tf": "15m",
+      "market": "crypto",
+      "n": 357,
+      "meanR": 0.001,
+      "blocked": false,
+      "window": {
+        "from": "2024-12-11",
+        "to": "2026-09-28"
+      }
+    },
+    {
+      "detector": "pullback_trend",
+      "regime": "down_lowvol",
+      "tf": "15m",
+      "market": "crypto",
+      "n": 517,
+      "meanR": 0.008,
+      "blocked": false,
+      "window": {
+        "from": "2025-02-28",
+        "to": "2026-11-08"
+      }
+    },
+    {
+      "detector": "pullback_trend",
+      "regime": "down_highvol",
+      "tf": "15m",
+      "market": "crypto",
+      "n": 748,
+      "meanR": -0.003,
+      "blocked": true,
+      "window": {
+        "from": "2025-03-12",
+        "to": "2026-12-03"
+      }
+    },
+    {
+      "detector": "sweep_spring",
+      "regime": "up_lowvol",
+      "tf": "15m",
+      "market": "crypto",
+      "n": 2519,
+      "meanR": -0.044,
+      "blocked": true,
+      "window": {
+        "from": "2024-12-12",
+        "to": "2026-11-06"
+      }
+    },
+    {
+      "detector": "sweep_spring",
+      "regime": "up_highvol",
+      "tf": "15m",
+      "market": "crypto",
+      "n": 749,
+      "meanR": -0.007,
+      "blocked": true,
+      "window": {
+        "from": "2024-12-09",
+        "to": "2026-09-28"
+      }
+    },
+    {
+      "detector": "sweep_spring",
+      "regime": "down_lowvol",
+      "tf": "15m",
+      "market": "crypto",
+      "n": 1306,
+      "meanR": -0.055,
+      "blocked": true,
+      "window": {
+        "from": "2025-02-27",
+        "to": "2026-11-15"
+      }
+    },
+    {
+      "detector": "sweep_spring",
+      "regime": "down_highvol",
+      "tf": "15m",
+      "market": "crypto",
+      "n": 1856,
+      "meanR": -0.053,
+      "blocked": true,
+      "window": {
+        "from": "2025-03-10",
+        "to": "2026-12-06"
+      }
+    },
+    {
+      "detector": "fvg_fill",
+      "regime": "up_lowvol",
+      "tf": "15m",
+      "market": "crypto",
+      "n": 312,
+      "meanR": 0.055,
+      "blocked": false,
+      "window": {
+        "from": "2024-12-12",
+        "to": "2026-11-05"
+      }
+    },
+    {
+      "detector": "fvg_fill",
+      "regime": "up_highvol",
+      "tf": "15m",
+      "market": "crypto",
+      "n": 112,
+      "meanR": 0.129,
+      "blocked": false,
+      "window": {
+        "from": "2024-12-09",
+        "to": "2026-09-27"
+      }
+    },
+    {
+      "detector": "fvg_fill",
+      "regime": "down_lowvol",
+      "tf": "15m",
+      "market": "crypto",
+      "n": 160,
+      "meanR": -0.009,
+      "blocked": true,
+      "window": {
+        "from": "2025-02-27",
+        "to": "2026-11-08"
+      }
+    },
+    {
+      "detector": "fvg_fill",
+      "regime": "down_highvol",
+      "tf": "15m",
+      "market": "crypto",
+      "n": 194,
+      "meanR": 0.081,
+      "blocked": false,
+      "window": {
+        "from": "2025-03-11",
+        "to": "2026-12-06"
+      }
+    },
+    {
+      "detector": "divergence",
+      "regime": "up_lowvol",
+      "tf": "15m",
+      "market": "crypto",
+      "n": 156,
+      "meanR": -0.162,
+      "blocked": true,
+      "window": {
+        "from": "2024-12-14",
+        "to": "2026-11-05"
+      }
+    },
+    {
+      "detector": "divergence",
+      "regime": "up_highvol",
+      "tf": "15m",
+      "market": "crypto",
+      "n": 44,
+      "meanR": -0.314,
+      "blocked": true,
+      "window": {
+        "from": "2024-12-08",
+        "to": "2026-09-23"
+      }
+    },
+    {
+      "detector": "divergence",
+      "regime": "down_lowvol",
+      "tf": "15m",
+      "market": "crypto",
+      "n": 86,
+      "meanR": -0.202,
+      "blocked": true,
+      "window": {
+        "from": "2025-02-28",
+        "to": "2026-11-15"
+      }
+    },
+    {
+      "detector": "divergence",
+      "regime": "down_highvol",
+      "tf": "15m",
+      "market": "crypto",
+      "n": 103,
+      "meanR": -0.099,
+      "blocked": true,
+      "window": {
+        "from": "2025-03-10",
+        "to": "2026-12-04"
+      }
+    },
+    {
+      "detector": "squeeze_release",
+      "regime": "up_lowvol",
+      "tf": "15m",
+      "market": "crypto",
+      "n": 979,
+      "meanR": 0.004,
+      "blocked": false,
+      "window": {
+        "from": "2024-12-12",
+        "to": "2026-11-05"
+      }
+    },
+    {
+      "detector": "squeeze_release",
+      "regime": "up_highvol",
+      "tf": "15m",
+      "market": "crypto",
+      "n": 355,
+      "meanR": 0.024,
+      "blocked": false,
+      "window": {
+        "from": "2024-12-08",
+        "to": "2026-09-27"
+      }
+    },
+    {
+      "detector": "squeeze_release",
+      "regime": "down_lowvol",
+      "tf": "15m",
+      "market": "crypto",
+      "n": 490,
+      "meanR": -0.061,
+      "blocked": true,
+      "window": {
+        "from": "2025-02-27",
+        "to": "2026-11-12"
+      }
+    },
+    {
+      "detector": "squeeze_release",
+      "regime": "down_highvol",
+      "tf": "15m",
+      "market": "crypto",
+      "n": 786,
+      "meanR": -0.023,
+      "blocked": true,
+      "window": {
+        "from": "2025-03-10",
+        "to": "2026-12-06"
+      }
+    },
+    {
+      "detector": "rs_leader",
+      "regime": "up_lowvol",
+      "tf": "15m",
+      "market": "crypto",
+      "n": 863,
+      "meanR": 0.103,
+      "blocked": false,
+      "window": {
+        "from": "2024-12-12",
+        "to": "2026-11-05"
+      }
+    },
+    {
+      "detector": "rs_leader",
+      "regime": "up_highvol",
+      "tf": "15m",
+      "market": "crypto",
+      "n": 285,
+      "meanR": 0.012,
+      "blocked": false,
+      "window": {
+        "from": "2024-12-11",
+        "to": "2026-09-28"
+      }
+    },
+    {
+      "detector": "rs_leader",
+      "regime": "down_lowvol",
+      "tf": "15m",
+      "market": "crypto",
+      "n": 431,
+      "meanR": -0.004,
+      "blocked": true,
+      "window": {
+        "from": "2025-02-27",
+        "to": "2026-11-13"
+      }
+    },
+    {
+      "detector": "rs_leader",
+      "regime": "down_highvol",
+      "tf": "15m",
+      "market": "crypto",
+      "n": 698,
+      "meanR": -0.067,
+      "blocked": true,
+      "window": {
+        "from": "2025-03-11",
+        "to": "2026-12-06"
+      }
+    },
+    {
+      "detector": "funding_reset",
+      "regime": "up_lowvol",
+      "tf": "15m",
+      "market": "crypto",
+      "n": 632,
+      "meanR": -0.092,
+      "blocked": true,
+      "window": {
+        "from": "2024-12-12",
+        "to": "2026-11-01"
+      }
+    },
+    {
+      "detector": "funding_reset",
+      "regime": "up_highvol",
+      "tf": "15m",
+      "market": "crypto",
+      "n": 202,
+      "meanR": -0.052,
+      "blocked": true,
+      "window": {
+        "from": "2024-12-10",
+        "to": "2026-09-27"
+      }
+    },
+    {
+      "detector": "funding_reset",
+      "regime": "down_lowvol",
+      "tf": "15m",
+      "market": "crypto",
+      "n": 210,
+      "meanR": -0.041,
+      "blocked": true,
+      "window": {
+        "from": "2025-02-27",
+        "to": "2026-11-14"
+      }
+    },
+    {
+      "detector": "funding_reset",
+      "regime": "down_highvol",
+      "tf": "15m",
+      "market": "crypto",
+      "n": 520,
+      "meanR": -0.041,
+      "blocked": true,
+      "window": {
+        "from": "2025-03-10",
+        "to": "2026-12-06"
+      }
+    },
+    {
+      "detector": "revpro",
+      "regime": "up_lowvol",
+      "tf": "1h",
+      "market": "crypto",
+      "n": 83,
+      "meanR": -0.098,
+      "blocked": false,
+      "window": {
+        "from": "2024-12-18",
+        "to": "2026-11-04"
+      }
+    },
+    {
+      "detector": "revpro",
+      "regime": "up_highvol",
+      "tf": "1h",
+      "market": "crypto",
+      "n": 35,
+      "meanR": 0.627,
+      "blocked": false,
+      "window": {
+        "from": "2024-12-08",
+        "to": "2026-09-28"
+      }
+    },
+    {
+      "detector": "revpro",
+      "regime": "down_lowvol",
+      "tf": "1h",
+      "market": "crypto",
+      "n": 49,
+      "meanR": -0.183,
+      "blocked": false,
+      "window": {
+        "from": "2025-11-17",
+        "to": "2026-11-14"
+      }
+    },
+    {
+      "detector": "revpro",
+      "regime": "down_highvol",
+      "tf": "1h",
+      "market": "crypto",
+      "n": 98,
+      "meanR": 0.074,
+      "blocked": false,
+      "window": {
+        "from": "2025-03-11",
+        "to": "2026-12-03"
+      }
+    },
+    {
+      "detector": "breakout_retest",
+      "regime": "up_lowvol",
+      "tf": "1h",
+      "market": "crypto",
+      "n": 121,
+      "meanR": 0.09,
+      "blocked": false,
+      "window": {
+        "from": "2024-12-15",
+        "to": "2026-11-05"
+      }
+    },
+    {
+      "detector": "breakout_retest",
+      "regime": "up_highvol",
+      "tf": "1h",
+      "market": "crypto",
+      "n": 29,
+      "meanR": -0.138,
+      "blocked": false,
+      "window": {
+        "from": "2025-03-05",
+        "to": "2026-09-27"
+      }
+    },
+    {
+      "detector": "breakout_retest",
+      "regime": "down_lowvol",
+      "tf": "1h",
+      "market": "crypto",
+      "n": 37,
+      "meanR": -0.172,
+      "blocked": true,
+      "window": {
+        "from": "2025-12-26",
+        "to": "2026-08-20"
+      }
+    },
+    {
+      "detector": "breakout_retest",
+      "regime": "down_highvol",
+      "tf": "1h",
+      "market": "crypto",
+      "n": 58,
+      "meanR": 0,
+      "blocked": false,
+      "window": {
+        "from": "2025-03-11",
+        "to": "2026-12-01"
+      }
+    },
+    {
+      "detector": "pullback_trend",
+      "regime": "up_lowvol",
+      "tf": "1h",
+      "market": "crypto",
+      "n": 292,
+      "meanR": 0.053,
+      "blocked": false,
+      "window": {
+        "from": "2024-12-15",
+        "to": "2026-10-29"
+      }
+    },
+    {
+      "detector": "pullback_trend",
+      "regime": "up_highvol",
+      "tf": "1h",
+      "market": "crypto",
+      "n": 106,
+      "meanR": -0.115,
+      "blocked": true,
+      "window": {
+        "from": "2025-03-03",
+        "to": "2026-09-28"
+      }
+    },
+    {
+      "detector": "pullback_trend",
+      "regime": "down_lowvol",
+      "tf": "1h",
+      "market": "crypto",
+      "n": 117,
+      "meanR": 0.172,
+      "blocked": false,
+      "window": {
+        "from": "2025-11-10",
+        "to": "2026-08-19"
+      }
+    },
+    {
+      "detector": "pullback_trend",
+      "regime": "down_highvol",
+      "tf": "1h",
+      "market": "crypto",
+      "n": 131,
+      "meanR": -0.136,
+      "blocked": true,
+      "window": {
+        "from": "2025-03-14",
+        "to": "2026-12-02"
+      }
+    },
+    {
+      "detector": "sweep_spring",
+      "regime": "up_lowvol",
+      "tf": "1h",
+      "market": "crypto",
+      "n": 594,
+      "meanR": 0.008,
+      "blocked": false,
+      "window": {
+        "from": "2024-12-15",
+        "to": "2026-11-07"
+      }
+    },
+    {
+      "detector": "sweep_spring",
+      "regime": "up_highvol",
+      "tf": "1h",
+      "market": "crypto",
+      "n": 178,
+      "meanR": -0.047,
+      "blocked": true,
+      "window": {
+        "from": "2025-03-03",
+        "to": "2026-09-28"
+      }
+    },
+    {
+      "detector": "sweep_spring",
+      "regime": "down_lowvol",
+      "tf": "1h",
+      "market": "crypto",
+      "n": 309,
+      "meanR": -0.237,
+      "blocked": true,
+      "window": {
+        "from": "2025-02-27",
+        "to": "2026-11-16"
+      }
+    },
+    {
+      "detector": "sweep_spring",
+      "regime": "down_highvol",
+      "tf": "1h",
+      "market": "crypto",
+      "n": 404,
+      "meanR": -0.006,
+      "blocked": true,
+      "window": {
+        "from": "2025-03-10",
+        "to": "2026-12-04"
+      }
+    },
+    {
+      "detector": "fvg_fill",
+      "regime": "up_lowvol",
+      "tf": "1h",
+      "market": "crypto",
+      "n": 74,
+      "meanR": 0.148,
+      "blocked": false,
+      "window": {
+        "from": "2024-12-16",
+        "to": "2026-10-23"
+      }
+    },
+    {
+      "detector": "fvg_fill",
+      "regime": "up_highvol",
+      "tf": "1h",
+      "market": "crypto",
+      "n": 22,
+      "meanR": -0.07,
+      "blocked": false,
+      "window": {
+        "from": "2025-03-08",
+        "to": "2026-09-27"
+      }
+    },
+    {
+      "detector": "fvg_fill",
+      "regime": "down_lowvol",
+      "tf": "1h",
+      "market": "crypto",
+      "n": 36,
+      "meanR": 0.008,
+      "blocked": false,
+      "window": {
+        "from": "2025-02-28",
+        "to": "2026-08-20"
+      }
+    },
+    {
+      "detector": "fvg_fill",
+      "regime": "down_highvol",
+      "tf": "1h",
+      "market": "crypto",
+      "n": 40,
+      "meanR": -0.023,
+      "blocked": true,
+      "window": {
+        "from": "2025-03-15",
+        "to": "2026-12-02"
+      }
+    },
+    {
+      "detector": "divergence",
+      "regime": "up_lowvol",
+      "tf": "1h",
+      "market": "crypto",
+      "n": 30,
+      "meanR": -0.229,
+      "blocked": true,
+      "window": {
+        "from": "2024-12-19",
+        "to": "2026-11-04"
+      }
+    },
+    {
+      "detector": "divergence",
+      "regime": "up_highvol",
+      "tf": "1h",
+      "market": "crypto",
+      "n": 5,
+      "meanR": 0.791,
+      "blocked": false,
+      "window": {
+        "from": "2025-03-04",
+        "to": "2026-09-26"
+      }
+    },
+    {
+      "detector": "divergence",
+      "regime": "down_lowvol",
+      "tf": "1h",
+      "market": "crypto",
+      "n": 27,
+      "meanR": -0.267,
+      "blocked": false,
+      "window": {
+        "from": "2025-02-27",
+        "to": "2026-11-10"
+      }
+    },
+    {
+      "detector": "divergence",
+      "regime": "down_highvol",
+      "tf": "1h",
+      "market": "crypto",
+      "n": 42,
+      "meanR": 0.09,
+      "blocked": false,
+      "window": {
+        "from": "2025-03-11",
+        "to": "2026-11-27"
+      }
+    },
+    {
+      "detector": "squeeze_release",
+      "regime": "up_lowvol",
+      "tf": "1h",
+      "market": "crypto",
+      "n": 301,
+      "meanR": 0.102,
+      "blocked": false,
+      "window": {
+        "from": "2024-12-13",
+        "to": "2026-11-05"
+      }
+    },
+    {
+      "detector": "squeeze_release",
+      "regime": "up_highvol",
+      "tf": "1h",
+      "market": "crypto",
+      "n": 66,
+      "meanR": 0.327,
+      "blocked": false,
+      "window": {
+        "from": "2025-03-06",
+        "to": "2026-09-27"
+      }
+    },
+    {
+      "detector": "squeeze_release",
+      "regime": "down_lowvol",
+      "tf": "1h",
+      "market": "crypto",
+      "n": 155,
+      "meanR": 0.211,
+      "blocked": false,
+      "window": {
+        "from": "2025-11-10",
+        "to": "2026-11-11"
+      }
+    },
+    {
+      "detector": "squeeze_release",
+      "regime": "down_highvol",
+      "tf": "1h",
+      "market": "crypto",
+      "n": 218,
+      "meanR": -0.063,
+      "blocked": true,
+      "window": {
+        "from": "2025-03-12",
+        "to": "2026-12-02"
+      }
+    },
+    {
+      "detector": "rs_leader",
+      "regime": "up_lowvol",
+      "tf": "1h",
+      "market": "crypto",
+      "n": 221,
+      "meanR": 0.227,
+      "blocked": false,
+      "window": {
+        "from": "2024-12-17",
+        "to": "2026-11-05"
+      }
+    },
+    {
+      "detector": "rs_leader",
+      "regime": "up_highvol",
+      "tf": "1h",
+      "market": "crypto",
+      "n": 78,
+      "meanR": -0.405,
+      "blocked": true,
+      "window": {
+        "from": "2025-03-03",
+        "to": "2026-09-28"
+      }
+    },
+    {
+      "detector": "rs_leader",
+      "regime": "down_lowvol",
+      "tf": "1h",
+      "market": "crypto",
+      "n": 126,
+      "meanR": -0.228,
+      "blocked": true,
+      "window": {
+        "from": "2025-11-10",
+        "to": "2026-11-11"
+      }
+    },
+    {
+      "detector": "rs_leader",
+      "regime": "down_highvol",
+      "tf": "1h",
+      "market": "crypto",
+      "n": 161,
+      "meanR": -0.088,
+      "blocked": true,
+      "window": {
+        "from": "2025-03-10",
+        "to": "2026-12-04"
+      }
+    },
+    {
+      "detector": "volume_thrust",
+      "regime": "up_lowvol",
+      "tf": "1h",
+      "market": "crypto",
+      "n": 325,
+      "meanR": 0.028,
+      "blocked": false,
+      "window": {
+        "from": "2024-12-15",
+        "to": "2026-11-05"
+      }
+    },
+    {
+      "detector": "volume_thrust",
+      "regime": "up_highvol",
+      "tf": "1h",
+      "market": "crypto",
+      "n": 95,
+      "meanR": 0.218,
+      "blocked": false,
+      "window": {
+        "from": "2025-03-06",
+        "to": "2026-09-27"
+      }
+    },
+    {
+      "detector": "volume_thrust",
+      "regime": "down_lowvol",
+      "tf": "1h",
+      "market": "crypto",
+      "n": 143,
+      "meanR": 0.026,
+      "blocked": false,
+      "window": {
+        "from": "2025-11-10",
+        "to": "2026-11-10"
+      }
+    },
+    {
+      "detector": "volume_thrust",
+      "regime": "down_highvol",
+      "tf": "1h",
+      "market": "crypto",
+      "n": 193,
+      "meanR": 0.177,
+      "blocked": false,
+      "window": {
+        "from": "2025-03-11",
+        "to": "2026-12-04"
+      }
+    },
+    {
+      "detector": "funding_reset",
+      "regime": "up_lowvol",
+      "tf": "1h",
+      "market": "crypto",
+      "n": 286,
+      "meanR": 0.01,
+      "blocked": false,
+      "window": {
+        "from": "2024-12-15",
+        "to": "2026-11-01"
+      }
+    },
+    {
+      "detector": "funding_reset",
+      "regime": "up_highvol",
+      "tf": "1h",
+      "market": "crypto",
+      "n": 90,
+      "meanR": -0.116,
+      "blocked": true,
+      "window": {
+        "from": "2025-03-03",
+        "to": "2026-09-28"
+      }
+    },
+    {
+      "detector": "funding_reset",
+      "regime": "down_lowvol",
+      "tf": "1h",
+      "market": "crypto",
+      "n": 120,
+      "meanR": -0.158,
+      "blocked": true,
+      "window": {
+        "from": "2025-02-27",
+        "to": "2026-11-14"
+      }
+    },
+    {
+      "detector": "funding_reset",
+      "regime": "down_highvol",
+      "tf": "1h",
+      "market": "crypto",
+      "n": 221,
+      "meanR": -0.11,
+      "blocked": true,
+      "window": {
+        "from": "2025-03-10",
+        "to": "2026-12-05"
+      }
+    },
+    {
+      "detector": "revpro",
+      "regime": "up_lowvol",
+      "tf": "4h",
+      "market": "crypto",
+      "n": 194,
+      "meanR": 0.075,
+      "blocked": false,
+      "window": {
+        "from": "2024-07-03",
+        "to": "2026-11-10"
+      }
+    },
+    {
+      "detector": "revpro",
+      "regime": "up_highvol",
+      "tf": "4h",
+      "market": "crypto",
+      "n": 44,
+      "meanR": 0.44,
+      "blocked": false,
+      "window": {
+        "from": "2024-07-26",
+        "to": "2026-09-21"
+      }
+    },
+    {
+      "detector": "revpro",
+      "regime": "down_lowvol",
+      "tf": "4h",
+      "market": "crypto",
+      "n": 96,
+      "meanR": 0.301,
+      "blocked": false,
+      "window": {
+        "from": "2024-07-08",
+        "to": "2026-11-14"
+      }
+    },
+    {
+      "detector": "revpro",
+      "regime": "down_highvol",
+      "tf": "4h",
+      "market": "crypto",
+      "n": 210,
+      "meanR": 0.052,
+      "blocked": false,
+      "window": {
+        "from": "2024-08-06",
+        "to": "2026-12-04"
+      }
+    },
+    {
+      "detector": "breakout_retest",
+      "regime": "up_lowvol",
+      "tf": "4h",
+      "market": "crypto",
+      "n": 203,
+      "meanR": 0.133,
+      "blocked": false,
+      "window": {
+        "from": "2024-07-01",
+        "to": "2026-11-05"
+      }
+    },
+    {
+      "detector": "breakout_retest",
+      "regime": "up_highvol",
+      "tf": "4h",
+      "market": "crypto",
+      "n": 107,
+      "meanR": 0.076,
+      "blocked": false,
+      "window": {
+        "from": "2024-07-16",
+        "to": "2026-09-28"
+      }
+    },
+    {
+      "detector": "breakout_retest",
+      "regime": "down_lowvol",
+      "tf": "4h",
+      "market": "crypto",
+      "n": 84,
+      "meanR": 0.522,
+      "blocked": false,
+      "window": {
+        "from": "2024-07-09",
+        "to": "2026-11-12"
+      }
+    },
+    {
+      "detector": "breakout_retest",
+      "regime": "down_highvol",
+      "tf": "4h",
+      "market": "crypto",
+      "n": 95,
+      "meanR": -0.255,
+      "blocked": true,
+      "window": {
+        "from": "2024-08-21",
+        "to": "2026-12-03"
+      }
+    },
+    {
+      "detector": "pullback_trend",
+      "regime": "up_lowvol",
+      "tf": "4h",
+      "market": "crypto",
+      "n": 552,
+      "meanR": -0.121,
+      "blocked": true,
+      "window": {
+        "from": "2024-09-23",
+        "to": "2026-11-08"
+      }
+    },
+    {
+      "detector": "pullback_trend",
+      "regime": "up_highvol",
+      "tf": "4h",
+      "market": "crypto",
+      "n": 332,
+      "meanR": 0.133,
+      "blocked": false,
+      "window": {
+        "from": "2024-07-18",
+        "to": "2026-09-29"
+      }
+    },
+    {
+      "detector": "pullback_trend",
+      "regime": "down_lowvol",
+      "tf": "4h",
+      "market": "crypto",
+      "n": 143,
+      "meanR": 0.046,
+      "blocked": false,
+      "window": {
+        "from": "2024-07-09",
+        "to": "2026-11-11"
+      }
+    },
+    {
+      "detector": "pullback_trend",
+      "regime": "down_highvol",
+      "tf": "4h",
+      "market": "crypto",
+      "n": 81,
+      "meanR": -0.14,
+      "blocked": true,
+      "window": {
+        "from": "2024-08-08",
+        "to": "2026-07-08"
+      }
+    },
+    {
+      "detector": "sweep_spring",
+      "regime": "up_lowvol",
+      "tf": "4h",
+      "market": "crypto",
+      "n": 1145,
+      "meanR": -0.143,
+      "blocked": true,
+      "window": {
+        "from": "2024-07-03",
+        "to": "2026-11-08"
+      }
+    },
+    {
+      "detector": "sweep_spring",
+      "regime": "up_highvol",
+      "tf": "4h",
+      "market": "crypto",
+      "n": 515,
+      "meanR": -0.194,
+      "blocked": true,
+      "window": {
+        "from": "2024-07-16",
+        "to": "2026-09-29"
+      }
+    },
+    {
+      "detector": "sweep_spring",
+      "regime": "down_lowvol",
+      "tf": "4h",
+      "market": "crypto",
+      "n": 614,
+      "meanR": -0.172,
+      "blocked": true,
+      "window": {
+        "from": "2024-07-05",
+        "to": "2026-11-19"
+      }
+    },
+    {
+      "detector": "sweep_spring",
+      "regime": "down_highvol",
+      "tf": "4h",
+      "market": "crypto",
+      "n": 962,
+      "meanR": 0.064,
+      "blocked": false,
+      "window": {
+        "from": "2024-08-05",
+        "to": "2026-12-05"
+      }
+    },
+    {
+      "detector": "fvg_fill",
+      "regime": "up_lowvol",
+      "tf": "4h",
+      "market": "crypto",
+      "n": 119,
+      "meanR": -0.047,
+      "blocked": true,
+      "window": {
+        "from": "2024-07-01",
+        "to": "2026-11-04"
+      }
+    },
+    {
+      "detector": "fvg_fill",
+      "regime": "up_highvol",
+      "tf": "4h",
+      "market": "crypto",
+      "n": 89,
+      "meanR": 0.378,
+      "blocked": false,
+      "window": {
+        "from": "2024-07-16",
+        "to": "2026-09-28"
+      }
+    },
+    {
+      "detector": "fvg_fill",
+      "regime": "down_lowvol",
+      "tf": "4h",
+      "market": "crypto",
+      "n": 35,
+      "meanR": 0.178,
+      "blocked": false,
+      "window": {
+        "from": "2024-07-12",
+        "to": "2026-11-09"
+      }
+    },
+    {
+      "detector": "fvg_fill",
+      "regime": "down_highvol",
+      "tf": "4h",
+      "market": "crypto",
+      "n": 57,
+      "meanR": 0.078,
+      "blocked": false,
+      "window": {
+        "from": "2024-09-04",
+        "to": "2026-12-03"
+      }
+    },
+    {
+      "detector": "divergence",
+      "regime": "up_lowvol",
+      "tf": "4h",
+      "market": "crypto",
+      "n": 67,
+      "meanR": 0.031,
+      "blocked": false,
+      "window": {
+        "from": "2024-10-04",
+        "to": "2026-11-04"
+      }
+    },
+    {
+      "detector": "divergence",
+      "regime": "up_highvol",
+      "tf": "4h",
+      "market": "crypto",
+      "n": 11,
+      "meanR": 0.695,
+      "blocked": false,
+      "window": {
+        "from": "2025-03-05",
+        "to": "2026-09-22"
+      }
+    },
+    {
+      "detector": "divergence",
+      "regime": "down_lowvol",
+      "tf": "4h",
+      "market": "crypto",
+      "n": 18,
+      "meanR": -0.214,
+      "blocked": false,
+      "window": {
+        "from": "2026-01-11",
+        "to": "2026-11-14"
+      }
+    },
+    {
+      "detector": "divergence",
+      "regime": "down_highvol",
+      "tf": "4h",
+      "market": "crypto",
+      "n": 61,
+      "meanR": 0.088,
+      "blocked": false,
+      "window": {
+        "from": "2024-08-06",
+        "to": "2026-12-03"
+      }
+    },
+    {
+      "detector": "squeeze_release",
+      "regime": "up_lowvol",
+      "tf": "4h",
+      "market": "crypto",
+      "n": 484,
+      "meanR": 0.263,
+      "blocked": false,
+      "window": {
+        "from": "2024-07-01",
+        "to": "2026-11-09"
+      }
+    },
+    {
+      "detector": "squeeze_release",
+      "regime": "up_highvol",
+      "tf": "4h",
+      "market": "crypto",
+      "n": 246,
+      "meanR": 0.122,
+      "blocked": false,
+      "window": {
+        "from": "2024-07-16",
+        "to": "2026-09-28"
+      }
+    },
+    {
+      "detector": "squeeze_release",
+      "regime": "down_lowvol",
+      "tf": "4h",
+      "market": "crypto",
+      "n": 262,
+      "meanR": 0.181,
+      "blocked": false,
+      "window": {
+        "from": "2024-07-09",
+        "to": "2026-11-14"
+      }
+    },
+    {
+      "detector": "squeeze_release",
+      "regime": "down_highvol",
+      "tf": "4h",
+      "market": "crypto",
+      "n": 324,
+      "meanR": -0.206,
+      "blocked": true,
+      "window": {
+        "from": "2024-08-08",
+        "to": "2026-12-04"
+      }
+    },
+    {
+      "detector": "rs_leader",
+      "regime": "up_lowvol",
+      "tf": "4h",
+      "market": "crypto",
+      "n": 486,
+      "meanR": -0.063,
+      "blocked": true,
+      "window": {
+        "from": "2024-07-01",
+        "to": "2026-11-09"
+      }
+    },
+    {
+      "detector": "rs_leader",
+      "regime": "up_highvol",
+      "tf": "4h",
+      "market": "crypto",
+      "n": 348,
+      "meanR": 0.133,
+      "blocked": false,
+      "window": {
+        "from": "2024-07-16",
+        "to": "2026-09-30"
+      }
+    },
+    {
+      "detector": "rs_leader",
+      "regime": "down_lowvol",
+      "tf": "4h",
+      "market": "crypto",
+      "n": 274,
+      "meanR": -0.17,
+      "blocked": true,
+      "window": {
+        "from": "2024-07-05",
+        "to": "2026-11-11"
+      }
+    },
+    {
+      "detector": "rs_leader",
+      "regime": "down_highvol",
+      "tf": "4h",
+      "market": "crypto",
+      "n": 332,
+      "meanR": -0.209,
+      "blocked": true,
+      "window": {
+        "from": "2024-08-06",
+        "to": "2026-12-05"
+      }
+    },
+    {
+      "detector": "volume_thrust",
+      "regime": "up_lowvol",
+      "tf": "4h",
+      "market": "crypto",
+      "n": 546,
+      "meanR": 0.101,
+      "blocked": false,
+      "window": {
+        "from": "2024-07-01",
+        "to": "2026-11-08"
+      }
+    },
+    {
+      "detector": "volume_thrust",
+      "regime": "up_highvol",
+      "tf": "4h",
+      "market": "crypto",
+      "n": 258,
+      "meanR": 0.194,
+      "blocked": false,
+      "window": {
+        "from": "2024-07-16",
+        "to": "2026-09-30"
+      }
+    },
+    {
+      "detector": "volume_thrust",
+      "regime": "down_lowvol",
+      "tf": "4h",
+      "market": "crypto",
+      "n": 244,
+      "meanR": 0.232,
+      "blocked": false,
+      "window": {
+        "from": "2024-07-05",
+        "to": "2026-11-14"
+      }
+    },
+    {
+      "detector": "volume_thrust",
+      "regime": "down_highvol",
+      "tf": "4h",
+      "market": "crypto",
+      "n": 352,
+      "meanR": -0.187,
+      "blocked": true,
+      "window": {
+        "from": "2024-08-05",
+        "to": "2026-12-04"
+      }
+    },
+    {
+      "detector": "funding_reset",
+      "regime": "up_lowvol",
+      "tf": "4h",
+      "market": "crypto",
+      "n": 1093,
+      "meanR": 0.069,
+      "blocked": false,
+      "window": {
+        "from": "2024-07-01",
+        "to": "2026-11-07"
+      }
+    },
+    {
+      "detector": "funding_reset",
+      "regime": "up_highvol",
+      "tf": "4h",
+      "market": "crypto",
+      "n": 356,
+      "meanR": -0.115,
+      "blocked": true,
+      "window": {
+        "from": "2024-07-16",
+        "to": "2026-10-01"
+      }
+    },
+    {
+      "detector": "funding_reset",
+      "regime": "down_lowvol",
+      "tf": "4h",
+      "market": "crypto",
+      "n": 589,
+      "meanR": -0.105,
+      "blocked": true,
+      "window": {
+        "from": "2024-07-05",
+        "to": "2026-11-14"
+      }
+    },
+    {
+      "detector": "funding_reset",
+      "regime": "down_highvol",
+      "tf": "4h",
+      "market": "crypto",
+      "n": 872,
+      "meanR": 0.053,
+      "blocked": false,
+      "window": {
+        "from": "2024-08-05",
+        "to": "2026-12-06"
+      }
+    },
+    {
+      "detector": "revpro",
+      "regime": "up_lowvol",
+      "tf": "1d",
+      "market": "crypto",
+      "n": 18,
+      "meanR": 0.977,
+      "blocked": false,
+      "window": {
+        "from": "2024-07-02",
+        "to": "2026-11-12"
+      }
+    },
+    {
+      "detector": "revpro",
+      "regime": "up_highvol",
+      "tf": "1d",
+      "market": "crypto",
+      "n": 19,
+      "meanR": -0.694,
+      "blocked": false,
+      "window": {
+        "from": "2024-07-20",
+        "to": "2026-02-06"
+      }
+    },
+    {
+      "detector": "revpro",
+      "regime": "down_lowvol",
+      "tf": "1d",
+      "market": "crypto",
+      "n": 16,
+      "meanR": 0.033,
+      "blocked": false,
+      "window": {
+        "from": "2025-12-27",
+        "to": "2026-11-12"
+      }
+    },
+    {
+      "detector": "revpro",
+      "regime": "down_highvol",
+      "tf": "1d",
+      "market": "crypto",
+      "n": 32,
+      "meanR": 0.725,
+      "blocked": false,
+      "window": {
+        "from": "2024-08-17",
+        "to": "2026-12-05"
+      }
+    },
+    {
+      "detector": "breakout_retest",
+      "regime": "up_lowvol",
+      "tf": "1d",
+      "market": "crypto",
+      "n": 33,
+      "meanR": -0.16,
+      "blocked": true,
+      "window": {
+        "from": "2024-09-23",
+        "to": "2026-10-24"
+      }
+    },
+    {
+      "detector": "breakout_retest",
+      "regime": "up_highvol",
+      "tf": "1d",
+      "market": "crypto",
+      "n": 24,
+      "meanR": -0.162,
+      "blocked": false,
+      "window": {
+        "from": "2024-07-19",
+        "to": "2026-10-09"
+      }
+    },
+    {
+      "detector": "breakout_retest",
+      "regime": "down_lowvol",
+      "tf": "1d",
+      "market": "crypto",
+      "n": 7,
+      "meanR": -0.43,
+      "blocked": false,
+      "window": {
+        "from": "2024-07-13",
+        "to": "2026-08-22"
+      }
+    },
+    {
+      "detector": "breakout_retest",
+      "regime": "down_highvol",
+      "tf": "1d",
+      "market": "crypto",
+      "n": 3,
+      "meanR": 0.227,
+      "blocked": false,
+      "window": {
+        "from": "2026-03-25",
+        "to": "2026-05-12"
+      }
+    },
+    {
+      "detector": "pullback_trend",
+      "regime": "up_lowvol",
+      "tf": "1d",
+      "market": "crypto",
+      "n": 121,
+      "meanR": -0.317,
+      "blocked": true,
+      "window": {
+        "from": "2024-07-15",
+        "to": "2026-11-15"
+      }
+    },
+    {
+      "detector": "pullback_trend",
+      "regime": "up_highvol",
+      "tf": "1d",
+      "market": "crypto",
+      "n": 27,
+      "meanR": -0.073,
+      "blocked": false,
+      "window": {
+        "from": "2024-07-19",
+        "to": "2026-10-10"
+      }
+    },
+    {
+      "detector": "pullback_trend",
+      "regime": "down_lowvol",
+      "tf": "1d",
+      "market": "crypto",
+      "n": 8,
+      "meanR": 0.47,
+      "blocked": false,
+      "window": {
+        "from": "2025-12-31",
+        "to": "2026-08-22"
+      }
+    },
+    {
+      "detector": "pullback_trend",
+      "regime": "down_highvol",
+      "tf": "1d",
+      "market": "crypto",
+      "n": 11,
+      "meanR": -0.457,
+      "blocked": false,
+      "window": {
+        "from": "2024-08-19",
+        "to": "2026-06-25"
+      }
+    },
+    {
+      "detector": "sweep_spring",
+      "regime": "up_lowvol",
+      "tf": "1d",
+      "market": "crypto",
+      "n": 168,
+      "meanR": -0.541,
+      "blocked": true,
+      "window": {
+        "from": "2024-07-02",
+        "to": "2026-11-14"
+      }
+    },
+    {
+      "detector": "sweep_spring",
+      "regime": "up_highvol",
+      "tf": "1d",
+      "market": "crypto",
+      "n": 26,
+      "meanR": 0.42,
+      "blocked": false,
+      "window": {
+        "from": "2024-08-01",
+        "to": "2026-09-21"
+      }
+    },
+    {
+      "detector": "sweep_spring",
+      "regime": "down_lowvol",
+      "tf": "1d",
+      "market": "crypto",
+      "n": 71,
+      "meanR": -0.127,
+      "blocked": true,
+      "window": {
+        "from": "2024-07-05",
+        "to": "2026-11-14"
+      }
+    },
+    {
+      "detector": "sweep_spring",
+      "regime": "down_highvol",
+      "tf": "1d",
+      "market": "crypto",
+      "n": 228,
+      "meanR": 0.033,
+      "blocked": false,
+      "window": {
+        "from": "2024-08-30",
+        "to": "2026-12-04"
+      }
+    },
+    {
+      "detector": "fvg_fill",
+      "regime": "up_lowvol",
+      "tf": "1d",
+      "market": "crypto",
+      "n": 26,
+      "meanR": -0.355,
+      "blocked": false,
+      "window": {
+        "from": "2024-10-02",
+        "to": "2026-10-30"
+      }
+    },
+    {
+      "detector": "fvg_fill",
+      "regime": "up_highvol",
+      "tf": "1d",
+      "market": "crypto",
+      "n": 17,
+      "meanR": 0.225,
+      "blocked": false,
+      "window": {
+        "from": "2024-07-19",
+        "to": "2026-10-10"
+      }
+    },
+    {
+      "detector": "fvg_fill",
+      "regime": "down_lowvol",
+      "tf": "1d",
+      "market": "crypto",
+      "n": 2,
+      "meanR": -0.808,
+      "blocked": false,
+      "window": {
+        "from": "2026-06-05",
+        "to": "2026-07-27"
+      }
+    },
+    {
+      "detector": "fvg_fill",
+      "regime": "down_highvol",
+      "tf": "1d",
+      "market": "crypto",
+      "n": 2,
+      "meanR": 0.466,
+      "blocked": false,
+      "window": {
+        "from": "2025-11-18",
+        "to": "2026-07-14"
+      }
+    },
+    {
+      "detector": "divergence",
+      "regime": "up_lowvol",
+      "tf": "1d",
+      "market": "crypto",
+      "n": 8,
+      "meanR": -0.922,
+      "blocked": false,
+      "window": {
+        "from": "2024-07-01",
+        "to": "2025-09-25"
+      }
+    },
+    {
+      "detector": "divergence",
+      "regime": "up_highvol",
+      "tf": "1d",
+      "market": "crypto",
+      "n": 1,
+      "meanR": 1.617,
+      "blocked": false,
+      "window": {
+        "from": "2026-09-07",
+        "to": "2026-09-27"
+      }
+    },
+    {
+      "detector": "divergence",
+      "regime": "down_lowvol",
+      "tf": "1d",
+      "market": "crypto",
+      "n": 12,
+      "meanR": 0.404,
+      "blocked": false,
+      "window": {
+        "from": "2025-12-27",
+        "to": "2026-09-06"
+      }
+    },
+    {
+      "detector": "divergence",
+      "regime": "down_highvol",
+      "tf": "1d",
+      "market": "crypto",
+      "n": 11,
+      "meanR": 0.467,
+      "blocked": false,
+      "window": {
+        "from": "2024-09-13",
+        "to": "2026-07-23"
+      }
+    },
+    {
+      "detector": "squeeze_release",
+      "regime": "up_lowvol",
+      "tf": "1d",
+      "market": "crypto",
+      "n": 87,
+      "meanR": 0.331,
+      "blocked": false,
+      "window": {
+        "from": "2024-09-23",
+        "to": "2026-10-30"
+      }
+    },
+    {
+      "detector": "squeeze_release",
+      "regime": "up_highvol",
+      "tf": "1d",
+      "market": "crypto",
+      "n": 26,
+      "meanR": -0.054,
+      "blocked": false,
+      "window": {
+        "from": "2024-07-16",
+        "to": "2026-09-28"
+      }
+    },
+    {
+      "detector": "squeeze_release",
+      "regime": "down_lowvol",
+      "tf": "1d",
+      "market": "crypto",
+      "n": 68,
+      "meanR": 0.173,
+      "blocked": false,
+      "window": {
+        "from": "2024-07-09",
+        "to": "2026-09-08"
+      }
+    },
+    {
+      "detector": "squeeze_release",
+      "regime": "down_highvol",
+      "tf": "1d",
+      "market": "crypto",
+      "n": 28,
+      "meanR": -0.137,
+      "blocked": false,
+      "window": {
+        "from": "2025-11-06",
+        "to": "2026-12-05"
+      }
+    },
+    {
+      "detector": "rs_leader",
+      "regime": "up_lowvol",
+      "tf": "1d",
+      "market": "crypto",
+      "n": 161,
+      "meanR": -0.132,
+      "blocked": true,
+      "window": {
+        "from": "2024-07-02",
+        "to": "2026-11-04"
+      }
+    },
+    {
+      "detector": "rs_leader",
+      "regime": "up_highvol",
+      "tf": "1d",
+      "market": "crypto",
+      "n": 71,
+      "meanR": 0.175,
+      "blocked": false,
+      "window": {
+        "from": "2024-07-20",
+        "to": "2026-10-15"
+      }
+    },
+    {
+      "detector": "rs_leader",
+      "regime": "down_lowvol",
+      "tf": "1d",
+      "market": "crypto",
+      "n": 63,
+      "meanR": -0.05,
+      "blocked": true,
+      "window": {
+        "from": "2024-07-10",
+        "to": "2026-09-09"
+      }
+    },
+    {
+      "detector": "rs_leader",
+      "regime": "down_highvol",
+      "tf": "1d",
+      "market": "crypto",
+      "n": 48,
+      "meanR": 0.006,
+      "blocked": false,
+      "window": {
+        "from": "2024-08-19",
+        "to": "2026-07-22"
+      }
+    },
+    {
+      "detector": "trend_ride",
+      "regime": "up_lowvol",
+      "tf": "1d",
+      "market": "crypto",
+      "n": 81,
+      "meanR": -0.008,
+      "blocked": true,
+      "window": {
+        "from": "2024-07-15",
+        "to": "2026-11-12"
+      }
+    },
+    {
+      "detector": "trend_ride",
+      "regime": "up_highvol",
+      "tf": "1d",
+      "market": "crypto",
+      "n": 34,
+      "meanR": 0.265,
+      "blocked": false,
+      "window": {
+        "from": "2024-07-21",
+        "to": "2026-10-16"
+      }
+    },
+    {
+      "detector": "trend_ride",
+      "regime": "down_lowvol",
+      "tf": "1d",
+      "market": "crypto",
+      "n": 12,
+      "meanR": 0.013,
+      "blocked": false,
+      "window": {
+        "from": "2024-07-11",
+        "to": "2026-11-12"
+      }
+    },
+    {
+      "detector": "trend_ride",
+      "regime": "down_highvol",
+      "tf": "1d",
+      "market": "crypto",
+      "n": 9,
+      "meanR": -0.118,
+      "blocked": false,
+      "window": {
+        "from": "2025-03-21",
+        "to": "2026-07-12"
+      }
+    },
+    {
+      "detector": "volume_thrust",
+      "regime": "up_lowvol",
+      "tf": "1d",
+      "market": "crypto",
+      "n": 76,
+      "meanR": -0.127,
+      "blocked": true,
+      "window": {
+        "from": "2024-09-23",
+        "to": "2026-11-12"
+      }
+    },
+    {
+      "detector": "volume_thrust",
+      "regime": "up_highvol",
+      "tf": "1d",
+      "market": "crypto",
+      "n": 25,
+      "meanR": 0.377,
+      "blocked": false,
+      "window": {
+        "from": "2024-07-16",
+        "to": "2026-10-12"
+      }
+    },
+    {
+      "detector": "volume_thrust",
+      "regime": "down_lowvol",
+      "tf": "1d",
+      "market": "crypto",
+      "n": 34,
+      "meanR": 0.551,
+      "blocked": false,
+      "window": {
+        "from": "2024-07-05",
+        "to": "2026-09-09"
+      }
+    },
+    {
+      "detector": "volume_thrust",
+      "regime": "down_highvol",
+      "tf": "1d",
+      "market": "crypto",
+      "n": 28,
+      "meanR": 0.067,
+      "blocked": false,
+      "window": {
+        "from": "2024-08-19",
+        "to": "2026-07-14"
+      }
+    },
+    {
+      "detector": "funding_reset",
+      "regime": "up_lowvol",
+      "tf": "1d",
+      "market": "crypto",
+      "n": 153,
+      "meanR": -0.062,
+      "blocked": true,
+      "window": {
+        "from": "2024-10-03",
+        "to": "2026-11-12"
+      }
+    },
+    {
+      "detector": "funding_reset",
+      "regime": "up_highvol",
+      "tf": "1d",
+      "market": "crypto",
+      "n": 27,
+      "meanR": 0.313,
+      "blocked": false,
+      "window": {
+        "from": "2024-07-26",
+        "to": "2026-10-14"
+      }
+    },
+    {
+      "detector": "funding_reset",
+      "regime": "down_lowvol",
+      "tf": "1d",
+      "market": "crypto",
+      "n": 74,
+      "meanR": 0.285,
+      "blocked": false,
+      "window": {
+        "from": "2024-07-05",
+        "to": "2026-11-14"
+      }
+    },
+    {
+      "detector": "funding_reset",
+      "regime": "down_highvol",
+      "tf": "1d",
+      "market": "crypto",
+      "n": 153,
+      "meanR": -0.055,
+      "blocked": true,
+      "window": {
+        "from": "2024-08-06",
+        "to": "2026-12-04"
+      }
+    },
+    {
+      "detector": "revpro",
+      "regime": "up_lowvol",
+      "tf": "15m",
+      "market": "gold",
+      "n": 2,
+      "meanR": 1.378,
+      "blocked": false,
+      "window": {
+        "from": "2025-01-20",
+        "to": "2025-02-17"
+      }
+    },
+    {
+      "detector": "revpro",
+      "regime": "up_highvol",
+      "tf": "15m",
+      "market": "gold",
+      "n": 2,
+      "meanR": 0.845,
+      "blocked": false,
+      "window": {
+        "from": "2025-04-24",
+        "to": "2026-09-16"
+      }
+    },
+    {
+      "detector": "revpro",
+      "regime": "down_lowvol",
+      "tf": "15m",
+      "market": "gold",
+      "n": 4,
+      "meanR": 0.616,
+      "blocked": false,
+      "window": {
+        "from": "2025-12-30",
+        "to": "2026-08-18"
+      }
+    },
+    {
+      "detector": "revpro",
+      "regime": "down_highvol",
+      "tf": "15m",
+      "market": "gold",
+      "n": 4,
+      "meanR": 1.418,
+      "blocked": false,
+      "window": {
+        "from": "2025-03-15",
+        "to": "2026-06-07"
+      }
+    },
+    {
+      "detector": "breakout_retest",
+      "regime": "up_lowvol",
+      "tf": "15m",
+      "market": "gold",
+      "n": 86,
+      "meanR": 0.068,
+      "blocked": false,
+      "window": {
+        "from": "2024-12-31",
+        "to": "2026-11-04"
+      }
+    },
+    {
+      "detector": "breakout_retest",
+      "regime": "up_highvol",
+      "tf": "15m",
+      "market": "gold",
+      "n": 33,
+      "meanR": -0.142,
+      "blocked": true,
+      "window": {
+        "from": "2024-12-09",
+        "to": "2026-09-25"
+      }
+    },
+    {
+      "detector": "breakout_retest",
+      "regime": "down_lowvol",
+      "tf": "15m",
+      "market": "gold",
+      "n": 49,
+      "meanR": -0.041,
+      "blocked": true,
+      "window": {
+        "from": "2025-11-11",
+        "to": "2026-11-11"
+      }
+    },
+    {
+      "detector": "breakout_retest",
+      "regime": "down_highvol",
+      "tf": "15m",
+      "market": "gold",
+      "n": 69,
+      "meanR": 0.221,
+      "blocked": false,
+      "window": {
+        "from": "2025-03-11",
+        "to": "2026-12-06"
+      }
+    },
+    {
+      "detector": "pullback_trend",
+      "regime": "up_lowvol",
+      "tf": "15m",
+      "market": "gold",
+      "n": 248,
+      "meanR": 0.085,
+      "blocked": false,
+      "window": {
+        "from": "2024-12-17",
+        "to": "2026-11-06"
+      }
+    },
+    {
+      "detector": "pullback_trend",
+      "regime": "up_highvol",
+      "tf": "15m",
+      "market": "gold",
+      "n": 59,
+      "meanR": 0.204,
+      "blocked": false,
+      "window": {
+        "from": "2024-12-09",
+        "to": "2026-09-21"
+      }
+    },
+    {
+      "detector": "pullback_trend",
+      "regime": "down_lowvol",
+      "tf": "15m",
+      "market": "gold",
+      "n": 121,
+      "meanR": 0.226,
+      "blocked": false,
+      "window": {
+        "from": "2025-11-10",
+        "to": "2026-11-10"
+      }
+    },
+    {
+      "detector": "pullback_trend",
+      "regime": "down_highvol",
+      "tf": "15m",
+      "market": "gold",
+      "n": 188,
+      "meanR": 0.077,
+      "blocked": false,
+      "window": {
+        "from": "2025-03-11",
+        "to": "2026-12-06"
+      }
+    },
+    {
+      "detector": "sweep_spring",
+      "regime": "up_lowvol",
+      "tf": "15m",
+      "market": "gold",
+      "n": 374,
+      "meanR": 0.056,
+      "blocked": false,
+      "window": {
+        "from": "2024-12-12",
+        "to": "2026-11-05"
+      }
+    },
+    {
+      "detector": "sweep_spring",
+      "regime": "up_highvol",
+      "tf": "15m",
+      "market": "gold",
+      "n": 109,
+      "meanR": -0.077,
+      "blocked": true,
+      "window": {
+        "from": "2025-03-05",
+        "to": "2026-09-28"
+      }
+    },
+    {
+      "detector": "sweep_spring",
+      "regime": "down_lowvol",
+      "tf": "15m",
+      "market": "gold",
+      "n": 222,
+      "meanR": -0.138,
+      "blocked": true,
+      "window": {
+        "from": "2025-02-27",
+        "to": "2026-11-14"
+      }
+    },
+    {
+      "detector": "sweep_spring",
+      "regime": "down_highvol",
+      "tf": "15m",
+      "market": "gold",
+      "n": 296,
+      "meanR": -0.005,
+      "blocked": true,
+      "window": {
+        "from": "2025-03-10",
+        "to": "2026-12-05"
+      }
+    },
+    {
+      "detector": "fvg_fill",
+      "regime": "up_lowvol",
+      "tf": "15m",
+      "market": "gold",
+      "n": 70,
+      "meanR": 0.105,
+      "blocked": false,
+      "window": {
+        "from": "2024-12-28",
+        "to": "2026-11-02"
+      }
+    },
+    {
+      "detector": "fvg_fill",
+      "regime": "up_highvol",
+      "tf": "15m",
+      "market": "gold",
+      "n": 21,
+      "meanR": 0.114,
+      "blocked": false,
+      "window": {
+        "from": "2025-03-05",
+        "to": "2026-09-27"
+      }
+    },
+    {
+      "detector": "fvg_fill",
+      "regime": "down_lowvol",
+      "tf": "15m",
+      "market": "gold",
+      "n": 32,
+      "meanR": -0.204,
+      "blocked": true,
+      "window": {
+        "from": "2025-11-19",
+        "to": "2026-08-20"
+      }
+    },
+    {
+      "detector": "fvg_fill",
+      "regime": "down_highvol",
+      "tf": "15m",
+      "market": "gold",
+      "n": 39,
+      "meanR": 0.021,
+      "blocked": false,
+      "window": {
+        "from": "2025-04-09",
+        "to": "2026-12-02"
+      }
+    },
+    {
+      "detector": "divergence",
+      "regime": "up_lowvol",
+      "tf": "15m",
+      "market": "gold",
+      "n": 12,
+      "meanR": 0.259,
+      "blocked": false,
+      "window": {
+        "from": "2025-01-27",
+        "to": "2026-10-15"
+      }
+    },
+    {
+      "detector": "divergence",
+      "regime": "up_highvol",
+      "tf": "15m",
+      "market": "gold",
+      "n": 5,
+      "meanR": 0.651,
+      "blocked": false,
+      "window": {
+        "from": "2025-10-24",
+        "to": "2026-09-09"
+      }
+    },
+    {
+      "detector": "divergence",
+      "regime": "down_lowvol",
+      "tf": "15m",
+      "market": "gold",
+      "n": 17,
+      "meanR": -0.02,
+      "blocked": false,
+      "window": {
+        "from": "2026-01-07",
+        "to": "2026-11-15"
+      }
+    },
+    {
+      "detector": "divergence",
+      "regime": "down_highvol",
+      "tf": "15m",
+      "market": "gold",
+      "n": 17,
+      "meanR": 0.165,
+      "blocked": false,
+      "window": {
+        "from": "2025-10-19",
+        "to": "2026-12-02"
+      }
+    },
+    {
+      "detector": "squeeze_release",
+      "regime": "up_lowvol",
+      "tf": "15m",
+      "market": "gold",
+      "n": 137,
+      "meanR": -0.143,
+      "blocked": true,
+      "window": {
+        "from": "2024-12-12",
+        "to": "2026-11-05"
+      }
+    },
+    {
+      "detector": "squeeze_release",
+      "regime": "up_highvol",
+      "tf": "15m",
+      "market": "gold",
+      "n": 67,
+      "meanR": 0.011,
+      "blocked": false,
+      "window": {
+        "from": "2024-12-08",
+        "to": "2026-09-25"
+      }
+    },
+    {
+      "detector": "squeeze_release",
+      "regime": "down_lowvol",
+      "tf": "15m",
+      "market": "gold",
+      "n": 112,
+      "meanR": -0.136,
+      "blocked": true,
+      "window": {
+        "from": "2025-02-28",
+        "to": "2026-11-14"
+      }
+    },
+    {
+      "detector": "squeeze_release",
+      "regime": "down_highvol",
+      "tf": "15m",
+      "market": "gold",
+      "n": 176,
+      "meanR": 0.014,
+      "blocked": false,
+      "window": {
+        "from": "2025-03-11",
+        "to": "2026-12-06"
+      }
+    },
+    {
+      "detector": "revpro",
+      "regime": "up_lowvol",
+      "tf": "1h",
+      "market": "gold",
+      "n": 11,
+      "meanR": 0.744,
+      "blocked": false,
+      "window": {
+        "from": "2024-12-31",
+        "to": "2026-10-09"
+      }
+    },
+    {
+      "detector": "revpro",
+      "regime": "up_highvol",
+      "tf": "1h",
+      "market": "gold",
+      "n": 4,
+      "meanR": -1,
+      "blocked": false,
+      "window": {
+        "from": "2025-04-30",
+        "to": "2026-09-24"
+      }
+    },
+    {
+      "detector": "revpro",
+      "regime": "down_lowvol",
+      "tf": "1h",
+      "market": "gold",
+      "n": 6,
+      "meanR": 0.207,
+      "blocked": false,
+      "window": {
+        "from": "2026-05-17",
+        "to": "2026-08-20"
+      }
+    },
+    {
+      "detector": "revpro",
+      "regime": "down_highvol",
+      "tf": "1h",
+      "market": "gold",
+      "n": 9,
+      "meanR": 0.544,
+      "blocked": false,
+      "window": {
+        "from": "2025-04-05",
+        "to": "2026-11-23"
+      }
+    },
+    {
+      "detector": "breakout_retest",
+      "regime": "up_lowvol",
+      "tf": "1h",
+      "market": "gold",
+      "n": 30,
+      "meanR": -0.241,
+      "blocked": true,
+      "window": {
+        "from": "2025-01-24",
+        "to": "2026-11-05"
+      }
+    },
+    {
+      "detector": "breakout_retest",
+      "regime": "up_highvol",
+      "tf": "1h",
+      "market": "gold",
+      "n": 9,
+      "meanR": -0.128,
+      "blocked": false,
+      "window": {
+        "from": "2025-03-04",
+        "to": "2026-08-23"
+      }
+    },
+    {
+      "detector": "breakout_retest",
+      "regime": "down_lowvol",
+      "tf": "1h",
+      "market": "gold",
+      "n": 13,
+      "meanR": -0.107,
+      "blocked": false,
+      "window": {
+        "from": "2025-11-13",
+        "to": "2026-08-12"
+      }
+    },
+    {
+      "detector": "breakout_retest",
+      "regime": "down_highvol",
+      "tf": "1h",
+      "market": "gold",
+      "n": 19,
+      "meanR": 0.125,
+      "blocked": false,
+      "window": {
+        "from": "2025-03-11",
+        "to": "2026-06-23"
+      }
+    },
+    {
+      "detector": "pullback_trend",
+      "regime": "up_lowvol",
+      "tf": "1h",
+      "market": "gold",
+      "n": 64,
+      "meanR": 0.313,
+      "blocked": false,
+      "window": {
+        "from": "2024-12-16",
+        "to": "2026-10-11"
+      }
+    },
+    {
+      "detector": "pullback_trend",
+      "regime": "up_highvol",
+      "tf": "1h",
+      "market": "gold",
+      "n": 10,
+      "meanR": 0.46,
+      "blocked": false,
+      "window": {
+        "from": "2025-03-05",
+        "to": "2026-09-21"
+      }
+    },
+    {
+      "detector": "pullback_trend",
+      "regime": "down_lowvol",
+      "tf": "1h",
+      "market": "gold",
+      "n": 34,
+      "meanR": 0.129,
+      "blocked": false,
+      "window": {
+        "from": "2025-11-16",
+        "to": "2026-11-08"
+      }
+    },
+    {
+      "detector": "pullback_trend",
+      "regime": "down_highvol",
+      "tf": "1h",
+      "market": "gold",
+      "n": 47,
+      "meanR": 0.21,
+      "blocked": false,
+      "window": {
+        "from": "2025-03-13",
+        "to": "2026-12-06"
+      }
+    },
+    {
+      "detector": "sweep_spring",
+      "regime": "up_lowvol",
+      "tf": "1h",
+      "market": "gold",
+      "n": 88,
+      "meanR": 0.066,
+      "blocked": false,
+      "window": {
+        "from": "2024-12-22",
+        "to": "2026-11-03"
+      }
+    },
+    {
+      "detector": "sweep_spring",
+      "regime": "up_highvol",
+      "tf": "1h",
+      "market": "gold",
+      "n": 32,
+      "meanR": 0.184,
+      "blocked": false,
+      "window": {
+        "from": "2025-03-09",
+        "to": "2026-09-27"
+      }
+    },
+    {
+      "detector": "sweep_spring",
+      "regime": "down_lowvol",
+      "tf": "1h",
+      "market": "gold",
+      "n": 67,
+      "meanR": -0.369,
+      "blocked": true,
+      "window": {
+        "from": "2025-02-27",
+        "to": "2026-11-14"
+      }
+    },
+    {
+      "detector": "sweep_spring",
+      "regime": "down_highvol",
+      "tf": "1h",
+      "market": "gold",
+      "n": 76,
+      "meanR": 0.035,
+      "blocked": false,
+      "window": {
+        "from": "2025-03-10",
+        "to": "2026-12-02"
+      }
+    },
+    {
+      "detector": "fvg_fill",
+      "regime": "up_lowvol",
+      "tf": "1h",
+      "market": "gold",
+      "n": 13,
+      "meanR": -0.308,
+      "blocked": false,
+      "window": {
+        "from": "2025-02-19",
+        "to": "2025-10-08"
+      }
+    },
+    {
+      "detector": "fvg_fill",
+      "regime": "down_lowvol",
+      "tf": "1h",
+      "market": "gold",
+      "n": 5,
+      "meanR": -0.3,
+      "blocked": false,
+      "window": {
+        "from": "2025-11-11",
+        "to": "2026-08-21"
+      }
+    },
+    {
+      "detector": "fvg_fill",
+      "regime": "down_highvol",
+      "tf": "1h",
+      "market": "gold",
+      "n": 10,
+      "meanR": -0.517,
+      "blocked": false,
+      "window": {
+        "from": "2025-11-25",
+        "to": "2026-11-29"
+      }
+    },
+    {
+      "detector": "divergence",
+      "regime": "up_lowvol",
+      "tf": "1h",
+      "market": "gold",
+      "n": 4,
+      "meanR": -1,
+      "blocked": false,
+      "window": {
+        "from": "2025-05-13",
+        "to": "2025-10-10"
+      }
+    },
+    {
+      "detector": "divergence",
+      "regime": "up_highvol",
+      "tf": "1h",
+      "market": "gold",
+      "n": 3,
+      "meanR": -0.252,
+      "blocked": false,
+      "window": {
+        "from": "2025-10-22",
+        "to": "2026-09-10"
+      }
+    },
+    {
+      "detector": "divergence",
+      "regime": "down_lowvol",
+      "tf": "1h",
+      "market": "gold",
+      "n": 4,
+      "meanR": -0.016,
+      "blocked": false,
+      "window": {
+        "from": "2025-12-31",
+        "to": "2026-07-16"
+      }
+    },
+    {
+      "detector": "divergence",
+      "regime": "down_highvol",
+      "tf": "1h",
+      "market": "gold",
+      "n": 2,
+      "meanR": 0.141,
+      "blocked": false,
+      "window": {
+        "from": "2026-03-22",
+        "to": "2026-06-26"
+      }
+    },
+    {
+      "detector": "squeeze_release",
+      "regime": "up_lowvol",
+      "tf": "1h",
+      "market": "gold",
+      "n": 57,
+      "meanR": -0.045,
+      "blocked": true,
+      "window": {
+        "from": "2024-12-23",
+        "to": "2026-11-02"
+      }
+    },
+    {
+      "detector": "squeeze_release",
+      "regime": "up_highvol",
+      "tf": "1h",
+      "market": "gold",
+      "n": 13,
+      "meanR": -0.368,
+      "blocked": false,
+      "window": {
+        "from": "2025-03-03",
+        "to": "2026-08-30"
+      }
+    },
+    {
+      "detector": "squeeze_release",
+      "regime": "down_lowvol",
+      "tf": "1h",
+      "market": "gold",
+      "n": 39,
+      "meanR": 0.275,
+      "blocked": false,
+      "window": {
+        "from": "2025-11-10",
+        "to": "2026-08-17"
+      }
+    },
+    {
+      "detector": "squeeze_release",
+      "regime": "down_highvol",
+      "tf": "1h",
+      "market": "gold",
+      "n": 51,
+      "meanR": -0.078,
+      "blocked": true,
+      "window": {
+        "from": "2025-03-13",
+        "to": "2026-12-04"
+      }
+    },
+    {
+      "detector": "volume_thrust",
+      "regime": "up_lowvol",
+      "tf": "1h",
+      "market": "gold",
+      "n": 62,
+      "meanR": 0.318,
+      "blocked": false,
+      "window": {
+        "from": "2024-12-25",
+        "to": "2026-11-05"
+      }
+    },
+    {
+      "detector": "volume_thrust",
+      "regime": "up_highvol",
+      "tf": "1h",
+      "market": "gold",
+      "n": 20,
+      "meanR": -0.413,
+      "blocked": false,
+      "window": {
+        "from": "2025-03-04",
+        "to": "2026-09-24"
+      }
+    },
+    {
+      "detector": "volume_thrust",
+      "regime": "down_lowvol",
+      "tf": "1h",
+      "market": "gold",
+      "n": 42,
+      "meanR": 0.204,
+      "blocked": false,
+      "window": {
+        "from": "2025-11-12",
+        "to": "2026-11-09"
+      }
+    },
+    {
+      "detector": "volume_thrust",
+      "regime": "down_highvol",
+      "tf": "1h",
+      "market": "gold",
+      "n": 47,
+      "meanR": 0.092,
+      "blocked": false,
+      "window": {
+        "from": "2025-03-12",
+        "to": "2026-12-06"
+      }
+    },
+    {
+      "detector": "revpro",
+      "regime": "up_lowvol",
+      "tf": "4h",
+      "market": "gold",
+      "n": 4,
+      "meanR": 0.887,
+      "blocked": false,
+      "window": {
+        "from": "2024-10-01",
+        "to": "2025-08-31"
+      }
+    },
+    {
+      "detector": "revpro",
+      "regime": "up_highvol",
+      "tf": "4h",
+      "market": "gold",
+      "n": 2,
+      "meanR": -0.166,
+      "blocked": false,
+      "window": {
+        "from": "2025-04-28",
+        "to": "2025-11-12"
+      }
+    },
+    {
+      "detector": "revpro",
+      "regime": "down_highvol",
+      "tf": "4h",
+      "market": "gold",
+      "n": 6,
+      "meanR": 0.519,
+      "blocked": false,
+      "window": {
+        "from": "2025-03-12",
+        "to": "2026-11-24"
+      }
+    },
+    {
+      "detector": "breakout_retest",
+      "regime": "up_lowvol",
+      "tf": "4h",
+      "market": "gold",
+      "n": 9,
+      "meanR": 0.479,
+      "blocked": false,
+      "window": {
+        "from": "2024-10-17",
+        "to": "2025-10-02"
+      }
+    },
+    {
+      "detector": "breakout_retest",
+      "regime": "down_lowvol",
+      "tf": "4h",
+      "market": "gold",
+      "n": 4,
+      "meanR": 0.553,
+      "blocked": false,
+      "window": {
+        "from": "2024-07-12",
+        "to": "2026-08-13"
+      }
+    },
+    {
+      "detector": "breakout_retest",
+      "regime": "down_highvol",
+      "tf": "4h",
+      "market": "gold",
+      "n": 3,
+      "meanR": 0.117,
+      "blocked": false,
+      "window": {
+        "from": "2025-03-29",
+        "to": "2026-04-02"
+      }
+    },
+    {
+      "detector": "pullback_trend",
+      "regime": "up_lowvol",
+      "tf": "4h",
+      "market": "gold",
+      "n": 21,
+      "meanR": 0.694,
+      "blocked": false,
+      "window": {
+        "from": "2024-09-28",
+        "to": "2025-10-05"
+      }
+    },
+    {
+      "detector": "pullback_trend",
+      "regime": "up_highvol",
+      "tf": "4h",
+      "market": "gold",
+      "n": 7,
+      "meanR": -0.255,
+      "blocked": false,
+      "window": {
+        "from": "2024-07-24",
+        "to": "2026-08-26"
+      }
+    },
+    {
+      "detector": "pullback_trend",
+      "regime": "down_lowvol",
+      "tf": "4h",
+      "market": "gold",
+      "n": 9,
+      "meanR": 0.601,
+      "blocked": false,
+      "window": {
+        "from": "2024-07-10",
+        "to": "2026-08-18"
+      }
+    },
+    {
+      "detector": "pullback_trend",
+      "regime": "down_highvol",
+      "tf": "4h",
+      "market": "gold",
+      "n": 19,
+      "meanR": 0.254,
+      "blocked": false,
+      "window": {
+        "from": "2024-08-08",
+        "to": "2026-04-21"
+      }
+    },
+    {
+      "detector": "sweep_spring",
+      "regime": "up_lowvol",
+      "tf": "4h",
+      "market": "gold",
+      "n": 24,
+      "meanR": 0.165,
+      "blocked": false,
+      "window": {
+        "from": "2024-10-15",
+        "to": "2026-10-22"
+      }
+    },
+    {
+      "detector": "sweep_spring",
+      "regime": "up_highvol",
+      "tf": "4h",
+      "market": "gold",
+      "n": 9,
+      "meanR": -0.478,
+      "blocked": false,
+      "window": {
+        "from": "2024-08-26",
+        "to": "2026-09-23"
+      }
+    },
+    {
+      "detector": "sweep_spring",
+      "regime": "down_lowvol",
+      "tf": "4h",
+      "market": "gold",
+      "n": 14,
+      "meanR": 0.145,
+      "blocked": false,
+      "window": {
+        "from": "2025-02-27",
+        "to": "2026-08-19"
+      }
+    },
+    {
+      "detector": "sweep_spring",
+      "regime": "down_highvol",
+      "tf": "4h",
+      "market": "gold",
+      "n": 12,
+      "meanR": -0.405,
+      "blocked": false,
+      "window": {
+        "from": "2024-08-05",
+        "to": "2026-12-02"
+      }
+    },
+    {
+      "detector": "fvg_fill",
+      "regime": "up_lowvol",
+      "tf": "4h",
+      "market": "gold",
+      "n": 4,
+      "meanR": -0.648,
+      "blocked": false,
+      "window": {
+        "from": "2025-05-21",
+        "to": "2025-08-21"
+      }
+    },
+    {
+      "detector": "fvg_fill",
+      "regime": "up_highvol",
+      "tf": "4h",
+      "market": "gold",
+      "n": 1,
+      "meanR": 1,
+      "blocked": false,
+      "window": {
+        "from": "2024-11-22",
+        "to": "2024-11-25"
+      }
+    },
+    {
+      "detector": "fvg_fill",
+      "regime": "down_lowvol",
+      "tf": "4h",
+      "market": "gold",
+      "n": 2,
+      "meanR": 0.447,
+      "blocked": false,
+      "window": {
+        "from": "2026-07-22",
+        "to": "2026-08-11"
+      }
+    },
+    {
+      "detector": "fvg_fill",
+      "regime": "down_highvol",
+      "tf": "4h",
+      "market": "gold",
+      "n": 2,
+      "meanR": 1.885,
+      "blocked": false,
+      "window": {
+        "from": "2025-03-15",
+        "to": "2026-02-27"
+      }
+    },
+    {
+      "detector": "divergence",
+      "regime": "up_highvol",
+      "tf": "4h",
+      "market": "gold",
+      "n": 1,
+      "meanR": -0.471,
+      "blocked": false,
+      "window": {
+        "from": "2026-09-18",
+        "to": "2026-09-23"
+      }
+    },
+    {
+      "detector": "divergence",
+      "regime": "down_lowvol",
+      "tf": "4h",
+      "market": "gold",
+      "n": 1,
+      "meanR": 1.015,
+      "blocked": false,
+      "window": {
+        "from": "2026-01-02",
+        "to": "2026-01-07"
+      }
+    },
+    {
+      "detector": "divergence",
+      "regime": "down_highvol",
+      "tf": "4h",
+      "market": "gold",
+      "n": 2,
+      "meanR": -0.556,
+      "blocked": false,
+      "window": {
+        "from": "2026-03-10",
+        "to": "2026-12-02"
+      }
+    },
+    {
+      "detector": "squeeze_release",
+      "regime": "up_lowvol",
+      "tf": "4h",
+      "market": "gold",
+      "n": 17,
+      "meanR": 0.586,
+      "blocked": false,
+      "window": {
+        "from": "2024-07-03",
+        "to": "2026-10-07"
+      }
+    },
+    {
+      "detector": "squeeze_release",
+      "regime": "up_highvol",
+      "tf": "4h",
+      "market": "gold",
+      "n": 9,
+      "meanR": 0.929,
+      "blocked": false,
+      "window": {
+        "from": "2024-07-31",
+        "to": "2025-05-06"
+      }
+    },
+    {
+      "detector": "squeeze_release",
+      "regime": "down_lowvol",
+      "tf": "4h",
+      "market": "gold",
+      "n": 12,
+      "meanR": 0.75,
+      "blocked": false,
+      "window": {
+        "from": "2024-07-11",
+        "to": "2026-11-10"
+      }
+    },
+    {
+      "detector": "squeeze_release",
+      "regime": "down_highvol",
+      "tf": "4h",
+      "market": "gold",
+      "n": 18,
+      "meanR": 0.385,
+      "blocked": false,
+      "window": {
+        "from": "2024-08-12",
+        "to": "2026-06-17"
+      }
+    },
+    {
+      "detector": "volume_thrust",
+      "regime": "up_lowvol",
+      "tf": "4h",
+      "market": "gold",
+      "n": 16,
+      "meanR": 0.175,
+      "blocked": false,
+      "window": {
+        "from": "2024-07-01",
+        "to": "2026-10-21"
+      }
+    },
+    {
+      "detector": "volume_thrust",
+      "regime": "up_highvol",
+      "tf": "4h",
+      "market": "gold",
+      "n": 5,
+      "meanR": -0.2,
+      "blocked": false,
+      "window": {
+        "from": "2024-07-31",
+        "to": "2026-09-08"
+      }
+    },
+    {
+      "detector": "volume_thrust",
+      "regime": "down_lowvol",
+      "tf": "4h",
+      "market": "gold",
+      "n": 8,
+      "meanR": 0.688,
+      "blocked": false,
+      "window": {
+        "from": "2024-07-11",
+        "to": "2026-08-24"
+      }
+    },
+    {
+      "detector": "volume_thrust",
+      "regime": "down_highvol",
+      "tf": "4h",
+      "market": "gold",
+      "n": 12,
+      "meanR": 0.345,
+      "blocked": false,
+      "window": {
+        "from": "2024-08-05",
+        "to": "2026-12-04"
+      }
+    },
+    {
+      "detector": "revpro",
+      "regime": "up_lowvol",
+      "tf": "1d",
+      "market": "gold",
+      "n": 1,
+      "meanR": -1,
+      "blocked": false,
+      "window": {
+        "from": "2026-11-05",
+        "to": "2026-11-12"
+      }
+    },
+    {
+      "detector": "breakout_retest",
+      "regime": "up_lowvol",
+      "tf": "1d",
+      "market": "gold",
+      "n": 3,
+      "meanR": 1.1,
+      "blocked": false,
+      "window": {
+        "from": "2024-10-24",
+        "to": "2025-10-08"
+      }
+    },
+    {
+      "detector": "breakout_retest",
+      "regime": "down_lowvol",
+      "tf": "1d",
+      "market": "gold",
+      "n": 1,
+      "meanR": 0.667,
+      "blocked": false,
+      "window": {
+        "from": "2026-08-10",
+        "to": "2026-08-31"
+      }
+    },
+    {
+      "detector": "breakout_retest",
+      "regime": "down_highvol",
+      "tf": "1d",
+      "market": "gold",
+      "n": 1,
+      "meanR": 1.874,
+      "blocked": false,
+      "window": {
+        "from": "2025-03-15",
+        "to": "2025-03-18"
+      }
+    },
+    {
+      "detector": "pullback_trend",
+      "regime": "up_lowvol",
+      "tf": "1d",
+      "market": "gold",
+      "n": 7,
+      "meanR": 0.721,
+      "blocked": false,
+      "window": {
+        "from": "2024-10-15",
+        "to": "2025-09-03"
+      }
+    },
+    {
+      "detector": "pullback_trend",
+      "regime": "up_highvol",
+      "tf": "1d",
+      "market": "gold",
+      "n": 1,
+      "meanR": 0.721,
+      "blocked": false,
+      "window": {
+        "from": "2025-03-25",
+        "to": "2025-04-04"
+      }
+    },
+    {
+      "detector": "pullback_trend",
+      "regime": "down_lowvol",
+      "tf": "1d",
+      "market": "gold",
+      "n": 2,
+      "meanR": 1.35,
+      "blocked": false,
+      "window": {
+        "from": "2025-11-10",
+        "to": "2026-01-23"
+      }
+    },
+    {
+      "detector": "pullback_trend",
+      "regime": "down_highvol",
+      "tf": "1d",
+      "market": "gold",
+      "n": 5,
+      "meanR": 0.646,
+      "blocked": false,
+      "window": {
+        "from": "2024-08-08",
+        "to": "2026-02-24"
+      }
+    },
+    {
+      "detector": "sweep_spring",
+      "regime": "up_lowvol",
+      "tf": "1d",
+      "market": "gold",
+      "n": 2,
+      "meanR": 0.073,
+      "blocked": false,
+      "window": {
+        "from": "2025-05-15",
+        "to": "2026-10-07"
+      }
+    },
+    {
+      "detector": "sweep_spring",
+      "regime": "up_highvol",
+      "tf": "1d",
+      "market": "gold",
+      "n": 1,
+      "meanR": -1,
+      "blocked": false,
+      "window": {
+        "from": "2026-09-02",
+        "to": "2026-09-14"
+      }
+    },
+    {
+      "detector": "sweep_spring",
+      "regime": "down_lowvol",
+      "tf": "1d",
+      "market": "gold",
+      "n": 2,
+      "meanR": -1,
+      "blocked": false,
+      "window": {
+        "from": "2026-05-18",
+        "to": "2026-06-05"
+      }
+    },
+    {
+      "detector": "sweep_spring",
+      "regime": "down_highvol",
+      "tf": "1d",
+      "market": "gold",
+      "n": 1,
+      "meanR": 1.002,
+      "blocked": false,
+      "window": {
+        "from": "2026-02-02",
+        "to": "2026-02-22"
+      }
+    },
+    {
+      "detector": "fvg_fill",
+      "regime": "up_lowvol",
+      "tf": "1d",
+      "market": "gold",
+      "n": 1,
+      "meanR": 2.062,
+      "blocked": false,
+      "window": {
+        "from": "2025-09-01",
+        "to": "2025-09-21"
+      }
+    },
+    {
+      "detector": "fvg_fill",
+      "regime": "down_lowvol",
+      "tf": "1d",
+      "market": "gold",
+      "n": 2,
+      "meanR": 2.498,
+      "blocked": false,
+      "window": {
+        "from": "2026-01-08",
+        "to": "2026-01-28"
+      }
+    },
+    {
+      "detector": "fvg_fill",
+      "regime": "down_highvol",
+      "tf": "1d",
+      "market": "gold",
+      "n": 3,
+      "meanR": -0.292,
+      "blocked": false,
+      "window": {
+        "from": "2024-08-19",
+        "to": "2025-12-31"
+      }
+    },
+    {
+      "detector": "divergence",
+      "regime": "down_highvol",
+      "tf": "1d",
+      "market": "gold",
+      "n": 1,
+      "meanR": 0.038,
+      "blocked": false,
+      "window": {
+        "from": "2026-07-02",
+        "to": "2026-07-22"
+      }
+    },
+    {
+      "detector": "squeeze_release",
+      "regime": "up_lowvol",
+      "tf": "1d",
+      "market": "gold",
+      "n": 1,
+      "meanR": -1,
+      "blocked": false,
+      "window": {
+        "from": "2025-06-13",
+        "to": "2025-06-20"
+      }
+    },
+    {
+      "detector": "squeeze_release",
+      "regime": "down_lowvol",
+      "tf": "1d",
+      "market": "gold",
+      "n": 2,
+      "meanR": 1.775,
+      "blocked": false,
+      "window": {
+        "from": "2024-07-11",
+        "to": "2026-08-21"
+      }
+    },
+    {
+      "detector": "squeeze_release",
+      "regime": "down_highvol",
+      "tf": "1d",
+      "market": "gold",
+      "n": 2,
+      "meanR": 0.712,
+      "blocked": false,
+      "window": {
+        "from": "2024-09-12",
+        "to": "2026-03-03"
+      }
+    },
+    {
+      "detector": "trend_ride",
+      "regime": "up_lowvol",
+      "tf": "1d",
+      "market": "gold",
+      "n": 10,
+      "meanR": 0.256,
+      "blocked": false,
+      "window": {
+        "from": "2024-10-01",
+        "to": "2026-05-20"
+      }
+    },
+    {
+      "detector": "trend_ride",
+      "regime": "up_highvol",
+      "tf": "1d",
+      "market": "gold",
+      "n": 1,
+      "meanR": 0.23,
+      "blocked": false,
+      "window": {
+        "from": "2024-08-02",
+        "to": "2024-08-22"
+      }
+    },
+    {
+      "detector": "trend_ride",
+      "regime": "down_lowvol",
+      "tf": "1d",
+      "market": "gold",
+      "n": 3,
+      "meanR": 1.048,
+      "blocked": false,
+      "window": {
+        "from": "2024-07-05",
+        "to": "2026-01-28"
+      }
+    },
+    {
+      "detector": "trend_ride",
+      "regime": "down_highvol",
+      "tf": "1d",
+      "market": "gold",
+      "n": 6,
+      "meanR": 0.553,
+      "blocked": false,
+      "window": {
+        "from": "2024-09-10",
+        "to": "2026-04-29"
+      }
+    },
+    {
+      "detector": "volume_thrust",
+      "regime": "up_lowvol",
+      "tf": "1d",
+      "market": "gold",
+      "n": 3,
+      "meanR": 1.153,
+      "blocked": false,
+      "window": {
+        "from": "2024-10-25",
+        "to": "2025-09-08"
+      }
+    },
+    {
+      "detector": "volume_thrust",
+      "regime": "down_lowvol",
+      "tf": "1d",
+      "market": "gold",
+      "n": 3,
+      "meanR": 0.822,
+      "blocked": false,
+      "window": {
+        "from": "2024-07-05",
+        "to": "2026-09-02"
+      }
+    }
+  ]
+}

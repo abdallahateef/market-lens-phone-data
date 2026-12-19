@@ -1,0 +1,22 @@
+{
+  "note": "Honest search count (ML review A1, §2.7). Counts are as recorded in the ML review and SPOTTING_LOG; recorded_lower_bound is the sum with one market per per-market family. Lead to confirm the market multiplier.",
+  "asOf": "2026-12-10",
+  "publicTrials": { "range": "#1-#135", "count": 135, "source": "SPOTTING_LOG §1-§14" },
+  "v050Forward": { "range": "#136-#141", "count": 6, "alphaSum": 0.05, "source": "SPOTTING_LOG §15 + amendments 1-2" },
+  "v050Conditional": { "range": "#142 (H-C)", "count": 1, "alphaSum": 0.01, "status": "pre-registered, conditional on manifest-c.json; alpha outside the forward family", "source": "SPOTTING_LOG §15 amendment 2 §4" },
+  "unlisted": [
+    { "family": "lab grid (LAB_GRID, per asset)", "count": 36, "source": "ML_REVIEW_V050 §1.6; counted once as configurations" },
+    { "family": "universal rules (C0-C2 x F0-F2 x 4 exits, per market)", "count": 36, "source": "ML_REVIEW_V050 §1.8; per-market multiplier not enumerated" },
+    { "family": "revpro2 variants (per market)", "count": 32, "source": "ML_REVIEW_V050 §2.7; per-market multiplier not enumerated" },
+    { "family": "lab lambdas", "count": 4, "source": "ML_REVIEW_V050 §1.6" }
+  ],
+  "recorded_lower_bound": 250,
+  "dsr": { "N_for_DSR": 250, "note": "DSR uses weekly mean R and n_eff = weeks (amendment 2). N = 141 is too lenient (ML review §2.7)." },
+  "code_pins": {
+    "pullbackH1Meta": "4fe15811c6cb68ecb425f1fb2fd1d57c89c300a4c5f36b0ac82e9cc9aab4ef24",
+    "thrustH1Meta": "a74eef244f5f85660fb4ed60d603a20ea0d78bb033d4a031e174ada95b6892f6",
+    "trendStack1d": "3235ab53798e91dee2f9d977f5ccb98ec47e7a3c8514241678932949d7d964f1",
+    "exits5": "f72303cddfd863f2ff1490f0a25f66f8ab1eb12b261cec6ba9aff477a628105e",
+    "lab_learn_ER": "2cb151f74ec27b3829691ba173133b0028fdc7ea7a37119e44e7a3df9a109142"
+  }
+}

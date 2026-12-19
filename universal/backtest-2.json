@@ -1,0 +1,643 @@
+{
+ "generatedAt": "2026-12-08T07:29:11.338Z",
+ "basis": "pure price (no fees)",
+ "isBefore": "2024-07-01T00:00:00.000Z",
+ "oosTo": "2026-12-07T00:00:00.000Z",
+ "haircutZ": "Φ⁻¹(1 − 0.1/84) ≈ 3.04",
+ "skipCheck": [
+  {
+   "rule": {
+    "dim": "atrBucket",
+    "value": "mid"
+   },
+   "n": 9068,
+   "lift": 0.969,
+   "ci": [
+    0.943,
+    0.994
+   ],
+   "confirmed": true
+  },
+  {
+   "rule": {
+    "dim": "session",
+    "value": "asia"
+   },
+   "n": 6465,
+   "lift": 0.934,
+   "ci": [
+    0.907,
+    0.96
+   ],
+   "confirmed": true
+  }
+ ],
+ "config": {
+  "id": "universal@2",
+  "confBars": 6,
+  "hiAtr": 0.8,
+  "hiAtrTargetR": 2,
+  "features": "u2",
+  "markets": {
+   "crypto": {
+    "confluence": "none",
+    "extraSource": false,
+    "skip": [
+     {
+      "dim": "atrBucket",
+      "value": "mid"
+     },
+     {
+      "dim": "session",
+      "value": "asia"
+     }
+    ],
+    "exit": "rp",
+    "ml": true
+   },
+   "gold": {
+    "confluence": "none",
+    "extraSource": false,
+    "skip": [],
+    "exit": "rp",
+    "ml": false
+   }
+  }
+ },
+ "training": {
+  "rows": 44847,
+  "groups": {
+   "labadaptive@1|crypto": 4000,
+   "detector:breakout_retest@1|crypto": 2796,
+   "detector:fvg_fill@1|crypto": 1730,
+   "structure@1|crypto": 3027,
+   "detector:sweep_spring@1|crypto": 4000,
+   "detector:volume_thrust@1|crypto": 2615,
+   "detector:pullback_trend@1|crypto": 4000,
+   "detector:squeeze_release@1|crypto": 4000,
+   "revpro@1|crypto": 1916,
+   "detector:divergence@1|crypto": 863,
+   "detector:funding_reset@1|crypto": 4000,
+   "detector:rs_leader@1|crypto": 4000,
+   "universal@1|crypto": 6,
+   "detector:breakout_retest@1|gold": 325,
+   "labadaptive@1|gold": 1626,
+   "detector:volume_thrust@1|gold": 187,
+   "detector:sweep_spring@1|gold": 1227,
+   "detector:squeeze_release@1|gold": 658,
+   "detector:fvg_fill@1|gold": 197,
+   "structure@1|gold": 185,
+   "detector:divergence@1|gold": 70,
+   "revpro@1|gold": 91,
+   "detector:pullback_trend@1|gold": 900,
+   "detector:trend_ride@1|crypto": 291,
+   "detector:trend_ride@1|gold": 30,
+   "cand|crypto": 2009,
+   "cand|gold": 98
+  },
+  "cap": 4000
+ },
+ "mlGate": {
+  "crypto": {
+   "auc": 0.605,
+   "n": 848,
+   "with": {
+    "n": 250,
+    "avgR": 0.489,
+    "ci": [
+     0.348,
+     0.629
+    ],
+    "win": 0.416,
+    "maxDdR": 12.465,
+    "totalR": 122.147,
+    "perMonth": null
+   },
+   "without": {
+    "n": 374,
+    "avgR": 0.48,
+    "ci": [
+     0.342,
+     0.618
+    ],
+    "win": 0.356,
+    "maxDdR": 17.129,
+    "totalR": 179.503,
+    "perMonth": null
+   },
+   "pass": true
+  },
+  "gold": {
+   "auc": 0.606,
+   "n": 38,
+   "with": {
+    "n": 18,
+    "avgR": 0.068,
+    "ci": [
+     -0.268,
+     0.418
+    ],
+    "win": 0.389,
+    "maxDdR": 4.579,
+    "totalR": 1.233,
+    "perMonth": null,
+    "note": "insufficient sample"
+   },
+   "without": {
+    "n": 36,
+    "avgR": 0.135,
+    "ci": [
+     -0.181,
+     0.458
+    ],
+    "win": 0.306,
+    "maxDdR": 8.579,
+    "totalR": 4.856,
+    "perMonth": null
+   },
+   "pass": false
+  }
+ },
+ "importance": [
+  {
+   "feature": "stopAtr",
+   "splits": 42
+  },
+  {
+   "feature": "u2_isRp",
+   "splits": 37
+  },
+  {
+   "feature": "u2_bodyAtr",
+   "splits": 25
+  },
+  {
+   "feature": "u_supR",
+   "splits": 23
+  },
+  {
+   "feature": "cVsE200Atr",
+   "splits": 20
+  },
+  {
+   "feature": "rsiChg5",
+   "splits": 19
+  },
+  {
+   "feature": "u2_clv",
+   "splits": 18
+  },
+  {
+   "feature": "u_tf",
+   "splits": 18
+  },
+  {
+   "feature": "cvdSlope",
+   "splits": 18
+  },
+  {
+   "feature": "atrRank",
+   "splits": 17
+  },
+  {
+   "feature": "e50OverE200",
+   "splits": 15
+  },
+  {
+   "feature": "bbwRank",
+   "splits": 14
+  },
+  {
+   "feature": "roomR",
+   "splits": 13
+  },
+  {
+   "feature": "grp_gold",
+   "splits": 13
+  },
+  {
+   "feature": "ret18Atr",
+   "splits": 13
+  }
+ ],
+ "oos": {
+  "crypto": {
+   "all": {
+    "revpro@1": {
+     "n": 969,
+     "avgR": 0.146,
+     "ci": [
+      0.058,
+      0.233
+     ],
+     "win": 0.291,
+     "maxDdR": 65.188,
+     "totalR": 141.822,
+     "perMonth": 33.179
+    },
+    "universal@1": {
+     "n": 312,
+     "avgR": 0.362,
+     "ci": [
+      0.175,
+      0.569
+     ],
+     "win": 0.349,
+     "maxDdR": 30.28,
+     "totalR": 112.883,
+     "perMonth": 10.683
+    },
+    "universal@2": {
+     "n": 279,
+     "avgR": 0.428,
+     "ci": [
+      0.226,
+      0.648
+     ],
+     "win": 0.369,
+     "maxDdR": 28.123,
+     "totalR": 119.493,
+     "perMonth": 9.553
+    }
+   },
+   "4h": {
+    "revpro@1": {
+     "n": 544,
+     "avgR": 0.136,
+     "ci": [
+      0.042,
+      0.234
+     ],
+     "win": 0.281,
+     "maxDdR": 56.002,
+     "totalR": 73.753,
+     "perMonth": 18.627
+    },
+    "universal@1": {
+     "n": 153,
+     "avgR": 0.336,
+     "ci": [
+      0.12,
+      0.539
+     ],
+     "win": 0.34,
+     "maxDdR": 18.413,
+     "totalR": 51.483,
+     "perMonth": 5.239
+    },
+    "universal@2": {
+     "n": 130,
+     "avgR": 0.448,
+     "ci": [
+      0.214,
+      0.683
+     ],
+     "win": 0.377,
+     "maxDdR": 15.746,
+     "totalR": 58.228,
+     "perMonth": 4.451
+    }
+   },
+   "1d": {
+    "revpro@1": {
+     "n": 85,
+     "avgR": 0.331,
+     "ci": [
+      -0.199,
+      0.94
+     ],
+     "win": 0.259,
+     "maxDdR": 27,
+     "totalR": 28.143,
+     "perMonth": 2.91
+    },
+    "universal@1": {
+     "n": 49,
+     "avgR": 0.995,
+     "ci": [
+      0.115,
+      2.059
+     ],
+     "win": 0.347,
+     "maxDdR": 11.155,
+     "totalR": 48.767,
+     "perMonth": 1.678
+    },
+    "universal@2": {
+     "n": 39,
+     "avgR": 1.068,
+     "ci": [
+      -0.068,
+      2.383
+     ],
+     "win": 0.282,
+     "maxDdR": 13,
+     "totalR": 41.638,
+     "perMonth": 1.335
+    }
+   },
+   "1h": {
+    "revpro@1": {
+     "n": 265,
+     "avgR": 0.046,
+     "ci": [
+      -0.073,
+      0.167
+     ],
+     "win": 0.291,
+     "maxDdR": 17.013,
+     "totalR": 12.178,
+     "perMonth": 9.074
+    },
+    "universal@1": {
+     "n": 86,
+     "avgR": 0.128,
+     "ci": [
+      -0.079,
+      0.34
+     ],
+     "win": 0.36,
+     "maxDdR": 10.247,
+     "totalR": 10.987,
+     "perMonth": 2.945
+    },
+    "universal@2": {
+     "n": 85,
+     "avgR": 0.185,
+     "ci": [
+      -0.021,
+      0.404
+     ],
+     "win": 0.376,
+     "maxDdR": 9.247,
+     "totalR": 15.691,
+     "perMonth": 2.91
+    }
+   },
+   "15m": {
+    "revpro@1": {
+     "n": 75,
+     "avgR": 0.37,
+     "ci": [
+      0.171,
+      0.572
+     ],
+     "win": 0.4,
+     "maxDdR": 7,
+     "totalR": 27.747,
+     "perMonth": 2.568
+    },
+    "universal@1": {
+     "n": 24,
+     "avgR": 0.069,
+     "ci": [
+      -0.236,
+      0.385
+     ],
+     "win": 0.375,
+     "maxDdR": 7,
+     "totalR": 1.646,
+     "perMonth": 0.822,
+     "note": "insufficient sample"
+    },
+    "universal@2": {
+     "n": 25,
+     "avgR": 0.157,
+     "ci": [
+      -0.174,
+      0.486
+     ],
+     "win": 0.44,
+     "maxDdR": 7,
+     "totalR": 3.936,
+     "perMonth": 0.856,
+     "note": "insufficient sample"
+    }
+   }
+  },
+  "gold": {
+   "all": {
+    "revpro@1": {
+     "n": 55,
+     "avgR": 0.513,
+     "ci": [
+      0.266,
+      0.775
+     ],
+     "win": 0.491,
+     "maxDdR": 5,
+     "totalR": 28.236,
+     "perMonth": 1.883
+    },
+    "universal@1": {
+     "n": 55,
+     "avgR": 0.512,
+     "ci": [
+      0.275,
+      0.791
+     ],
+     "win": 0.491,
+     "maxDdR": 5,
+     "totalR": 28.16,
+     "perMonth": 1.883
+    },
+    "universal@2": {
+     "n": 55,
+     "avgR": 0.512,
+     "ci": [
+      0.275,
+      0.791
+     ],
+     "win": 0.491,
+     "maxDdR": 5,
+     "totalR": 28.161,
+     "perMonth": 1.883
+    }
+   },
+   "4h": {
+    "revpro@1": {
+     "n": 12,
+     "avgR": 0.527,
+     "ci": [
+      0.145,
+      0.941
+     ],
+     "win": 0.583,
+     "maxDdR": 1,
+     "totalR": 6.328,
+     "perMonth": 0.411,
+     "note": "insufficient sample"
+    },
+    "universal@1": {
+     "n": 12,
+     "avgR": 0.529,
+     "ci": [
+      0.146,
+      0.943
+     ],
+     "win": 0.583,
+     "maxDdR": 1,
+     "totalR": 6.352,
+     "perMonth": 0.411,
+     "note": "insufficient sample"
+    },
+    "universal@2": {
+     "n": 12,
+     "avgR": 0.529,
+     "ci": [
+      0.146,
+      0.943
+     ],
+     "win": 0.583,
+     "maxDdR": 1,
+     "totalR": 6.353,
+     "perMonth": 0.411,
+     "note": "insufficient sample"
+    }
+   },
+   "1d": {
+    "revpro@1": {
+     "n": 1,
+     "avgR": -1,
+     "ci": [
+      -1,
+      -1
+     ],
+     "win": 0,
+     "maxDdR": 1,
+     "totalR": -1,
+     "perMonth": 0.034,
+     "note": "insufficient sample"
+    },
+    "universal@1": {
+     "n": 1,
+     "avgR": -1,
+     "ci": [
+      -1,
+      -1
+     ],
+     "win": 0,
+     "maxDdR": 1,
+     "totalR": -1,
+     "perMonth": 0.034,
+     "note": "insufficient sample"
+    },
+    "universal@2": {
+     "n": 1,
+     "avgR": -1,
+     "ci": [
+      -1,
+      -1
+     ],
+     "win": 0,
+     "maxDdR": 1,
+     "totalR": -1,
+     "perMonth": 0.034,
+     "note": "insufficient sample"
+    }
+   },
+   "1h": {
+    "revpro@1": {
+     "n": 30,
+     "avgR": 0.344,
+     "ci": [
+      -0.037,
+      0.733
+     ],
+     "win": 0.367,
+     "maxDdR": 6,
+     "totalR": 10.325,
+     "perMonth": 1.027
+    },
+    "universal@1": {
+     "n": 30,
+     "avgR": 0.342,
+     "ci": [
+      -0.04,
+      0.733
+     ],
+     "win": 0.367,
+     "maxDdR": 6,
+     "totalR": 10.246,
+     "perMonth": 1.027
+    },
+    "universal@2": {
+     "n": 30,
+     "avgR": 0.342,
+     "ci": [
+      -0.04,
+      0.733
+     ],
+     "win": 0.367,
+     "maxDdR": 6,
+     "totalR": 10.246,
+     "perMonth": 1.027
+    }
+   },
+   "15m": {
+    "revpro@1": {
+     "n": 12,
+     "avgR": 1.049,
+     "ci": [
+      0.558,
+      1.565
+     ],
+     "win": 0.75,
+     "maxDdR": 1,
+     "totalR": 12.584,
+     "perMonth": 0.411,
+     "note": "insufficient sample"
+    },
+    "universal@1": {
+     "n": 12,
+     "avgR": 1.047,
+     "ci": [
+      0.558,
+      1.563
+     ],
+     "win": 0.75,
+     "maxDdR": 1,
+     "totalR": 12.562,
+     "perMonth": 0.411,
+     "note": "insufficient sample"
+    },
+    "universal@2": {
+     "n": 12,
+     "avgR": 1.047,
+     "ci": [
+      0.558,
+      1.563
+     ],
+     "win": 0.75,
+     "maxDdR": 1,
+     "totalR": 12.562,
+     "perMonth": 0.411,
+     "note": "insufficient sample"
+    }
+   }
+  }
+ },
+ "verdict": {
+  "crypto": {
+   "all": "beats universal@1; beats the current source (revpro@1)",
+   "4h": "beats universal@1; beats the current source (universal@1)",
+   "1d": "does not beat universal@1; does not beat the current source (universal@1)",
+   "1h": "beats universal@1; beats the current source (universal@1)",
+   "15m": "insufficient sample"
+  },
+  "gold": {
+   "all": "does not beat universal@1; does not beat the current source (revpro@1)",
+   "4h": "insufficient sample",
+   "1d": "insufficient sample",
+   "1h": "does not beat universal@1; does not beat the current source (revpro@1)",
+   "15m": "insufficient sample"
+  }
+ },
+ "sourceFor": {
+  "crypto": [
+   "4h",
+   "1h"
+  ],
+  "gold": []
+ }
+}

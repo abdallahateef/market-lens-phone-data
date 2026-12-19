@@ -1,0 +1,357 @@
+{
+  "version": 1,
+  "decisions": [
+    {
+      "versionId": "revpro@1",
+      "tf": "15m",
+      "market": "crypto",
+      "rule": "max_stop_skip",
+      "decision": "pending",
+      "before": {
+        "n": 75,
+        "meanR": 0.37,
+        "maxDDR": 6.053
+      },
+      "after": {
+        "n": 2,
+        "meanR": 1.134,
+        "maxDDR": 0
+      },
+      "window": {
+        "from": "2024-12-12",
+        "to": "2026-12-04"
+      },
+      "why": "Insufficient sample (before n 75, after n 2; needs ≥ 30 each). Nothing changes."
+    },
+    {
+      "versionId": "revpro@1",
+      "tf": "1h",
+      "market": "crypto",
+      "rule": "max_stop_skip",
+      "decision": "apply",
+      "before": {
+        "n": 265,
+        "meanR": 0.046,
+        "maxDDR": 17.013
+      },
+      "after": {
+        "n": 119,
+        "meanR": 0.086,
+        "maxDDR": 13
+      },
+      "window": {
+        "from": "2024-12-08",
+        "to": "2026-12-03"
+      },
+      "why": "Skipping stops wider than 3 ATR or 5 % kept mean R not worse (+0.09 vs +0.05R) and cut max drawdown 17.013 → 13R; the 146 skipped trades averaged +0.01R. 63 % of day-block resamples had after ≥ before. Fewer trades also shrink drawdown mechanically; not robust to the 45-trial haircut."
+    },
+    {
+      "versionId": "revpro@1",
+      "tf": "4h",
+      "market": "crypto",
+      "rule": "max_stop_skip",
+      "decision": "reject",
+      "before": {
+        "n": 544,
+        "meanR": 0.136,
+        "maxDDR": 60.002
+      },
+      "after": {
+        "n": 223,
+        "meanR": -0.137,
+        "maxDDR": 67.44
+      },
+      "window": {
+        "from": "2024-07-03",
+        "to": "2026-12-04"
+      },
+      "why": "Rejected: skipping wide stops lowers mean R (-0.14 vs +0.14R; the 321 skipped trades averaged +0.33R). Wide stops stay \"size down\", not skipped."
+    },
+    {
+      "versionId": "revpro@1",
+      "tf": "1d",
+      "market": "crypto",
+      "rule": "max_stop_skip",
+      "decision": "pending",
+      "before": {
+        "n": 85,
+        "meanR": 0.331,
+        "maxDDR": 28.712
+      },
+      "after": {
+        "n": 29,
+        "meanR": 0.851,
+        "maxDDR": 12.123
+      },
+      "window": {
+        "from": "2024-07-02",
+        "to": "2026-12-05"
+      },
+      "why": "Insufficient sample (before n 85, after n 29; needs ≥ 30 each). Nothing changes."
+    },
+    {
+      "versionId": "revpro@1",
+      "tf": "15m",
+      "market": "gold",
+      "rule": "max_stop_skip",
+      "decision": "pending",
+      "before": {
+        "n": 12,
+        "meanR": 1.049,
+        "maxDDR": 1
+      },
+      "after": {
+        "n": 0,
+        "meanR": 0,
+        "maxDDR": 0
+      },
+      "window": {
+        "from": "2025-01-20",
+        "to": "2026-09-16"
+      },
+      "why": "Insufficient sample (before n 12, after n 0; needs ≥ 30 each). Nothing changes."
+    },
+    {
+      "versionId": "revpro@1",
+      "tf": "1h",
+      "market": "gold",
+      "rule": "max_stop_skip",
+      "decision": "pending",
+      "before": {
+        "n": 30,
+        "meanR": 0.344,
+        "maxDDR": 6
+      },
+      "after": {
+        "n": 12,
+        "meanR": 0.419,
+        "maxDDR": 2
+      },
+      "window": {
+        "from": "2024-12-31",
+        "to": "2026-11-23"
+      },
+      "why": "Insufficient sample (before n 30, after n 12; needs ≥ 30 each). Nothing changes."
+    },
+    {
+      "versionId": "revpro@1",
+      "tf": "4h",
+      "market": "gold",
+      "rule": "max_stop_skip",
+      "decision": "pending",
+      "before": {
+        "n": 12,
+        "meanR": 0.527,
+        "maxDDR": 1
+      },
+      "after": {
+        "n": 5,
+        "meanR": 0.516,
+        "maxDDR": 1
+      },
+      "window": {
+        "from": "2024-10-01",
+        "to": "2026-11-24"
+      },
+      "why": "Insufficient sample (before n 12, after n 5; needs ≥ 30 each). Nothing changes."
+    },
+    {
+      "versionId": "revpro@1",
+      "tf": "1d",
+      "market": "gold",
+      "rule": "max_stop_skip",
+      "decision": "pending",
+      "before": {
+        "n": 1,
+        "meanR": -1,
+        "maxDDR": 1
+      },
+      "after": {
+        "n": 1,
+        "meanR": -1,
+        "maxDDR": 1
+      },
+      "window": {
+        "from": "2026-11-05",
+        "to": "2026-11-12"
+      },
+      "why": "Insufficient sample (before n 1, after n 1; needs ≥ 30 each). Nothing changes."
+    },
+    {
+      "versionId": "universal@1",
+      "tf": "15m",
+      "market": "crypto",
+      "rule": "max_stop_skip",
+      "decision": "pending",
+      "before": {
+        "n": 24,
+        "meanR": 0.069,
+        "maxDDR": 7
+      },
+      "after": {
+        "n": 0,
+        "meanR": 0,
+        "maxDDR": 0
+      },
+      "window": {
+        "from": "2025-01-01",
+        "to": "2026-11-22"
+      },
+      "why": "Insufficient sample (before n 24, after n 0; needs ≥ 30 each). Nothing changes."
+    },
+    {
+      "versionId": "universal@1",
+      "tf": "1h",
+      "market": "crypto",
+      "rule": "max_stop_skip",
+      "decision": "pending",
+      "before": {
+        "n": 86,
+        "meanR": 0.128,
+        "maxDDR": 10.247
+      },
+      "after": {
+        "n": 20,
+        "meanR": 0.6,
+        "maxDDR": 2
+      },
+      "window": {
+        "from": "2024-12-27",
+        "to": "2026-11-30"
+      },
+      "why": "Insufficient sample (before n 86, after n 20; needs ≥ 30 each). Nothing changes."
+    },
+    {
+      "versionId": "universal@1",
+      "tf": "4h",
+      "market": "crypto",
+      "rule": "max_stop_skip",
+      "decision": "reject",
+      "before": {
+        "n": 153,
+        "meanR": 0.336,
+        "maxDDR": 19.029
+      },
+      "after": {
+        "n": 32,
+        "meanR": -0.042,
+        "maxDDR": 11.935
+      },
+      "window": {
+        "from": "2024-07-03",
+        "to": "2026-12-04"
+      },
+      "why": "Rejected: skipping wide stops lowers mean R (-0.04 vs +0.34R; the 121 skipped trades averaged +0.44R). Wide stops stay \"size down\", not skipped."
+    },
+    {
+      "versionId": "universal@1",
+      "tf": "1d",
+      "market": "crypto",
+      "rule": "max_stop_skip",
+      "decision": "pending",
+      "before": {
+        "n": 49,
+        "meanR": 0.995,
+        "maxDDR": 12.155
+      },
+      "after": {
+        "n": 14,
+        "meanR": 2.471,
+        "maxDDR": 4
+      },
+      "window": {
+        "from": "2024-07-01",
+        "to": "2026-10-06"
+      },
+      "why": "Insufficient sample (before n 49, after n 14; needs ≥ 30 each). Nothing changes."
+    },
+    {
+      "versionId": "universal@1",
+      "tf": "15m",
+      "market": "gold",
+      "rule": "max_stop_skip",
+      "decision": "pending",
+      "before": {
+        "n": 12,
+        "meanR": 1.047,
+        "maxDDR": 1
+      },
+      "after": {
+        "n": 0,
+        "meanR": 0,
+        "maxDDR": 0
+      },
+      "window": {
+        "from": "2025-01-19",
+        "to": "2026-09-16"
+      },
+      "why": "Insufficient sample (before n 12, after n 0; needs ≥ 30 each). Nothing changes."
+    },
+    {
+      "versionId": "universal@1",
+      "tf": "1h",
+      "market": "gold",
+      "rule": "max_stop_skip",
+      "decision": "pending",
+      "before": {
+        "n": 30,
+        "meanR": 0.342,
+        "maxDDR": 6
+      },
+      "after": {
+        "n": 12,
+        "meanR": 0.42,
+        "maxDDR": 2
+      },
+      "window": {
+        "from": "2024-12-31",
+        "to": "2026-11-23"
+      },
+      "why": "Insufficient sample (before n 30, after n 12; needs ≥ 30 each). Nothing changes."
+    },
+    {
+      "versionId": "universal@1",
+      "tf": "4h",
+      "market": "gold",
+      "rule": "max_stop_skip",
+      "decision": "pending",
+      "before": {
+        "n": 12,
+        "meanR": 0.529,
+        "maxDDR": 1
+      },
+      "after": {
+        "n": 5,
+        "meanR": 0.516,
+        "maxDDR": 1
+      },
+      "window": {
+        "from": "2024-10-01",
+        "to": "2026-11-24"
+      },
+      "why": "Insufficient sample (before n 12, after n 5; needs ≥ 30 each). Nothing changes."
+    },
+    {
+      "versionId": "universal@1",
+      "tf": "1d",
+      "market": "gold",
+      "rule": "max_stop_skip",
+      "decision": "pending",
+      "before": {
+        "n": 1,
+        "meanR": -1,
+        "maxDDR": 1
+      },
+      "after": {
+        "n": 1,
+        "meanR": -1,
+        "maxDDR": 1
+      },
+      "window": {
+        "from": "2026-11-05",
+        "to": "2026-11-12"
+      },
+      "why": "Insufficient sample (before n 1, after n 1; needs ≥ 30 each). Nothing changes."
+    }
+  ]
+}

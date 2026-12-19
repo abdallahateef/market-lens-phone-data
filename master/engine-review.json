@@ -1,0 +1,175 @@
+{
+  "schema": "engine-review@v060",
+  "source": "docs/ENGINE_MASTER_REVIEW.md (v0.5.0 state, 2026-12-10). Curated by hand into plain words; every number is from that doc and carries its n.",
+  "label": "past, not odds",
+  "statement": "The Master's review of each engine: what it did on past data, how it fails and what to test next. Descriptive only. No engine has a demonstrated edge on data nobody used for selection.",
+  "engines": [
+    {
+      "engine": "RP",
+      "section": "2.1",
+      "strengths": [
+        "The only engine that sets a verdict, on crypto and gold 15m and 4h.",
+        "On the reused window it was positive: 4h +0.144 R (n 556), all timeframes +0.166 R (n 1,024). That window chose its rules, so it is not evidence of an edge."
+      ],
+      "howItFails": [
+        "On clean holdout data it did not beat chance: 4h -0.082 R against +0.066 R for random entries (n 2,048, trial #128).",
+        "Losers die early: about 0.2 % of losers reach +1 R, while 94 % of winners do.",
+        "The 4h trail gives back profit after +3 R, and the 15m breakeven at +1 R exits some trades at zero.",
+        "Most 15m stops are wider than the 2.5 ATR / 3 % cap (73 of 75 trades)."
+      ],
+      "howToImprove": [
+        "Test a room gate on 4h candidates (skip when resistance sits within 1.5 R), paired against the ungated set.",
+        "Test breakeven at +1.5 R or +1 ATR on 15m, with the same entries and the 3 R target.",
+        "Test a 1 ATR stop floor, comparing trades with tighter stops against wider ones.",
+        "Judge any change only on new forward trades, at n 150 or more."
+      ]
+    },
+    {
+      "engine": "H-PB1",
+      "section": "2.2",
+      "strengths": [
+        "A large sample on the reused window (n about 5,500), so its small average is measured well.",
+        "Its narrow rule is pre-registered as trial #137, so a clean test is planned."
+      ],
+      "howItFails": [
+        "The average is close to zero: about +0.02 R, profit factor 1.04 (reused window).",
+        "Entries chase: the trigger fires two bars after the EMA20 touch, where trend breaks tend to happen.",
+        "The 1d bucket is negative (n 182, -0.164 R).",
+        "Its parameters were chosen after the broad rule failed on the same window, so the narrow rule is not evidence on its own."
+      ],
+      "howToImprove": [
+        "Test a no-chase rule: enter only if the trigger bar breaks its high within one bar and closes no more than 0.5 ATR above the EMA20 touch, paired against the 2-bar fill.",
+        "Use ER(20) of 0.3 or more as a meta feature, not as a rule.",
+        "Wait for the trial #137 forward result (n 150) before changing anything."
+      ]
+    },
+    {
+      "engine": "H-VT1",
+      "section": "2.3",
+      "strengths": [
+        "Positive on the reused window: about +0.09 R, profit factor 1.16 (n about 2,540).",
+        "Pinned as trial #138, with a clean test queued (forward n 0 of 150 so far)."
+      ],
+      "howItFails": [
+        "It enters on the close of the climax bar, which chases the blow-off.",
+        "The down_highvol market bucket is negative (about -0.16 R).",
+        "Adding it to the universal set raised the max drawdown to 86 R, because many thrusts in one week are one market move.",
+        "The BTC regime is not used."
+      ],
+      "howToImprove": [
+        "Add a range condition (at least 1 ATR) before the rule is pinned (trial #138).",
+        "Fill on the next bar's break above the thrust high, or a midpoint retest, instead of the close; block it when BTC is in down_highvol.",
+        "Allow one thrust per asset per week in the test, so the drawdown is measured honestly."
+      ]
+    },
+    {
+      "engine": "trend_ride",
+      "section": "2.4",
+      "strengths": [
+        "Positive on the reused window: +0.107 R, profit factor 1.27, 47 % wins (n 156).",
+        "Fits persistent daily trends: a 20-day high breakout with the trend stack up."
+      ],
+      "howItFails": [
+        "The sample is tiny (n 156 over the whole window), and a daily detector cannot reach n 150 forward for years.",
+        "It fires on 1d only, which is analysis only under the owner rule, so it never sets a verdict.",
+        "Its stop (10-day low minus 0.5 ATR) is on a daily scale, the wrong unit for 4h trades."
+      ],
+      "howToImprove": [
+        "Keep it as a higher-timeframe state feature (the 1d trend stack), measured on 4h candidates.",
+        "Test a 1d trend gate on the RP 4h candidates, paired (H-TR2).",
+        "Do not test its exit on its own: the chandelier test (trial #140) covers it."
+      ]
+    },
+    {
+      "engine": "structure",
+      "section": "2.5",
+      "strengths": [
+        "Positive across timeframes on the reused window: +0.13 R (n 1,336). The 1d and 1h cells are larger but analysis only.",
+        "It has a stage-2 trend gate and a BTC EMA200 gate on new longs."
+      ],
+      "howItFails": [
+        "The most recent 4h read is weak: the last four months were n 26, -0.32 R, profit factor 0.63.",
+        "The displayed T2 and T3 targets are never simulated, so they are not tested.",
+        "One card shows two R units, and the hold trail starts at entry while the simulation trails only after T1.",
+        "Its parameters were chosen on the same data they are judged on."
+      ],
+      "howToImprove": [
+        "Before any test, show only the exits that are simulated: T1 at 2 R, stop moved to entry, trail 4 ATR after T1.",
+        "Test a 4h stage-2 retest once, with the stop at the retest low (H-ST1).",
+        "Report entry delay in bars and its effect on R (H-ST2), without tuning the pivot length on the same data."
+      ]
+    },
+    {
+      "engine": "squeeze",
+      "section": "2.8",
+      "strengths": [
+        "Among the largest positive 4h cells on the reused window: +0.126 R (n 1,372), profit factor 1.20.",
+        "Positive across all timeframes too: +0.038 R (n 5,588)."
+      ],
+      "howItFails": [
+        "A volume-conditioned breakout had no edge as a standalone buy in an earlier test.",
+        "It is not in the v0.5 family and has no clean test yet.",
+        "About 30 % of past trades in both regimes never held the trigger.",
+        "The 15m cell is negative (n 3,102, -0.022 R)."
+      ],
+      "howToImprove": [
+        "Run a 4h-only paired test against matched random entries, at n 150 or more forward (H-SQ1).",
+        "State the minimum detectable effect next to the threshold before any data is opened."
+      ]
+    },
+    {
+      "engine": "breakout",
+      "section": "2.8",
+      "strengths": [
+        "Positive on 4h on the reused window: +0.122 R (n 505), profit factor 1.23."
+      ],
+      "howItFails": [
+        "Across all timeframes it is close to zero: +0.015 R, profit factor 1.03 (n 2,347). 15m is negative (-0.010 R, n 1,454).",
+        "About a quarter of past trades never held the trigger, in both the trend and the range cell.",
+        "It has no clean test yet."
+      ],
+      "howToImprove": [
+        "Test 4h with a stage-2 gate, run once (H-BR1; it overlaps H-ST1 and is not a second test).",
+        "Keep 15m out of any buy path until it has a clean result."
+      ]
+    },
+    {
+      "engine": "Universal selector",
+      "section": "2.9",
+      "strengths": [
+        "On the reused window it has the strongest numbers in the repo: +0.442 R (n 334), profit factor 1.98. That window chose it, so treat them as description only.",
+        "In the clean test the ranking worked: kept trades beat skipped ones (kept +0.022 R, n 3,029; skipped -0.235 R, n 749; trial #131)."
+      ],
+      "howItFails": [
+        "On clean data the kept set is about zero: +0.022 R (n 3,029).",
+        "The skip thresholds were set in-sample, so the threshold does not match the model's predictions.",
+        "Most of the crypto gain is on 1d (1d skipped -0.72 R, n 26), which is analysis only.",
+        "The rule was picked from 36 candidates per market on the same data, and the multiple-testing haircut is not cleared.",
+        "The wording 'stronger than most past RP 4h setups' has no clean test behind it, so it is not shown."
+      ],
+      "howToImprove": [
+        "Forward test the skips: Asia or ATR-mid skips against the kept set, paired on signal time, with n 60 or more skipped (H-U-A).",
+        "Skip the lowest 30 % of each test quarter by out-of-fold probability (H-U1).",
+        "Freeze the judged model: no refit until the family closes (H-U4)."
+      ]
+    },
+    {
+      "engine": "lab adaptive",
+      "section": "2.6",
+      "strengths": [
+        "A large sample on the reused window (n about 10,500), so its near-zero result is precise.",
+        "Its per-asset grid is already marked for retirement, so it no longer picks rules on the sample it is judged on."
+      ],
+      "howItFails": [
+        "Flat on the reused window: +0.002 R, profit factor 1.00 (n 10,508).",
+        "Each asset picks from 36 settings, with no multiple-testing correction.",
+        "Its profit factor returns a 99 sentinel when there are no losses, which must never enter a comparison."
+      ],
+      "howToImprove": [
+        "Retire the per-asset grid (a decision, not a trial).",
+        "Pre-register an ER(20) split at 0.3 on pooled crypto 4h RP candidates, judged on the paired mean R difference (H-LA1).",
+        "Add a code check that the 99 sentinel never reaches a comparison."
+      ]
+    }
+  ]
+}

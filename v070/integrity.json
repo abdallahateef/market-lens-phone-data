@@ -1,0 +1,655 @@
+{
+ "schema": "integrity@1",
+ "generatedAt": "2026-12-19T19:47:37.043Z",
+ "evidenceEpoch": "2026-12-11T00:00:00Z",
+ "trialClockFrom": "2026-12-07T00:00:00.000Z",
+ "bar": "4h",
+ "candleSource": "engine/data/cache (local candle cache; no network)",
+ "baseline": {
+  "source": "git HEAD",
+  "generatedAt": "2026-12-19T18:43:13.895Z",
+  "rule": "committed row hashes must be a prefix of the current ledger (append-only); a sha256 change with an appended prefix is information"
+ },
+ "ledgers": [
+  {
+   "series": "DESC-BRR",
+   "rows": 3,
+   "candidates": 2,
+   "noTrade": 0,
+   "trades": 2,
+   "closedAll": 1,
+   "closedTrial": 1,
+   "closedDisplay": 1,
+   "closedPilot": 0,
+   "open": 1,
+   "sha256": "73b8066784001fdffe4d052b2e0fc23ff467cd33bdf42b4265d7ba5049fe1b76",
+   "trialSeries": false,
+   "registeredTrial": null,
+   "baselineStatus": "unchanged",
+   "appendedSinceBaseline": 0,
+   "fundingMissing": {
+    "candidates": 2,
+    "missing": 0,
+    "present": 0,
+    "unlabelled": 2
+   },
+   "rowHashes": [
+    "742e8bd73161493c372dd0b6df38e9e1be65567620ec0582f3d6ccfbde88b504",
+    "9a743bbc527c34598c956c7614e068624d9f9cd8628ffc386ca6dadfd71f143b",
+    "c6940eee8b38a19ed439cc801bf06e23616ef1912f778abcecce7096761a12ce"
+   ]
+  },
+  {
+   "series": "DESC-SQR",
+   "rows": 22,
+   "candidates": 12,
+   "noTrade": 0,
+   "trades": 12,
+   "closedAll": 10,
+   "closedTrial": 10,
+   "closedDisplay": 6,
+   "closedPilot": 4,
+   "open": 2,
+   "sha256": "dc858cacc5a7aea4b2b4fa0ba41570eb36dd35990e78d85577c00f568938d50f",
+   "trialSeries": false,
+   "registeredTrial": null,
+   "baselineStatus": "unchanged",
+   "appendedSinceBaseline": 0,
+   "fundingMissing": {
+    "candidates": 12,
+    "missing": 0,
+    "present": 0,
+    "unlabelled": 12
+   },
+   "rowHashes": [
+    "32ce349455a7213cea373c0fbb8e805a286562285dbaf1c83affc7093548bf23",
+    "96dc6f9223a3ae0bd7771b08820c66c8f22647c71445f4faa4e791ecfbab1f13",
+    "e96c0c8926ce37356f6654b255b7813f825e722d1d30edd6a24a9cc5bc024700",
+    "ab8b2ad58ba405f9c55bb6564fa4636bbb81a80c1cd01ab5ae9373d81a48c2f3",
+    "9f1af03f3d97bc3fea07093fc4cf5c5c650b77a6614ee459b6196db274ee3170",
+    "44dac28d97706f78bbdf25f5a890201ded2b5cbd063217dc74e2076e10a4bb5d",
+    "724b035d01919d4753c0504edab23780d86a9ba8776432550d20772bdd6ac99c",
+    "080eabd0748ef0605a72c42c62aad8265d6850dd6b5641ce490ba2e83a8bc54f",
+    "0f6fe2591184998a04cbfa0c79ac83a03e7c640288733bbdfc8b8ad81b195d87",
+    "16033c12d998366ba100a586b749d756b5a91c1b150e47887501b1eea5c871cf",
+    "fa3de8a6c701360f2215ef1ffd0a58e1dc24d20bd6e891369c9dfcad47c18df1",
+    "809b05379b104a518d1e5319ca091af11b3629d1737a6f7cfcd073d6843be052",
+    "2608fb2bd617eab6863dee15a393286245f491c9bd73dad22609be1e35df75eb",
+    "d27e1d5065141e2355883b480bdccf0f56f0924b91753357fa8cdf8c77d4a932",
+    "7a30e82609f340c6536b3b74e518a5fa9b4ec7d8552e8b2d1db38933461a5826",
+    "69114a2f615d31f12aea7a297b61c562827e69341ba1a35e39925e15b827d8e6",
+    "734bd0683a01948f32db405d41b56dd08bdce9e38c304c9a001f6b54a3834fa9",
+    "922359d16e1b585816fb2ba0eaa2b35279687b453f3aa3ce0c93fdc93731bd8b",
+    "b8005b554ead4b43501d0b11215b528e76ac5341e52f9a9cca9c9746cfba1ceb",
+    "6f32acc913c524f4dc743bf2c16bb4578ddff1497fba6db2e74547a91e8a989c",
+    "a183bcacc8eb9d43df10ee632b749d60621a6eb3b9b6671c1c4d05c53feb3755",
+    "3708d7471a011c4b4321a2fb62d1a9b2bc70b7b0336640673a8953978461fb2c"
+   ]
+  },
+  {
+   "series": "H-RP-A",
+   "rows": 17,
+   "candidates": 13,
+   "noTrade": 0,
+   "trades": 13,
+   "closedAll": 4,
+   "closedTrial": 4,
+   "closedDisplay": 1,
+   "closedPilot": 3,
+   "open": 9,
+   "sha256": "5a1a840101acc093c0a5f3c9952a40be6f8dcb8f93c41d53219bc79f6324193f",
+   "trialSeries": true,
+   "registeredTrial": true,
+   "baselineStatus": "unchanged",
+   "appendedSinceBaseline": 0,
+   "fundingMissing": {
+    "candidates": 13,
+    "missing": 0,
+    "present": 0,
+    "unlabelled": 13
+   },
+   "rowHashes": [
+    "9724db2c3ea90330620814e6bb4a06a6737892f8f2294348549ef8f61a99a814",
+    "a217493d82b440a0d16a4a335906f182e302ef67709b3de3a3de33c6919cd573",
+    "952c7707c84aa7f1ce383a90f820666a0b9b76dcf2a4a1fe2bf75ebc5a978a2a",
+    "22c9bb2dfdaf31e9e4a61dcea100ba1991453c811ea7d0ac7233773f0a284f39",
+    "c30e3664a5dc353fefeb9059122e6b1a5ba434e46c08d9b276c6d3b9c9d5f9ca",
+    "fd57e9c6d9270d506a183d228ec4799f675bcbce4f471d1385b5765b57295470",
+    "dbde222545e4fa96bed81379d0878f5b10ab417535e19479b27fd84cd94d7d6f",
+    "31984b6218d4d06e67dbd0d69c78b177c98e6a2929ed169fc32557f55b0e6321",
+    "73cf3fcfde0db08a118beb5f6b315807264bf7effaf7f3c01c46b17381b13edd",
+    "a492175a2409f82aee3e48e945911da8343b7895ca55a3b9231f92a3281557e7",
+    "2ffba005f16a078d605de6c60e60f52912b0ff4ff2f4b78a6052eba60b256d07",
+    "e7ffaa5a42b92f9709170c463ecc0e906174e004338ea96d1099ddc3b927ec90",
+    "d4a1619c6b561e1908684248ea14ae24ea00913903af18f2812feb847500550b",
+    "31367a425f630c972b395f7af8c7c6afbb916baf34d45e64b5a33b58133b8f63",
+    "ac4f714baeb6a2ebdab9dd0f43b42782a86a31cfbbf98d5a2ab3c1806cba7c72",
+    "e63b97a45ec30357cc110016f508ad8dbcddbaffa2be37f1250292772138531c",
+    "8410e2a8608822ee9bc7e0ca8fb27071403b76ff8f4cf798334a5c68dfaf7caf"
+   ]
+  },
+  {
+   "series": "H-VT1",
+   "rows": 13,
+   "candidates": 8,
+   "noTrade": 0,
+   "trades": 8,
+   "closedAll": 5,
+   "closedTrial": 5,
+   "closedDisplay": 4,
+   "closedPilot": 1,
+   "open": 3,
+   "sha256": "a7c54b499c97b95360ba95c76530fc79debaea6df3453dff6488500fae529e18",
+   "trialSeries": true,
+   "registeredTrial": true,
+   "baselineStatus": "unchanged",
+   "appendedSinceBaseline": 0,
+   "fundingMissing": {
+    "candidates": 8,
+    "missing": 0,
+    "present": 0,
+    "unlabelled": 8
+   },
+   "rowHashes": [
+    "152552bbf690bef82ed105f3e26d217f95d75faa756fc4d5a844d0c3fadfaa16",
+    "b6464b9211f08f5a42427c9d881b8e2b13a322e7bd7d8b866e5549ae0b9f692c",
+    "2c7079774cf5b22fc35fabc955639a07ef8ae1f08af34cf81ade0ec5594d2457",
+    "f22b02dab4085f3e68f01f34f0f7bcb5b13734fd17b7dd653900f28fa2153c00",
+    "b433633bbb0cfe4fb325e9644e51b82d761b8cf1731d7d41f69d58dcb3612a76",
+    "9feacfaaa4734a3d69c8cefb69e88ebb70006cf95bfb5e8303b5fef8cf5c131c",
+    "22f20f6d125060824a775f1b120753604ae5b72d2e5597ba6dc90d46ea1f41c7",
+    "47243c5bd91533849b59bc10ee93cf66e68690207b8b9adfb5f1f0b7a4b33cce",
+    "4be97562c8abb73d33c8438481bfbf9fca5498dfe7edd3c0c3854d5841b29c0b",
+    "a3aae47afbce0f47dfd25d4aba6e712368a4732ec3a98fa5dbd4ae17f1bfa6bb",
+    "18d213cd7e00aff331ffabf62c8ec743a7074b55a14cdaeacc5e8858a904b60f",
+    "d3f5839f51b9c26b22c804c98883fa0805596337c34b20cd4af74f60d1e0a0e0",
+    "c7473f315455c114e008dd029cd0b42cc6740b0d9d76aea6e7989f3c70e57bc6"
+   ]
+  },
+  {
+   "series": "SEL-141",
+   "rows": 21,
+   "candidates": 21,
+   "noTrade": 20,
+   "trades": 1,
+   "closedAll": 0,
+   "closedTrial": 0,
+   "closedDisplay": 0,
+   "closedPilot": 0,
+   "open": 1,
+   "sha256": "99ca5d280a53d7a7392b78347d61b8465b154be4c994c2ea6476b64130106365",
+   "trialSeries": true,
+   "registeredTrial": true,
+   "baselineStatus": "unchanged",
+   "appendedSinceBaseline": 0,
+   "fundingMissing": {
+    "candidates": 21,
+    "missing": 0,
+    "present": 0,
+    "unlabelled": 21
+   },
+   "rowHashes": [
+    "d90a396f3a5549e52d1e0b37c850a07f83b7bd7ccc2f8c86236da1eec5b337ca",
+    "98d42918c538011523e513de343dba719b4d1ce10fc651d06c0c8a483112c72a",
+    "2e3262af211d9b43a9cca5d10a9bedd7004e2db9cea3a07b4f3c8fa2b7868fe2",
+    "3f853e643033135ed465d6b266df245bc95adeb1622bc5a350fd3f1632cc33e7",
+    "9397db5f0d543d110174ed1fd2c8f8b8781dd7a66ff45ab2fb31cf6640b97ab0",
+    "d1af245d9eade81a6da82d62aec92105ba16cc69f3b31885b3b297fa53483e1d",
+    "f329f57c0be659b97ffd57f8b5b1e59408bc15c6bf70448ecd0248a5f250b5cf",
+    "3c0ad3b797d207af49bb06f479429483f9b4f5a0308bd314c0cb2097a91fd5e5",
+    "727731fdc8e7842e1ae7fd455e0ca89ef700129058918ecbb198a41622874b1d",
+    "039e210e3c655430378d103a3bea674ff5836884dd21952d03d2355b2615fda1",
+    "69e418f1721dddf19445a343a8db2741ff0333cde36f91d754b334594d1e6e70",
+    "466c2402aa46b1983360f96a29617e4e287653e0f443b519cdcd3c3512fd4d68",
+    "1937f10813ccaa8bf22050e11279803ff236197085ca6037632326d074214752",
+    "ab1975df470cfa22e49901860592d9331a1673e02af63bd83eb8aa18ef3a528c",
+    "e42efb9caf52419bbfa255d3effdd421c735510450cbbaf15135e2b8e0e80d4c",
+    "49062b1f5c3815399fba93eaf2d91df997f9928d86fb7e46548d69f67895b172",
+    "99d7b158c2115085a239e3ce5a40e27b1c3763a2425f03a816d012b596c94199",
+    "3dbb1c906a0b07bfde001669f59df06d43eeead88e9c3ed5b0ed03f47de30014",
+    "5ff89c64c8b2400de3744e0512ec4d7a03d229455ec3ba4afcefac224af000e0",
+    "51d6fd2155dcf7ce752afc28c6234b30f10679595bda66c6194a1ace06aee08c",
+    "b6e42817346c9c4c0ffa8ded50595a2e1664b9fb230cc3c369f91fc916acdd84"
+   ]
+  }
+ ],
+ "splice": [
+  {
+   "tf": "15m",
+   "checked": true,
+   "stampedT0": "2025-12-11T08:00:00.000Z",
+   "effectiveT0": "2025-12-11T08:00:00.000Z",
+   "refT": "2025-12-11T08:00:00.000Z",
+   "refOpen": 4222.46,
+   "xauOpen": 4217,
+   "gapPct": -0.1293,
+   "detail": "XAUUSDT first bar open against the PAXG 15m open at the effective instant (stamped open is the first trade; threshold 0.5 %)"
+  },
+  {
+   "tf": "1h",
+   "checked": true,
+   "stampedT0": "2025-12-11T08:00:00.000Z",
+   "effectiveT0": "2025-12-11T08:00:00.000Z",
+   "refT": "2025-12-11T08:00:00.000Z",
+   "refOpen": 4222.46,
+   "xauOpen": 4217,
+   "gapPct": -0.1293,
+   "detail": "XAUUSDT first bar open against the PAXG 15m open at the effective instant (stamped open is the first trade; threshold 0.5 %)"
+  },
+  {
+   "tf": "4h",
+   "checked": true,
+   "stampedT0": "2025-12-11T08:00:00.000Z",
+   "effectiveT0": "2025-12-11T08:00:00.000Z",
+   "refT": "2025-12-11T08:00:00.000Z",
+   "refOpen": 4222.46,
+   "xauOpen": 4217,
+   "gapPct": -0.1293,
+   "detail": "XAUUSDT first bar open against the PAXG 15m open at the effective instant (stamped open is the first trade; threshold 0.5 %)"
+  },
+  {
+   "tf": "1d",
+   "checked": true,
+   "stampedT0": "2025-12-11T00:00:00.000Z",
+   "effectiveT0": "2025-12-11T08:00:00.000Z",
+   "refT": "2025-12-11T08:00:00.000Z",
+   "refOpen": 4222.46,
+   "xauOpen": 4217,
+   "gapPct": -0.1293,
+   "detail": "XAUUSDT first bar open against the PAXG 15m open at the effective instant (stamped open precedes the first trade; threshold 0.5 %)"
+  }
+ ],
+ "flags": [
+  {
+   "code": "exit_on_entry_bar",
+   "severity": "info",
+   "series": "DESC-SQR",
+   "id": "DESC-SQR|AVAX|4h|1796817600000",
+   "detail": "exit on the fill bar (exitType stop, R -1)"
+  },
+  {
+   "code": "out_of_order",
+   "severity": "info",
+   "series": "DESC-SQR",
+   "id": "DESC-SQR|ENA|4h|1796745600000",
+   "detail": "barTime 1796745600000 is earlier than the previous candidate row (per-asset append order)"
+  },
+  {
+   "code": "out_of_order",
+   "severity": "info",
+   "series": "DESC-SQR",
+   "id": "DESC-SQR|INJ|4h|1797494400000",
+   "detail": "barTime 1797494400000 is earlier than the previous candidate row (per-asset append order)"
+  },
+  {
+   "code": "out_of_order",
+   "severity": "info",
+   "series": "DESC-SQR",
+   "id": "DESC-SQR|ENA|4h|1797494400000",
+   "detail": "barTime 1797494400000 is earlier than the previous candidate row (per-asset append order)"
+  },
+  {
+   "code": "out_of_order",
+   "severity": "info",
+   "series": "H-RP-A",
+   "id": "H-RP-A|DOT|4h|1796716800000",
+   "detail": "barTime 1796716800000 is earlier than the previous candidate row (per-asset append order)"
+  },
+  {
+   "code": "out_of_order",
+   "severity": "info",
+   "series": "H-RP-A",
+   "id": "H-RP-A|ONDO|4h|1796803200000",
+   "detail": "barTime 1796803200000 is earlier than the previous candidate row (per-asset append order)"
+  },
+  {
+   "code": "out_of_order",
+   "severity": "info",
+   "series": "H-RP-A",
+   "id": "H-RP-A|PEPE|4h|1797451200000",
+   "detail": "barTime 1797451200000 is earlier than the previous candidate row (per-asset append order)"
+  },
+  {
+   "code": "out_of_order",
+   "severity": "info",
+   "series": "H-RP-A",
+   "id": "H-RP-A|ADA|4h|1797480000000",
+   "detail": "barTime 1797480000000 is earlier than the previous candidate row (per-asset append order)"
+  },
+  {
+   "code": "out_of_order",
+   "severity": "info",
+   "series": "H-RP-A",
+   "id": "H-RP-A|LINK|4h|1797480000000",
+   "detail": "barTime 1797480000000 is earlier than the previous candidate row (per-asset append order)"
+  },
+  {
+   "code": "out_of_order",
+   "severity": "info",
+   "series": "H-RP-A",
+   "id": "H-RP-A|APT|4h|1797494400000",
+   "detail": "barTime 1797494400000 is earlier than the previous candidate row (per-asset append order)"
+  },
+  {
+   "code": "exit_on_entry_bar",
+   "severity": "info",
+   "series": "H-VT1",
+   "id": "H-VT1|TAO|4h|1796817600000",
+   "detail": "exit on the fill bar (exitType stop, R -1)"
+  },
+  {
+   "code": "exit_on_entry_bar",
+   "severity": "info",
+   "series": "H-VT1",
+   "id": "H-VT1|HYPE|4h|1797134400000",
+   "detail": "exit on the fill bar (exitType failure, R -0.5884176407554298)"
+  },
+  {
+   "code": "out_of_order",
+   "severity": "info",
+   "series": "H-VT1",
+   "id": "H-VT1|AVAX|4h|1797595200000",
+   "detail": "barTime 1797595200000 is earlier than the previous candidate row (per-asset append order)"
+  },
+  {
+   "code": "out_of_order",
+   "severity": "info",
+   "series": "SEL-141",
+   "id": "SEL-141|DOT|4h|1796716800000",
+   "detail": "barTime 1796716800000 is earlier than the previous candidate row (per-asset append order)"
+  },
+  {
+   "code": "out_of_order",
+   "severity": "info",
+   "series": "SEL-141",
+   "id": "SEL-141|ONDO|4h|1796803200000",
+   "detail": "barTime 1796803200000 is earlier than the previous candidate row (per-asset append order)"
+  },
+  {
+   "code": "out_of_order",
+   "severity": "info",
+   "series": "SEL-141",
+   "id": "SEL-141|ALGO|4h|1796947200000",
+   "detail": "barTime 1796947200000 is earlier than the previous candidate row (per-asset append order)"
+  },
+  {
+   "code": "out_of_order",
+   "severity": "info",
+   "series": "SEL-141",
+   "id": "SEL-141|PEPE|4h|1797451200000",
+   "detail": "barTime 1797451200000 is earlier than the previous candidate row (per-asset append order)"
+  },
+  {
+   "code": "out_of_order",
+   "severity": "info",
+   "series": "SEL-141",
+   "id": "SEL-141|ADA|4h|1797480000000",
+   "detail": "barTime 1797480000000 is earlier than the previous candidate row (per-asset append order)"
+  },
+  {
+   "code": "out_of_order",
+   "severity": "info",
+   "series": "SEL-141",
+   "id": "SEL-141|LINK|4h|1797480000000",
+   "detail": "barTime 1797480000000 is earlier than the previous candidate row (per-asset append order)"
+  },
+  {
+   "code": "out_of_order",
+   "severity": "info",
+   "series": "SEL-141",
+   "id": "SEL-141|APT|4h|1797494400000",
+   "detail": "barTime 1797494400000 is earlier than the previous candidate row (per-asset append order)"
+  },
+  {
+   "code": "out_of_order",
+   "severity": "info",
+   "series": "SEL-141",
+   "id": "SEL-141|AAVE|4h|1797480000000",
+   "detail": "barTime 1797480000000 is earlier than the previous candidate row (per-asset append order)"
+  },
+  {
+   "code": "out_of_order",
+   "severity": "info",
+   "series": "SEL-141",
+   "id": "SEL-141|AVAX|4h|1797595200000",
+   "detail": "barTime 1797595200000 is earlier than the previous candidate row (per-asset append order)"
+  }
+ ],
+ "flagCounts": {
+  "error": 0,
+  "warn": 0,
+  "info": 22
+ },
+ "exitOnEntryBar": [
+  {
+   "series": "DESC-SQR",
+   "id": "DESC-SQR|AVAX|4h|1796817600000",
+   "exitType": "stop",
+   "r": -1,
+   "facts": {
+    "found": true,
+    "fillOpen": 5.903,
+    "fillHigh": 5.92,
+    "fillLow": 5.653,
+    "stop": 5.65572,
+    "stopPierced": true,
+    "gapThroughStop": false,
+    "exitPriceRule": 5.65572,
+    "rRule": -1
+   }
+  },
+  {
+   "series": "H-VT1",
+   "id": "H-VT1|TAO|4h|1796817600000",
+   "exitType": "stop",
+   "r": -1,
+   "facts": {
+    "found": true,
+    "fillOpen": 153.9,
+    "fillHigh": 154.1,
+    "fillLow": 145.6,
+    "stop": 147.51390531878795,
+    "stopPierced": true,
+    "gapThroughStop": false,
+    "exitPriceRule": 147.51390531878795,
+    "rRule": -1
+   }
+  },
+  {
+   "series": "H-VT1",
+   "id": "H-VT1|HYPE|4h|1797134400000",
+   "exitType": "failure",
+   "r": -0.5884176407554298,
+   "facts": {
+    "found": true,
+    "fillOpen": 61.99,
+    "fillHigh": 62.05,
+    "fillLow": 60.6,
+    "stop": 59.84866379127863,
+    "stopPierced": false,
+    "gapThroughStop": false,
+    "exitPriceRule": null,
+    "rRule": null
+   }
+  }
+ ],
+ "reconciliation": [
+  {
+   "metric": "closed trades, every ledger series, all times (the master count)",
+   "sources": [
+    {
+     "name": "ledger recount (all series incl. descriptive DESC-SQR)",
+     "value": 20,
+     "definition": "outcome rows with a candidate, every top-level v050 ledger"
+    },
+    {
+     "name": "master status closedTrades",
+     "value": 7,
+     "definition": "scripts/master-run.ts: every forward outcome row, descriptive series included"
+    }
+   ],
+   "agree": false,
+   "explanation": "Agrees in value, but the master counts the descriptive DESC-SQR series (3 closed, no α, no trial id). The trial status excludes DESC-SQR (it is in unmappedLedgers), so the trial count and the master count answer different questions."
+  },
+  {
+   "metric": "trial #136 n (trial clock, clock A)",
+   "sources": [
+    {
+     "name": "trial status n (engine/data/v050/status.json)",
+     "value": 4,
+     "definition": "closed trades of the trial series entered at or after 2026-12-07"
+    },
+    {
+     "name": "ledger recount H-RP-A",
+     "value": 4,
+     "definition": "same rule, recounted from the ledger file"
+    }
+   ],
+   "agree": true,
+   "explanation": "Zero closed: three open H-RP-A candidates (LINK, DOT, ONDO) and no exits yet."
+  },
+  {
+   "metric": "trial #138 n (trial clock, clock A)",
+   "sources": [
+    {
+     "name": "trial status n (engine/data/v050/status.json)",
+     "value": 5,
+     "definition": "closed trades of the trial series entered at or after 2026-12-07"
+    },
+    {
+     "name": "ledger recount H-VT1",
+     "value": 5,
+     "definition": "same rule, recounted from the ledger file"
+    }
+   ],
+   "agree": true,
+   "explanation": "One closed trade: H-VT1 TAO, a stop on its fill bar (see findings)."
+  },
+  {
+   "metric": "trial #141 n (trial clock, clock A)",
+   "sources": [
+    {
+     "name": "trial status n (engine/data/v050/status.json)",
+     "value": 0,
+     "definition": "closed trades of the trial series entered at or after 2026-12-07"
+    },
+    {
+     "name": "ledger recount SEL-141",
+     "value": 0,
+     "definition": "same rule, recounted from the ledger file"
+    }
+   ],
+   "agree": true,
+   "explanation": "Zero trades: four SEL-141 rows are no-trade decisions (chosen = none), which are never trades (status rule)."
+  },
+  {
+   "metric": "RP forward n (the scorecard row)",
+   "sources": [
+    {
+     "name": "scorecard RP forward_live n (engine/data/v060/scorecard.json)",
+     "value": 0,
+     "definition": "revpro@1 registry checkpoint, closed, display epoch"
+    },
+    {
+     "name": "H-RP-A trial ledger, display clock",
+     "value": 1,
+     "definition": "frozen RP-candidate series (trial #136), closed, display epoch"
+    },
+    {
+     "name": "revpro@1 checkpoint recount, display clock",
+     "value": 0,
+     "definition": "engine/data/forward/revpro@1.json closed rows"
+    }
+   ],
+   "agree": false,
+   "explanation": "Zero in all three, but they are three different series called RP. The scorecard reads the registry checkpoint (last written 2026-12-06, no live rows); the trial ledger is trial #136's frozen series. The live replay the server overlays is not available offline (not verified here)."
+  },
+  {
+   "metric": "H-VT1 forward n",
+   "sources": [
+    {
+     "name": "scorecard H-VT1 forward_live n",
+     "value": 0,
+     "definition": "detector_volume_thrust@1 registry checkpoint, closed, display epoch"
+    },
+    {
+     "name": "trial #138 ledger, trial clock",
+     "value": 5,
+     "definition": "frozen H-VT1 series, closed, entered at or after 2026-12-07"
+    }
+   ],
+   "agree": false,
+   "explanation": "Disagreement, not a bug in either count: the scorecard reads the registry engine's checkpoint (0 closed rows); the trial ledger has the frozen-rule row TAO. Both are shown; the leaderboard should name its source (open item for the lead)."
+  },
+  {
+   "metric": "pilot tally (closed trades between clock A and the display epoch)",
+   "sources": [
+    {
+     "name": "trial status pilot closed (sum over trials)",
+     "value": 4,
+     "definition": "v0.6 pilot (pre-epoch): closed, entered 2026-12-07 .. 2026-12-11"
+    },
+    {
+     "name": "ledger recount (trial series)",
+     "value": 4,
+     "definition": "same rule"
+    }
+   ],
+   "agree": true,
+   "explanation": "Pilot rows are counted and shown; none is a display forward trade."
+  },
+  {
+   "metric": "supervision score: closed trades joined to the record",
+   "sources": [
+    {
+     "name": "supervision-score generatedFrom.closed + pilotClosed",
+     "value": 20,
+     "definition": "closed trades read by v060-supervise --score (display + pilot)"
+    },
+    {
+     "name": "ledger closed, supervised series (H-PB1, H-VT1, H-RP-A, DESC-SQR, DESC-BRR)",
+     "value": 20,
+     "definition": "closed outcome rows of the mapped series"
+    }
+   ],
+   "agree": true,
+   "explanation": "Display score counts zero closed trades: every closed trade so far is before the display epoch (pilot)."
+  },
+  {
+   "metric": "post-mortem notes (one per closed trade)",
+   "sources": [
+    {
+     "name": "master notes files",
+     "value": 4,
+     "definition": "one notes/<tradeId>.jsonl per closed trade"
+    },
+    {
+     "name": "closed trades, all series",
+     "value": 20,
+     "definition": "as above"
+    }
+   ],
+   "agree": false,
+   "explanation": "Notes exist for every closed trade, including the descriptive DESC-SQR trades."
+  }
+ ],
+ "disagreements": 4,
+ "findings": [
+  "DESC-SQR|AVAX|4h|1796817600000: the bar opened above the stop and its low traded through it inside the fill bar: a real intrabar stop-out, not a gap. Fill bar open 5.903, high 5.92, low 5.653, stop 5.65572; rule exit 5.65572 = -1R, stored -1R (matches).",
+  "H-VT1|TAO|4h|1796817600000: the bar opened above the stop and its low traded through it inside the fill bar: a real intrabar stop-out, not a gap. Fill bar open 153.9, high 154.1, low 145.6, stop 147.51390531878795; rule exit 147.51390531878795 = -1R, stored -1R (matches).",
+  "H-VT1|HYPE|4h|1797134400000: the stop was not reached on the fill bar (the stored exit does not match the bar). Fill bar open 61.99, high 62.05, low 60.6, stop 59.84866379127863; rule exit null = nullR, stored -0.5884176407554298R (DOES NOT MATCH).",
+  "Clock: trial clock A (2026-12-07) decides trial calls; display clock B (2026-12-11) is every display count. Pilot rows (between them) are counted, never scored.",
+  "Checkpoint freshness: engine/data/forward/*.json (registry replay) was last written 2026-12-06 with no closed rows, so the committed scorecard's forward column is stale until the server's live replay is available.",
+  "Ledger checkpoint runAt 2026-12-19T19:41:06.671Z; scanned through bar 1797681600000.",
+  "GOLD splice (15m): -0.1293 % at effective 2025-12-11T08:00:00.000Z (stamped 2025-12-11T08:00:00.000Z; XAUUSDT open 4217; PAXG 15m open 4222.46 at 2025-12-11T08:00:00.000Z).",
+  "GOLD splice (1h): -0.1293 % at effective 2025-12-11T08:00:00.000Z (stamped 2025-12-11T08:00:00.000Z; XAUUSDT open 4217; PAXG 15m open 4222.46 at 2025-12-11T08:00:00.000Z).",
+  "GOLD splice (4h): -0.1293 % at effective 2025-12-11T08:00:00.000Z (stamped 2025-12-11T08:00:00.000Z; XAUUSDT open 4217; PAXG 15m open 4222.46 at 2025-12-11T08:00:00.000Z).",
+  "GOLD splice (1d): -0.1293 % at effective 2025-12-11T08:00:00.000Z (stamped 2025-12-11T00:00:00.000Z; XAUUSDT open 4217; PAXG 15m open 4222.46 at 2025-12-11T08:00:00.000Z).",
+  "Funding labels: 0 candidate row(s) carry fundingMissing = 1 across all ledgers. Rows without the label (written before the 2026-12-13 exception, LESSON 55) are counted as unlabelled, not as present."
+ ],
+ "notes": [
+  "Descriptive. Reads the files; writes only this file. No ledger, checkpoint, frozen model or registry value is changed.",
+  "A count disagreement is reported, not repaired: each source keeps its own definition, and the lead decides which one a display uses.",
+  "Exit code 1 when any flag has severity error (edited, removed or re-ordered ledger rows; a splice gap above 0.5 %)."
+ ]
+}

@@ -1,0 +1,1739 @@
+{
+ "generatedAt": "2026-12-07T17:39:58.778Z",
+ "basis": "pure price (no fees)",
+ "isBefore": "2024-07-01T00:00:00.000Z",
+ "oosTo": "2026-12-07T00:00:00.000Z",
+ "trialsPerMarket": 36,
+ "trialsTotal": 74,
+ "haircutZ": "Φ⁻¹(1 − 0.1/37) ≈ 2.78",
+ "weakBuckets": {
+  "crypto": [
+   {
+    "rule": {
+     "dim": "atrBucket",
+     "value": "mid"
+    },
+    "avgR": -0.087
+   },
+   {
+    "rule": {
+     "dim": "session",
+     "value": "asia"
+    },
+    "avgR": -0.033
+   }
+  ],
+  "gold": []
+ },
+ "volumeThrustIs": {
+  "crypto": {
+   "n": 1926,
+   "avgR": 0.214,
+   "ci": [
+    0.172,
+    0.254
+   ],
+   "win": 0.447,
+   "maxDdR": 61.108,
+   "perMonth": null
+  },
+  "gold": {
+   "n": 81,
+   "avgR": -0.09,
+   "ci": [
+    -0.269,
+    0.092
+   ],
+   "win": 0.346,
+   "maxDdR": 17.6,
+   "perMonth": null
+  }
+ },
+ "volumeThrustAllowed": {
+  "crypto": true,
+  "gold": false
+ },
+ "trials": [
+  {
+   "id": "C0F0-rp",
+   "market": "crypto",
+   "is": {
+    "n": 947,
+    "avgR": 0.164,
+    "ci": [
+     0.088,
+     0.237
+    ],
+    "win": 0.291,
+    "maxDdR": 57.544,
+    "perMonth": 11.752
+   }
+  },
+  {
+   "id": "C0F0-rp",
+   "market": "gold",
+   "is": {
+    "n": 36,
+    "avgR": 0.135,
+    "ci": [
+     -0.181,
+     0.458
+    ],
+    "win": 0.306,
+    "maxDdR": 8.579,
+    "perMonth": 0.832
+   }
+  },
+  {
+   "id": "C0F0-fixed3r",
+   "market": "crypto",
+   "is": {
+    "n": 947,
+    "avgR": 0.093,
+    "ci": [
+     0.035,
+     0.153
+    ],
+    "win": 0.293,
+    "maxDdR": 52.677,
+    "perMonth": 11.752
+   }
+  },
+  {
+   "id": "C0F0-fixed3r",
+   "market": "gold",
+   "is": {
+    "n": 36,
+    "avgR": 0.115,
+    "ci": [
+     -0.173,
+     0.403
+    ],
+    "win": 0.306,
+    "maxDdR": 8.579,
+    "perMonth": 0.832
+   }
+  },
+  {
+   "id": "C0F0-partial",
+   "market": "crypto",
+   "is": {
+    "n": 947,
+    "avgR": 0.106,
+    "ci": [
+     0.047,
+     0.165
+    ],
+    "win": 0.32,
+    "maxDdR": 50.371,
+    "perMonth": 11.752
+   }
+  },
+  {
+   "id": "C0F0-partial",
+   "market": "gold",
+   "is": {
+    "n": 36,
+    "avgR": 0.102,
+    "ci": [
+     -0.177,
+     0.376
+    ],
+    "win": 0.333,
+    "maxDdR": 8.579,
+    "perMonth": 0.832
+   }
+  },
+  {
+   "id": "C0F0-rangeAdaptive",
+   "market": "crypto",
+   "is": {
+    "n": 947,
+    "avgR": 0.142,
+    "ci": [
+     0.073,
+     0.209
+    ],
+    "win": 0.295,
+    "maxDdR": 61.94,
+    "perMonth": 11.752
+   }
+  },
+  {
+   "id": "C0F0-rangeAdaptive",
+   "market": "gold",
+   "is": {
+    "n": 36,
+    "avgR": 0.117,
+    "ci": [
+     -0.19,
+     0.436
+    ],
+    "win": 0.306,
+    "maxDdR": 8.579,
+    "perMonth": 0.832
+   }
+  },
+  {
+   "id": "C0F1-rp",
+   "market": "crypto",
+   "is": {
+    "n": 444,
+    "avgR": 0.436,
+    "ci": [
+     0.305,
+     0.564
+    ],
+    "win": 0.349,
+    "maxDdR": 17.129,
+    "perMonth": 5.51
+   }
+  },
+  {
+   "id": "C0F1-rp",
+   "market": "gold",
+   "is": {
+    "n": 36,
+    "avgR": 0.135,
+    "ci": [
+     -0.181,
+     0.458
+    ],
+    "win": 0.306,
+    "maxDdR": 8.579,
+    "perMonth": 0.832
+   }
+  },
+  {
+   "id": "C0F1-fixed3r",
+   "market": "crypto",
+   "is": {
+    "n": 444,
+    "avgR": 0.304,
+    "ci": [
+     0.206,
+     0.393
+    ],
+    "win": 0.351,
+    "maxDdR": 17.235,
+    "perMonth": 5.51
+   }
+  },
+  {
+   "id": "C0F1-fixed3r",
+   "market": "gold",
+   "is": {
+    "n": 36,
+    "avgR": 0.115,
+    "ci": [
+     -0.173,
+     0.403
+    ],
+    "win": 0.306,
+    "maxDdR": 8.579,
+    "perMonth": 0.832
+   }
+  },
+  {
+   "id": "C0F1-partial",
+   "market": "crypto",
+   "is": {
+    "n": 444,
+    "avgR": 0.337,
+    "ci": [
+     0.232,
+     0.431
+    ],
+    "win": 0.383,
+    "maxDdR": 16,
+    "perMonth": 5.51
+   }
+  },
+  {
+   "id": "C0F1-partial",
+   "market": "gold",
+   "is": {
+    "n": 36,
+    "avgR": 0.102,
+    "ci": [
+     -0.177,
+     0.376
+    ],
+    "win": 0.333,
+    "maxDdR": 8.579,
+    "perMonth": 0.832
+   }
+  },
+  {
+   "id": "C0F1-rangeAdaptive",
+   "market": "crypto",
+   "is": {
+    "n": 444,
+    "avgR": 0.392,
+    "ci": [
+     0.269,
+     0.505
+    ],
+    "win": 0.356,
+    "maxDdR": 23.45,
+    "perMonth": 5.51
+   }
+  },
+  {
+   "id": "C0F1-rangeAdaptive",
+   "market": "gold",
+   "is": {
+    "n": 36,
+    "avgR": 0.117,
+    "ci": [
+     -0.19,
+     0.436
+    ],
+    "win": 0.306,
+    "maxDdR": 8.579,
+    "perMonth": 0.832
+   }
+  },
+  {
+   "id": "C0F2-rp",
+   "market": "crypto",
+   "is": {
+    "n": 602,
+    "avgR": 0.315,
+    "ci": [
+     0.21,
+     0.418
+    ],
+    "win": 0.324,
+    "maxDdR": 24.512,
+    "perMonth": 7.471
+   }
+  },
+  {
+   "id": "C0F2-rp",
+   "market": "gold",
+   "is": {
+    "n": 36,
+    "avgR": 0.135,
+    "ci": [
+     -0.181,
+     0.458
+    ],
+    "win": 0.306,
+    "maxDdR": 8.579,
+    "perMonth": 0.832
+   }
+  },
+  {
+   "id": "C0F2-fixed3r",
+   "market": "crypto",
+   "is": {
+    "n": 602,
+    "avgR": 0.217,
+    "ci": [
+     0.135,
+     0.294
+    ],
+    "win": 0.326,
+    "maxDdR": 24.512,
+    "perMonth": 7.471
+   }
+  },
+  {
+   "id": "C0F2-fixed3r",
+   "market": "gold",
+   "is": {
+    "n": 36,
+    "avgR": 0.115,
+    "ci": [
+     -0.173,
+     0.403
+    ],
+    "win": 0.306,
+    "maxDdR": 8.579,
+    "perMonth": 0.832
+   }
+  },
+  {
+   "id": "C0F2-partial",
+   "market": "crypto",
+   "is": {
+    "n": 602,
+    "avgR": 0.239,
+    "ci": [
+     0.158,
+     0.322
+    ],
+    "win": 0.357,
+    "maxDdR": 24.236,
+    "perMonth": 7.471
+   }
+  },
+  {
+   "id": "C0F2-partial",
+   "market": "gold",
+   "is": {
+    "n": 36,
+    "avgR": 0.102,
+    "ci": [
+     -0.177,
+     0.376
+    ],
+    "win": 0.333,
+    "maxDdR": 8.579,
+    "perMonth": 0.832
+   }
+  },
+  {
+   "id": "C0F2-rangeAdaptive",
+   "market": "crypto",
+   "is": {
+    "n": 602,
+    "avgR": 0.28,
+    "ci": [
+     0.189,
+     0.375
+    ],
+    "win": 0.329,
+    "maxDdR": 34.107,
+    "perMonth": 7.471
+   }
+  },
+  {
+   "id": "C0F2-rangeAdaptive",
+   "market": "gold",
+   "is": {
+    "n": 36,
+    "avgR": 0.117,
+    "ci": [
+     -0.19,
+     0.436
+    ],
+    "win": 0.306,
+    "maxDdR": 8.579,
+    "perMonth": 0.832
+   }
+  },
+  {
+   "id": "C1F0-rp",
+   "market": "crypto",
+   "is": {
+    "n": 168,
+    "avgR": 0.139,
+    "ci": [
+     -0.03,
+     0.3
+    ],
+    "win": 0.304,
+    "maxDdR": 23.14,
+    "perMonth": 2.085
+   }
+  },
+  {
+   "id": "C1F0-rp",
+   "market": "gold",
+   "is": {
+    "n": 9,
+    "avgR": 0.744,
+    "ci": [
+     0.065,
+     1.469
+    ],
+    "win": 0.556,
+    "maxDdR": 2,
+    "perMonth": 0.208,
+    "note": "insufficient sample"
+   }
+  },
+  {
+   "id": "C1F0-fixed3r",
+   "market": "crypto",
+   "is": {
+    "n": 168,
+    "avgR": 0.064,
+    "ci": [
+     -0.079,
+     0.191
+    ],
+    "win": 0.304,
+    "maxDdR": 24.147,
+    "perMonth": 2.085
+   }
+  },
+  {
+   "id": "C1F0-fixed3r",
+   "market": "gold",
+   "is": {
+    "n": 9,
+    "avgR": 0.659,
+    "ci": [
+     0.035,
+     1.303
+    ],
+    "win": 0.556,
+    "maxDdR": 2,
+    "perMonth": 0.208,
+    "note": "insufficient sample"
+   }
+  },
+  {
+   "id": "C1F0-partial",
+   "market": "crypto",
+   "is": {
+    "n": 168,
+    "avgR": 0.077,
+    "ci": [
+     -0.064,
+     0.213
+    ],
+    "win": 0.321,
+    "maxDdR": 23.859,
+    "perMonth": 2.085
+   }
+  },
+  {
+   "id": "C1F0-partial",
+   "market": "gold",
+   "is": {
+    "n": 9,
+    "avgR": 0.59,
+    "ci": [
+     0.011,
+     1.208
+    ],
+    "win": 0.556,
+    "maxDdR": 2,
+    "perMonth": 0.208,
+    "note": "insufficient sample"
+   }
+  },
+  {
+   "id": "C1F0-rangeAdaptive",
+   "market": "crypto",
+   "is": {
+    "n": 168,
+    "avgR": 0.136,
+    "ci": [
+     -0.031,
+     0.296
+    ],
+    "win": 0.31,
+    "maxDdR": 23.14,
+    "perMonth": 2.085
+   }
+  },
+  {
+   "id": "C1F0-rangeAdaptive",
+   "market": "gold",
+   "is": {
+    "n": 9,
+    "avgR": 0.673,
+    "ci": [
+     0.031,
+     1.372
+    ],
+    "win": 0.556,
+    "maxDdR": 2,
+    "perMonth": 0.208,
+    "note": "insufficient sample"
+   }
+  },
+  {
+   "id": "C1F1-rp",
+   "market": "crypto",
+   "is": {
+    "n": 82,
+    "avgR": 0.412,
+    "ci": [
+     0.148,
+     0.689
+    ],
+    "win": 0.366,
+    "maxDdR": 13.761,
+    "perMonth": 1.018
+   }
+  },
+  {
+   "id": "C1F1-rp",
+   "market": "gold",
+   "is": {
+    "n": 9,
+    "avgR": 0.744,
+    "ci": [
+     0.065,
+     1.469
+    ],
+    "win": 0.556,
+    "maxDdR": 2,
+    "perMonth": 0.208,
+    "note": "insufficient sample"
+   }
+  },
+  {
+   "id": "C1F1-fixed3r",
+   "market": "crypto",
+   "is": {
+    "n": 82,
+    "avgR": 0.327,
+    "ci": [
+     0.105,
+     0.554
+    ],
+    "win": 0.366,
+    "maxDdR": 13.611,
+    "perMonth": 1.018
+   }
+  },
+  {
+   "id": "C1F1-fixed3r",
+   "market": "gold",
+   "is": {
+    "n": 9,
+    "avgR": 0.659,
+    "ci": [
+     0.035,
+     1.303
+    ],
+    "win": 0.556,
+    "maxDdR": 2,
+    "perMonth": 0.208,
+    "note": "insufficient sample"
+   }
+  },
+  {
+   "id": "C1F1-partial",
+   "market": "crypto",
+   "is": {
+    "n": 82,
+    "avgR": 0.309,
+    "ci": [
+     0.092,
+     0.529
+    ],
+    "win": 0.378,
+    "maxDdR": 14.258,
+    "perMonth": 1.018
+   }
+  },
+  {
+   "id": "C1F1-partial",
+   "market": "gold",
+   "is": {
+    "n": 9,
+    "avgR": 0.59,
+    "ci": [
+     0.011,
+     1.208
+    ],
+    "win": 0.556,
+    "maxDdR": 2,
+    "perMonth": 0.208,
+    "note": "insufficient sample"
+   }
+  },
+  {
+   "id": "C1F1-rangeAdaptive",
+   "market": "crypto",
+   "is": {
+    "n": 82,
+    "avgR": 0.405,
+    "ci": [
+     0.145,
+     0.685
+    ],
+    "win": 0.378,
+    "maxDdR": 13.761,
+    "perMonth": 1.018
+   }
+  },
+  {
+   "id": "C1F1-rangeAdaptive",
+   "market": "gold",
+   "is": {
+    "n": 9,
+    "avgR": 0.673,
+    "ci": [
+     0.031,
+     1.372
+    ],
+    "win": 0.556,
+    "maxDdR": 2,
+    "perMonth": 0.208,
+    "note": "insufficient sample"
+   }
+  },
+  {
+   "id": "C1F2-rp",
+   "market": "crypto",
+   "is": {
+    "n": 97,
+    "avgR": 0.338,
+    "ci": [
+     0.098,
+     0.567
+    ],
+    "win": 0.361,
+    "maxDdR": 11.655,
+    "perMonth": 1.204
+   }
+  },
+  {
+   "id": "C1F2-rp",
+   "market": "gold",
+   "is": {
+    "n": 9,
+    "avgR": 0.744,
+    "ci": [
+     0.065,
+     1.469
+    ],
+    "win": 0.556,
+    "maxDdR": 2,
+    "perMonth": 0.208,
+    "note": "insufficient sample"
+   }
+  },
+  {
+   "id": "C1F2-fixed3r",
+   "market": "crypto",
+   "is": {
+    "n": 97,
+    "avgR": 0.269,
+    "ci": [
+     0.06,
+     0.461
+    ],
+    "win": 0.361,
+    "maxDdR": 11.223,
+    "perMonth": 1.204
+   }
+  },
+  {
+   "id": "C1F2-fixed3r",
+   "market": "gold",
+   "is": {
+    "n": 9,
+    "avgR": 0.659,
+    "ci": [
+     0.035,
+     1.303
+    ],
+    "win": 0.556,
+    "maxDdR": 2,
+    "perMonth": 0.208,
+    "note": "insufficient sample"
+   }
+  },
+  {
+   "id": "C1F2-partial",
+   "market": "crypto",
+   "is": {
+    "n": 97,
+    "avgR": 0.253,
+    "ci": [
+     0.054,
+     0.437
+    ],
+    "win": 0.371,
+    "maxDdR": 12.511,
+    "perMonth": 1.204
+   }
+  },
+  {
+   "id": "C1F2-partial",
+   "market": "gold",
+   "is": {
+    "n": 9,
+    "avgR": 0.59,
+    "ci": [
+     0.011,
+     1.208
+    ],
+    "win": 0.556,
+    "maxDdR": 2,
+    "perMonth": 0.208,
+    "note": "insufficient sample"
+   }
+  },
+  {
+   "id": "C1F2-rangeAdaptive",
+   "market": "crypto",
+   "is": {
+    "n": 97,
+    "avgR": 0.333,
+    "ci": [
+     0.102,
+     0.56
+    ],
+    "win": 0.371,
+    "maxDdR": 11.655,
+    "perMonth": 1.204
+   }
+  },
+  {
+   "id": "C1F2-rangeAdaptive",
+   "market": "gold",
+   "is": {
+    "n": 9,
+    "avgR": 0.673,
+    "ci": [
+     0.031,
+     1.372
+    ],
+    "win": 0.556,
+    "maxDdR": 2,
+    "perMonth": 0.208,
+    "note": "insufficient sample"
+   }
+  },
+  {
+   "id": "C2F0-rp",
+   "market": "crypto",
+   "is": {
+    "n": 2510,
+    "avgR": 0.195,
+    "ci": [
+     0.153,
+     0.234
+    ],
+    "win": 0.392,
+    "maxDdR": 85.887,
+    "perMonth": 31.149
+   }
+  },
+  {
+   "id": "C2F0-rp",
+   "market": "gold",
+   "is": {
+    "n": 36,
+    "avgR": 0.135,
+    "ci": [
+     -0.181,
+     0.458
+    ],
+    "win": 0.306,
+    "maxDdR": 8.579,
+    "perMonth": 0.832
+   }
+  },
+  {
+   "id": "C2F0-fixed3r",
+   "market": "crypto",
+   "is": {
+    "n": 2524,
+    "avgR": 0.171,
+    "ci": [
+     0.137,
+     0.209
+    ],
+    "win": 0.392,
+    "maxDdR": 83.201,
+    "perMonth": 31.323
+   }
+  },
+  {
+   "id": "C2F0-fixed3r",
+   "market": "gold",
+   "is": {
+    "n": 36,
+    "avgR": 0.115,
+    "ci": [
+     -0.173,
+     0.403
+    ],
+    "win": 0.306,
+    "maxDdR": 8.579,
+    "perMonth": 0.832
+   }
+  },
+  {
+   "id": "C2F0-partial",
+   "market": "crypto",
+   "is": {
+    "n": 2510,
+    "avgR": 0.176,
+    "ci": [
+     0.138,
+     0.211
+    ],
+    "win": 0.402,
+    "maxDdR": 83.652,
+    "perMonth": 31.149
+   }
+  },
+  {
+   "id": "C2F0-partial",
+   "market": "gold",
+   "is": {
+    "n": 36,
+    "avgR": 0.102,
+    "ci": [
+     -0.177,
+     0.376
+    ],
+    "win": 0.333,
+    "maxDdR": 8.579,
+    "perMonth": 0.832
+   }
+  },
+  {
+   "id": "C2F0-rangeAdaptive",
+   "market": "crypto",
+   "is": {
+    "n": 2514,
+    "avgR": 0.19,
+    "ci": [
+     0.15,
+     0.225
+    ],
+    "win": 0.393,
+    "maxDdR": 84.099,
+    "perMonth": 31.199
+   }
+  },
+  {
+   "id": "C2F0-rangeAdaptive",
+   "market": "gold",
+   "is": {
+    "n": 36,
+    "avgR": 0.117,
+    "ci": [
+     -0.19,
+     0.436
+    ],
+    "win": 0.306,
+    "maxDdR": 8.579,
+    "perMonth": 0.832
+   }
+  },
+  {
+   "id": "C2F1-rp",
+   "market": "crypto",
+   "is": {
+    "n": 1209,
+    "avgR": 0.263,
+    "ci": [
+     0.2,
+     0.324
+    ],
+    "win": 0.398,
+    "maxDdR": 36.446,
+    "perMonth": 15.004
+   }
+  },
+  {
+   "id": "C2F1-rp",
+   "market": "gold",
+   "is": {
+    "n": 36,
+    "avgR": 0.135,
+    "ci": [
+     -0.181,
+     0.458
+    ],
+    "win": 0.306,
+    "maxDdR": 8.579,
+    "perMonth": 0.832
+   }
+  },
+  {
+   "id": "C2F1-fixed3r",
+   "market": "crypto",
+   "is": {
+    "n": 1212,
+    "avgR": 0.22,
+    "ci": [
+     0.169,
+     0.27
+    ],
+    "win": 0.399,
+    "maxDdR": 34.17,
+    "perMonth": 15.041
+   }
+  },
+  {
+   "id": "C2F1-fixed3r",
+   "market": "gold",
+   "is": {
+    "n": 36,
+    "avgR": 0.115,
+    "ci": [
+     -0.173,
+     0.403
+    ],
+    "win": 0.306,
+    "maxDdR": 8.579,
+    "perMonth": 0.832
+   }
+  },
+  {
+   "id": "C2F1-partial",
+   "market": "crypto",
+   "is": {
+    "n": 1209,
+    "avgR": 0.229,
+    "ci": [
+     0.174,
+     0.283
+    ],
+    "win": 0.41,
+    "maxDdR": 34.414,
+    "perMonth": 15.004
+   }
+  },
+  {
+   "id": "C2F1-partial",
+   "market": "gold",
+   "is": {
+    "n": 36,
+    "avgR": 0.102,
+    "ci": [
+     -0.177,
+     0.376
+    ],
+    "win": 0.333,
+    "maxDdR": 8.579,
+    "perMonth": 0.832
+   }
+  },
+  {
+   "id": "C2F1-rangeAdaptive",
+   "market": "crypto",
+   "is": {
+    "n": 1211,
+    "avgR": 0.247,
+    "ci": [
+     0.192,
+     0.302
+    ],
+    "win": 0.4,
+    "maxDdR": 34.658,
+    "perMonth": 15.029
+   }
+  },
+  {
+   "id": "C2F1-rangeAdaptive",
+   "market": "gold",
+   "is": {
+    "n": 36,
+    "avgR": 0.117,
+    "ci": [
+     -0.19,
+     0.436
+    ],
+    "win": 0.306,
+    "maxDdR": 8.579,
+    "perMonth": 0.832
+   }
+  },
+  {
+   "id": "C2F2-rp",
+   "market": "crypto",
+   "is": {
+    "n": 1589,
+    "avgR": 0.219,
+    "ci": [
+     0.165,
+     0.269
+    ],
+    "win": 0.386,
+    "maxDdR": 54.574,
+    "perMonth": 19.72
+   }
+  },
+  {
+   "id": "C2F2-rp",
+   "market": "gold",
+   "is": {
+    "n": 36,
+    "avgR": 0.135,
+    "ci": [
+     -0.181,
+     0.458
+    ],
+    "win": 0.306,
+    "maxDdR": 8.579,
+    "perMonth": 0.832
+   }
+  },
+  {
+   "id": "C2F2-fixed3r",
+   "market": "crypto",
+   "is": {
+    "n": 1593,
+    "avgR": 0.187,
+    "ci": [
+     0.138,
+     0.227
+    ],
+    "win": 0.387,
+    "maxDdR": 53.519,
+    "perMonth": 19.769
+   }
+  },
+  {
+   "id": "C2F2-fixed3r",
+   "market": "gold",
+   "is": {
+    "n": 36,
+    "avgR": 0.115,
+    "ci": [
+     -0.173,
+     0.403
+    ],
+    "win": 0.306,
+    "maxDdR": 8.579,
+    "perMonth": 0.832
+   }
+  },
+  {
+   "id": "C2F2-partial",
+   "market": "crypto",
+   "is": {
+    "n": 1589,
+    "avgR": 0.193,
+    "ci": [
+     0.145,
+     0.237
+    ],
+    "win": 0.399,
+    "maxDdR": 52.292,
+    "perMonth": 19.72
+   }
+  },
+  {
+   "id": "C2F2-partial",
+   "market": "gold",
+   "is": {
+    "n": 36,
+    "avgR": 0.102,
+    "ci": [
+     -0.177,
+     0.376
+    ],
+    "win": 0.333,
+    "maxDdR": 8.579,
+    "perMonth": 0.832
+   }
+  },
+  {
+   "id": "C2F2-rangeAdaptive",
+   "market": "crypto",
+   "is": {
+    "n": 1590,
+    "avgR": 0.208,
+    "ci": [
+     0.154,
+     0.255
+    ],
+    "win": 0.389,
+    "maxDdR": 56.123,
+    "perMonth": 19.732
+   }
+  },
+  {
+   "id": "C2F2-rangeAdaptive",
+   "market": "gold",
+   "is": {
+    "n": 36,
+    "avgR": 0.117,
+    "ci": [
+     -0.19,
+     0.436
+    ],
+    "win": 0.306,
+    "maxDdR": 8.579,
+    "perMonth": 0.832
+   }
+  }
+ ],
+ "chosen": {
+  "crypto": "C0F1-rp",
+  "gold": "C0F1-rp"
+ },
+ "config": {
+  "id": "universal@1",
+  "confBars": 6,
+  "hiAtr": 0.8,
+  "hiAtrTargetR": 2,
+  "markets": {
+   "crypto": {
+    "confluence": "none",
+    "extraSource": false,
+    "skip": [
+     {
+      "dim": "atrBucket",
+      "value": "mid"
+     },
+     {
+      "dim": "session",
+      "value": "asia"
+     }
+    ],
+    "exit": "rp",
+    "ml": true
+   },
+   "gold": {
+    "confluence": "none",
+    "extraSource": false,
+    "skip": [],
+    "exit": "rp",
+    "ml": false
+   }
+  }
+ },
+ "mlGate": {
+  "crypto": {
+   "auc": 0.602,
+   "n": 801,
+   "isWith": {
+    "n": 275,
+    "avgR": 0.593,
+    "ci": [
+     0.453,
+     0.739
+    ],
+    "win": 0.433,
+    "maxDdR": 12.36,
+    "perMonth": null
+   },
+   "isWithout": {
+    "n": 374,
+    "avgR": 0.48,
+    "ci": [
+     0.342,
+     0.618
+    ],
+    "win": 0.356,
+    "maxDdR": 17.129,
+    "perMonth": null
+   },
+   "pass": true
+  },
+  "gold": {
+   "auc": 0.519,
+   "n": 38,
+   "isWith": {
+    "n": 26,
+    "avgR": 0.111,
+    "ci": [
+     -0.237,
+     0.447
+    ],
+    "win": 0.346,
+    "maxDdR": 8.579,
+    "perMonth": null,
+    "note": "insufficient sample"
+   },
+   "isWithout": {
+    "n": 36,
+    "avgR": 0.135,
+    "ci": [
+     -0.181,
+     0.458
+    ],
+    "win": 0.306,
+    "maxDdR": 8.579,
+    "perMonth": null
+   },
+   "pass": false
+  }
+ },
+ "oos": {
+  "crypto": {
+   "all": {
+    "revpro@1": {
+     "n": 971,
+     "avgR": 0.147,
+     "ci": [
+      0.063,
+      0.238
+     ],
+     "win": 0.292,
+     "maxDdR": 65.188,
+     "perMonth": 33.248
+    },
+    "RP next-open (C0F0-rp)": {
+     "n": 971,
+     "avgR": 0.148,
+     "ci": [
+      0.071,
+      0.237
+     ],
+     "win": 0.292,
+     "maxDdR": 64.498,
+     "perMonth": 33.248
+    },
+    "universal@1 no ML": {
+     "n": 406,
+     "avgR": 0.276,
+     "ci": [
+      0.116,
+      0.443
+     ],
+     "win": 0.318,
+     "maxDdR": 40.214,
+     "perMonth": 13.902
+    },
+    "universal@1 + ML": {
+     "n": 312,
+     "avgR": 0.362,
+     "ci": [
+      0.175,
+      0.569
+     ],
+     "win": 0.349,
+     "maxDdR": 30.281,
+     "perMonth": 10.683
+    }
+   },
+   "4h": {
+    "revpro@1": {
+     "n": 544,
+     "avgR": 0.136,
+     "ci": [
+      0.042,
+      0.234
+     ],
+     "win": 0.281,
+     "maxDdR": 56.002,
+     "perMonth": 18.627
+    },
+    "RP next-open (C0F0-rp)": {
+     "n": 544,
+     "avgR": 0.135,
+     "ci": [
+      0.036,
+      0.241
+     ],
+     "win": 0.281,
+     "maxDdR": 56.048,
+     "perMonth": 18.627
+    },
+    "universal@1 no ML": {
+     "n": 202,
+     "avgR": 0.275,
+     "ci": [
+      0.072,
+      0.497
+     ],
+     "win": 0.292,
+     "maxDdR": 22,
+     "perMonth": 6.917
+    },
+    "universal@1 + ML": {
+     "n": 153,
+     "avgR": 0.336,
+     "ci": [
+      0.12,
+      0.539
+     ],
+     "win": 0.34,
+     "maxDdR": 18.413,
+     "perMonth": 5.239
+    }
+   },
+   "1d": {
+    "revpro@1": {
+     "n": 85,
+     "avgR": 0.331,
+     "ci": [
+      -0.199,
+      0.94
+     ],
+     "win": 0.259,
+     "maxDdR": 27,
+     "perMonth": 2.91
+    },
+    "RP next-open (C0F0-rp)": {
+     "n": 85,
+     "avgR": 0.347,
+     "ci": [
+      -0.167,
+      0.938
+     ],
+     "win": 0.259,
+     "maxDdR": 26,
+     "perMonth": 2.91
+    },
+    "universal@1 no ML": {
+     "n": 59,
+     "avgR": 0.8,
+     "ci": [
+      0.051,
+      1.611
+     ],
+     "win": 0.339,
+     "maxDdR": 14.716,
+     "perMonth": 2.02
+    },
+    "universal@1 + ML": {
+     "n": 49,
+     "avgR": 0.995,
+     "ci": [
+      0.115,
+      2.059
+     ],
+     "win": 0.347,
+     "maxDdR": 11.155,
+     "perMonth": 1.678
+    }
+   },
+   "1h": {
+    "revpro@1": {
+     "n": 267,
+     "avgR": 0.05,
+     "ci": [
+      -0.066,
+      0.165
+     ],
+     "win": 0.296,
+     "maxDdR": 17.013,
+     "perMonth": 9.142
+    },
+    "RP next-open (C0F0-rp)": {
+     "n": 267,
+     "avgR": 0.05,
+     "ci": [
+      -0.059,
+      0.161
+     ],
+     "win": 0.296,
+     "maxDdR": 17.036,
+     "perMonth": 9.142
+    },
+    "universal@1 no ML": {
+     "n": 119,
+     "avgR": 0.045,
+     "ci": [
+      -0.122,
+      0.217
+     ],
+     "win": 0.328,
+     "maxDdR": 18.453,
+     "perMonth": 4.075
+    },
+    "universal@1 + ML": {
+     "n": 86,
+     "avgR": 0.128,
+     "ci": [
+      -0.079,
+      0.34
+     ],
+     "win": 0.36,
+     "maxDdR": 10.247,
+     "perMonth": 2.945
+    }
+   },
+   "15m": {
+    "revpro@1": {
+     "n": 75,
+     "avgR": 0.37,
+     "ci": [
+      0.171,
+      0.572
+     ],
+     "win": 0.4,
+     "maxDdR": 7,
+     "perMonth": 2.568
+    },
+    "RP next-open (C0F0-rp)": {
+     "n": 75,
+     "avgR": 0.37,
+     "ci": [
+      0.171,
+      0.568
+     ],
+     "win": 0.4,
+     "maxDdR": 7,
+     "perMonth": 2.568
+    },
+    "universal@1 no ML": {
+     "n": 26,
+     "avgR": 0.151,
+     "ci": [
+      -0.161,
+      0.45
+     ],
+     "win": 0.423,
+     "maxDdR": 7,
+     "perMonth": 0.89,
+     "note": "insufficient sample"
+    },
+    "universal@1 + ML": {
+     "n": 24,
+     "avgR": 0.069,
+     "ci": [
+      -0.236,
+      0.385
+     ],
+     "win": 0.375,
+     "maxDdR": 7,
+     "perMonth": 0.822,
+     "note": "insufficient sample"
+    }
+   }
+  },
+  "gold": {
+   "all": {
+    "revpro@1": {
+     "n": 56,
+     "avgR": 0.56,
+     "ci": [
+      0.276,
+      0.81
+     ],
+     "win": 0.5,
+     "maxDdR": 5,
+     "perMonth": 1.917
+    },
+    "RP next-open (C0F0-rp)": {
+     "n": 56,
+     "avgR": 0.558,
+     "ci": [
+      0.303,
+      0.836
+     ],
+     "win": 0.5,
+     "maxDdR": 5,
+     "perMonth": 1.917
+    },
+    "universal@1 no ML": {
+     "n": 56,
+     "avgR": 0.558,
+     "ci": [
+      0.303,
+      0.836
+     ],
+     "win": 0.5,
+     "maxDdR": 5,
+     "perMonth": 1.917
+    },
+    "universal@1 + ML": {
+     "n": 50,
+     "avgR": 0.665,
+     "ci": [
+      0.389,
+      0.958
+     ],
+     "win": 0.56,
+     "maxDdR": 5,
+     "perMonth": 1.712
+    }
+   },
+   "4h": {
+    "revpro@1": {
+     "n": 12,
+     "avgR": 0.527,
+     "ci": [
+      0.145,
+      0.941
+     ],
+     "win": 0.583,
+     "maxDdR": 1,
+     "perMonth": 0.411,
+     "note": "insufficient sample"
+    },
+    "RP next-open (C0F0-rp)": {
+     "n": 12,
+     "avgR": 0.529,
+     "ci": [
+      0.146,
+      0.943
+     ],
+     "win": 0.583,
+     "maxDdR": 1,
+     "perMonth": 0.411,
+     "note": "insufficient sample"
+    },
+    "universal@1 no ML": {
+     "n": 12,
+     "avgR": 0.529,
+     "ci": [
+      0.146,
+      0.943
+     ],
+     "win": 0.583,
+     "maxDdR": 1,
+     "perMonth": 0.411,
+     "note": "insufficient sample"
+    },
+    "universal@1 + ML": {
+     "n": 11,
+     "avgR": 0.668,
+     "ci": [
+      0.271,
+      1.037
+     ],
+     "win": 0.636,
+     "maxDdR": 1,
+     "perMonth": 0.377,
+     "note": "insufficient sample"
+    }
+   },
+   "1d": {
+    "revpro@1": {
+     "n": 1,
+     "avgR": -1,
+     "ci": [
+      -1,
+      -1
+     ],
+     "win": 0,
+     "maxDdR": 1,
+     "perMonth": 0.034,
+     "note": "insufficient sample"
+    },
+    "RP next-open (C0F0-rp)": {
+     "n": 1,
+     "avgR": -1,
+     "ci": [
+      -1,
+      -1
+     ],
+     "win": 0,
+     "maxDdR": 1,
+     "perMonth": 0.034,
+     "note": "insufficient sample"
+    },
+    "universal@1 no ML": {
+     "n": 1,
+     "avgR": -1,
+     "ci": [
+      -1,
+      -1
+     ],
+     "win": 0,
+     "maxDdR": 1,
+     "perMonth": 0.034,
+     "note": "insufficient sample"
+    },
+    "universal@1 + ML": {
+     "n": 1,
+     "avgR": -1,
+     "ci": [
+      -1,
+      -1
+     ],
+     "win": 0,
+     "maxDdR": 1,
+     "perMonth": 0.034,
+     "note": "insufficient sample"
+    }
+   },
+   "1h": {
+    "revpro@1": {
+     "n": 31,
+     "avgR": 0.433,
+     "ci": [
+      0.052,
+      0.831
+     ],
+     "win": 0.387,
+     "maxDdR": 6,
+     "perMonth": 1.061
+    },
+    "RP next-open (C0F0-rp)": {
+     "n": 31,
+     "avgR": 0.431,
+     "ci": [
+      0.049,
+      0.826
+     ],
+     "win": 0.387,
+     "maxDdR": 6,
+     "perMonth": 1.061
+    },
+    "universal@1 no ML": {
+     "n": 31,
+     "avgR": 0.431,
+     "ci": [
+      0.049,
+      0.826
+     ],
+     "win": 0.387,
+     "maxDdR": 6,
+     "perMonth": 1.061
+    },
+    "universal@1 + ML": {
+     "n": 26,
+     "avgR": 0.552,
+     "ci": [
+      0.113,
+      1.003
+     ],
+     "win": 0.462,
+     "maxDdR": 6,
+     "perMonth": 0.89,
+     "note": "insufficient sample"
+    }
+   },
+   "15m": {
+    "revpro@1": {
+     "n": 12,
+     "avgR": 1.049,
+     "ci": [
+      0.558,
+      1.565
+     ],
+     "win": 0.75,
+     "maxDdR": 1,
+     "perMonth": 0.411,
+     "note": "insufficient sample"
+    },
+    "RP next-open (C0F0-rp)": {
+     "n": 12,
+     "avgR": 1.047,
+     "ci": [
+      0.558,
+      1.563
+     ],
+     "win": 0.75,
+     "maxDdR": 1,
+     "perMonth": 0.411,
+     "note": "insufficient sample"
+    },
+    "universal@1 no ML": {
+     "n": 12,
+     "avgR": 1.047,
+     "ci": [
+      0.558,
+      1.563
+     ],
+     "win": 0.75,
+     "maxDdR": 1,
+     "perMonth": 0.411,
+     "note": "insufficient sample"
+    },
+    "universal@1 + ML": {
+     "n": 12,
+     "avgR": 1.047,
+     "ci": [
+      0.558,
+      1.563
+     ],
+     "win": 0.75,
+     "maxDdR": 1,
+     "perMonth": 0.411,
+     "note": "insufficient sample"
+    }
+   }
+  }
+ },
+ "verdict": {
+  "crypto": {
+   "beats": false,
+   "qualifiedTfs": [
+    "4h",
+    "1d",
+    "1h"
+   ],
+   "why": "universal@1 + ML n 312 mean 0.362 maxDD 30.281 vs revpro@1 n 971 mean 0.147 maxDD 65.188; all-TF qualifies; qualifying TFs: 4h, 1d, 1h of 4h, 1d, 1h, 15m"
+  },
+  "gold": {
+   "beats": false,
+   "qualifiedTfs": [],
+   "why": "universal@1 no ML n 56 mean 0.558 maxDD 5 vs revpro@1 n 56 mean 0.56 maxDD 5; all-TF does not qualify; qualifying TFs: none of 4h, 1d, 1h, 15m"
+  }
+ }
+}

@@ -1,0 +1,3012 @@
+{
+  "version": 1,
+  "entries": [
+    {
+      "id": "q-ranking-crypto-15m-2026-12-07",
+      "date": "2026-12-07",
+      "kind": "ranking",
+      "rule": "Ranking switched off (pool@1 rule · crypto 15m)",
+      "scope": {
+        "market": "crypto",
+        "tf": "15m",
+        "versionId": "pool@1 rule"
+      },
+      "before": {
+        "n": 18094,
+        "meanR": -0.019
+      },
+      "after": {
+        "n": 4372,
+        "meanR": -0.049
+      },
+      "window": {
+        "from": "2024-12-08",
+        "to": "2026-12-06"
+      },
+      "why": "Ranking off: top picks -0.05R (n 4372) vs all candidates -0.02R (n 18094), crypto 15m; spread ≤ 0; only 14 % of resamples positive (needs 80 %). Rule (M6): on only if spread > 0 with ≥ 80 % of day-block bootstrap resamples positive and n ≥ 100 picks. Before = all candidates, after = the ranked top picks. Off → the Catcher orders by source evidence then trigger proximity.",
+      "trialId": "SPOTTING_LOG #5 (trial #40)"
+    },
+    {
+      "id": "q-ranking-crypto-1h-2026-12-07",
+      "date": "2026-12-07",
+      "kind": "ranking",
+      "rule": "Ranking switched on (pool@1 rule · crypto 1h)",
+      "scope": {
+        "market": "crypto",
+        "tf": "1h",
+        "versionId": "pool@1 rule"
+      },
+      "before": {
+        "n": 5716,
+        "meanR": 0.001
+      },
+      "after": {
+        "n": 3714,
+        "meanR": 0.026
+      },
+      "window": {
+        "from": "2024-12-08",
+        "to": "2026-12-05"
+      },
+      "why": "Ranking on: top picks +0.03R (n 3714) vs all candidates +0.00R (n 5716), crypto 1h; spread > 0, 95 % of resamples positive (≥ 80 %), n ≥ 100; it orders the list only: the picks' own mean is +0.03R [-0.02, +0.07] and the spread does not clear the 45-trial haircut (z 2.84). Rule (M6): on only if spread > 0 with ≥ 80 % of day-block bootstrap resamples positive and n ≥ 100 picks. Before = all candidates, after = the ranked top picks. Off → the Catcher orders by source evidence then trigger proximity.",
+      "trialId": "SPOTTING_LOG #5 (trial #40)"
+    },
+    {
+      "id": "q-ranking-crypto-4h-2026-12-07",
+      "date": "2026-12-07",
+      "kind": "ranking",
+      "rule": "Ranking switched off (pool@1 · crypto 4h)",
+      "scope": {
+        "market": "crypto",
+        "tf": "4h",
+        "versionId": "pool@1"
+      },
+      "before": {
+        "n": 12900,
+        "meanR": 0
+      },
+      "after": {
+        "n": 4781,
+        "meanR": -0.036
+      },
+      "window": {
+        "from": "2024-07-01",
+        "to": "2026-12-06"
+      },
+      "why": "Ranking off: top picks -0.04R (n 4781) vs all candidates +0.00R (n 12900), crypto 4h; spread ≤ 0; only 9 % of resamples positive (needs 80 %). Rule (M6): on only if spread > 0 with ≥ 80 % of day-block bootstrap resamples positive and n ≥ 100 picks. Before = all candidates, after = the ranked top picks. Off → the Catcher orders by source evidence then trigger proximity.",
+      "trialId": "SPOTTING_LOG #5 (trial #40)"
+    },
+    {
+      "id": "q-ranking-crypto-1d-2026-12-07",
+      "date": "2026-12-07",
+      "kind": "ranking",
+      "rule": "Ranking switched off (pool@1 rule · crypto 1d)",
+      "scope": {
+        "market": "crypto",
+        "tf": "1d",
+        "versionId": "pool@1 rule"
+      },
+      "before": {
+        "n": 2149,
+        "meanR": -0.021
+      },
+      "after": {
+        "n": 1141,
+        "meanR": -0.014
+      },
+      "window": {
+        "from": "2024-07-01",
+        "to": "2026-12-05"
+      },
+      "why": "Ranking off: top picks -0.01R (n 1141) vs all candidates -0.02R (n 2149), crypto 1d; only 56 % of resamples positive (needs 80 %). Rule (M6): on only if spread > 0 with ≥ 80 % of day-block bootstrap resamples positive and n ≥ 100 picks. Before = all candidates, after = the ranked top picks. Off → the Catcher orders by source evidence then trigger proximity.",
+      "trialId": "SPOTTING_LOG #5 (trial #40)"
+    },
+    {
+      "id": "q-ranking-gold-15m-2026-12-07",
+      "date": "2026-12-07",
+      "kind": "ranking",
+      "rule": "Ranking switched off (pool@1 rule · gold 15m)",
+      "scope": {
+        "market": "gold",
+        "tf": "15m",
+        "versionId": "pool@1 rule"
+      },
+      "before": {
+        "n": 2571,
+        "meanR": 0.025
+      },
+      "after": {
+        "n": 2439,
+        "meanR": 0.011
+      },
+      "window": {
+        "from": "2024-12-08",
+        "to": "2026-12-06"
+      },
+      "why": "Ranking off: top picks +0.01R (n 2439) vs all candidates +0.03R (n 2571), gold 15m; spread ≤ 0; only 2 % of resamples positive (needs 80 %). Rule (M6): on only if spread > 0 with ≥ 80 % of day-block bootstrap resamples positive and n ≥ 100 picks. Before = all candidates, after = the ranked top picks. Off → the Catcher orders by source evidence then trigger proximity.",
+      "trialId": "SPOTTING_LOG #5 (trial #40)"
+    },
+    {
+      "id": "q-ranking-gold-1h-2026-12-07",
+      "date": "2026-12-07",
+      "kind": "ranking",
+      "rule": "Ranking switched off (pool@1 rule · gold 1h)",
+      "scope": {
+        "market": "gold",
+        "tf": "1h",
+        "versionId": "pool@1 rule"
+      },
+      "before": {
+        "n": 891,
+        "meanR": 0.045
+      },
+      "after": {
+        "n": 812,
+        "meanR": 0.047
+      },
+      "window": {
+        "from": "2024-12-16",
+        "to": "2026-12-06"
+      },
+      "why": "Ranking off: top picks +0.05R (n 812) vs all candidates +0.04R (n 891), gold 1h; only 56 % of resamples positive (needs 80 %). Rule (M6): on only if spread > 0 with ≥ 80 % of day-block bootstrap resamples positive and n ≥ 100 picks. Before = all candidates, after = the ranked top picks. Off → the Catcher orders by source evidence then trigger proximity.",
+      "trialId": "SPOTTING_LOG #5 (trial #40)"
+    },
+    {
+      "id": "q-ranking-gold-4h-2026-12-07",
+      "date": "2026-12-07",
+      "kind": "ranking",
+      "rule": "Ranking switched off (pool@1 rule · gold 4h)",
+      "scope": {
+        "market": "gold",
+        "tf": "4h",
+        "versionId": "pool@1 rule"
+      },
+      "before": {
+        "n": 253,
+        "meanR": 0.321
+      },
+      "after": {
+        "n": 232,
+        "meanR": 0.299
+      },
+      "window": {
+        "from": "2024-07-01",
+        "to": "2026-12-04"
+      },
+      "why": "Ranking off: top picks +0.30R (n 232) vs all candidates +0.32R (n 253), gold 4h; spread ≤ 0; only 21 % of resamples positive (needs 80 %). Rule (M6): on only if spread > 0 with ≥ 80 % of day-block bootstrap resamples positive and n ≥ 100 picks. Before = all candidates, after = the ranked top picks. Off → the Catcher orders by source evidence then trigger proximity.",
+      "trialId": "SPOTTING_LOG #5 (trial #40)"
+    },
+    {
+      "id": "q-ranking-gold-1d-2026-12-07",
+      "date": "2026-12-07",
+      "kind": "ranking",
+      "rule": "Ranking switched off (pool@1 rule · gold 1d)",
+      "scope": {
+        "market": "gold",
+        "tf": "1d",
+        "versionId": "pool@1 rule"
+      },
+      "before": {
+        "n": 65,
+        "meanR": 0.616
+      },
+      "after": {
+        "n": 61,
+        "meanR": 0.559
+      },
+      "window": {
+        "from": "2024-07-05",
+        "to": "2026-11-12"
+      },
+      "why": "Ranking off: top picks +0.56R (n 61) vs all candidates +0.62R (n 65), gold 1d; spread ≤ 0; only 5 % of resamples positive (needs 80 %); top n 61 < 100. Rule (M6): on only if spread > 0 with ≥ 80 % of day-block bootstrap resamples positive and n ≥ 100 picks. Before = all candidates, after = the ranked top picks. Off → the Catcher orders by source evidence then trigger proximity.",
+      "trialId": "SPOTTING_LOG #5 (trial #40)"
+    },
+    {
+      "id": "q-control-pool@1-crypto-2026-12-07",
+      "date": "2026-12-07",
+      "kind": "control_group",
+      "rule": "pool@1 moved to the control group (crypto): paper-tracked, no verdict, out of default lists",
+      "scope": {
+        "market": "crypto",
+        "versionId": "pool@1"
+      },
+      "before": {
+        "n": 4685,
+        "meanR": -0.034
+      },
+      "after": {
+        "n": 0,
+        "meanR": 0
+      },
+      "window": {
+        "from": "2024-07-01",
+        "to": "2026-12-06"
+      },
+      "why": "Out of sample it has no edge in crypto: -0.03R [-0.08, +0.01] over 4685 trades. Its live trades are still recorded as a control group but never shown as HOLD or BUY. After = n 0 in the default lists."
+    },
+    {
+      "id": "q-control-labadaptive@1-crypto-2026-12-07",
+      "date": "2026-12-07",
+      "kind": "control_group",
+      "rule": "labadaptive@1 moved to the control group (crypto): paper-tracked, no verdict, out of default lists",
+      "scope": {
+        "market": "crypto",
+        "versionId": "labadaptive@1"
+      },
+      "before": {
+        "n": 8953,
+        "meanR": -0.016
+      },
+      "after": {
+        "n": 0,
+        "meanR": 0
+      },
+      "window": {
+        "from": "2024-07-01",
+        "to": "2026-12-04"
+      },
+      "why": "Out of sample it has no edge in crypto: -0.02R [-0.05, +0.01] over 8953 trades. Its live trades are still recorded as a control group but never shown as HOLD or BUY. After = n 0 in the default lists."
+    },
+    {
+      "id": "q-control-detector:pullback_trend@1-crypto-2026-12-07",
+      "date": "2026-12-07",
+      "kind": "control_group",
+      "rule": "detector:pullback_trend@1 moved to the control group (crypto): paper-tracked, no verdict, out of default lists",
+      "scope": {
+        "market": "crypto",
+        "versionId": "detector:pullback_trend@1"
+      },
+      "before": {
+        "n": 4675,
+        "meanR": -0.003
+      },
+      "after": {
+        "n": 0,
+        "meanR": 0
+      },
+      "window": {
+        "from": "2024-07-09",
+        "to": "2026-12-03"
+      },
+      "why": "Out of sample it has no edge in crypto: -0.00R [-0.04, +0.03] over 4675 trades. Its live trades are still recorded as a control group but never shown as HOLD or BUY. After = n 0 in the default lists."
+    },
+    {
+      "id": "q-control-detector:sweep_spring@1-crypto-2026-12-07",
+      "date": "2026-12-07",
+      "kind": "control_group",
+      "rule": "detector:sweep_spring@1 moved to the control group (crypto): paper-tracked, no verdict, out of default lists",
+      "scope": {
+        "market": "crypto",
+        "versionId": "detector:sweep_spring@1"
+      },
+      "before": {
+        "n": 11644,
+        "meanR": -0.065
+      },
+      "after": {
+        "n": 0,
+        "meanR": 0
+      },
+      "window": {
+        "from": "2024-07-02",
+        "to": "2026-12-06"
+      },
+      "why": "Out of sample it has no edge in crypto: -0.07R [-0.10, -0.03] over 11644 trades. Its live trades are still recorded as a control group but never shown as HOLD or BUY. After = n 0 in the default lists."
+    },
+    {
+      "id": "q-control-detector:sweep_spring@1-gold-2026-12-07",
+      "date": "2026-12-07",
+      "kind": "control_group",
+      "rule": "detector:sweep_spring@1 moved to the control group (gold): paper-tracked, no verdict, out of default lists",
+      "scope": {
+        "market": "gold",
+        "versionId": "detector:sweep_spring@1"
+      },
+      "before": {
+        "n": 1329,
+        "meanR": -0.026
+      },
+      "after": {
+        "n": 0,
+        "meanR": 0
+      },
+      "window": {
+        "from": "2024-08-05",
+        "to": "2026-12-05"
+      },
+      "why": "Out of sample it has no edge in gold: -0.03R [-0.08, +0.03] over 1329 trades. Its live trades are still recorded as a control group but never shown as HOLD or BUY. After = n 0 in the default lists."
+    },
+    {
+      "id": "q-control-detector:divergence@1-crypto-2026-12-07",
+      "date": "2026-12-07",
+      "kind": "control_group",
+      "rule": "detector:divergence@1 moved to the control group (crypto): paper-tracked, no verdict, out of default lists",
+      "scope": {
+        "market": "crypto",
+        "versionId": "detector:divergence@1"
+      },
+      "before": {
+        "n": 682,
+        "meanR": -0.084
+      },
+      "after": {
+        "n": 0,
+        "meanR": 0
+      },
+      "window": {
+        "from": "2024-07-01",
+        "to": "2026-12-04"
+      },
+      "why": "Out of sample it has no edge in crypto: -0.08R [-0.15, -0.01] over 682 trades. Its live trades are still recorded as a control group but never shown as HOLD or BUY. After = n 0 in the default lists."
+    },
+    {
+      "id": "q-control-detector:rs_leader@1-crypto-2026-12-07",
+      "date": "2026-12-07",
+      "kind": "control_group",
+      "rule": "detector:rs_leader@1 moved to the control group (crypto): paper-tracked, no verdict, out of default lists",
+      "scope": {
+        "market": "crypto",
+        "versionId": "detector:rs_leader@1"
+      },
+      "before": {
+        "n": 4646,
+        "meanR": -0.02
+      },
+      "after": {
+        "n": 0,
+        "meanR": 0
+      },
+      "window": {
+        "from": "2024-07-01",
+        "to": "2026-12-06"
+      },
+      "why": "Out of sample it has no edge in crypto: -0.02R [-0.06, +0.02] over 4646 trades. Its live trades are still recorded as a control group but never shown as HOLD or BUY. After = n 0 in the default lists."
+    },
+    {
+      "id": "q-control-detector:funding_reset@1-crypto-2026-12-07",
+      "date": "2026-12-07",
+      "kind": "control_group",
+      "rule": "detector:funding_reset@1 moved to the control group (crypto): paper-tracked, no verdict, out of default lists",
+      "scope": {
+        "market": "crypto",
+        "versionId": "detector:funding_reset@1"
+      },
+      "before": {
+        "n": 5598,
+        "meanR": -0.021
+      },
+      "after": {
+        "n": 0,
+        "meanR": 0
+      },
+      "window": {
+        "from": "2024-07-01",
+        "to": "2026-12-06"
+      },
+      "why": "Out of sample it has no edge in crypto: -0.02R [-0.07, +0.03] over 5598 trades. Its live trades are still recorded as a control group but never shown as HOLD or BUY. After = n 0 in the default lists."
+    },
+    {
+      "id": "q-source-universal@1-crypto-4h-2026-12-07",
+      "date": "2026-12-07",
+      "kind": "source",
+      "rule": "universal@1 (experimental) is the BUY source for crypto 4h; Reversal Pro stays a \"why\" row",
+      "scope": {
+        "market": "crypto",
+        "tf": "4h",
+        "versionId": "universal@1"
+      },
+      "before": {
+        "n": 544,
+        "meanR": 0.136
+      },
+      "after": {
+        "n": 153,
+        "meanR": 0.336
+      },
+      "window": {
+        "from": "2024-07-03",
+        "to": "2026-12-04"
+      },
+      "why": "SPOTTING_LOG #4 verdict rule (higher OOS mean R, n ≥ 30, maxDD not worse). Before = revpro@1 crypto 4h (+0.14R, n 544), after = universal@1 + ML (+0.34R, n 153). The gain does not clear the 37-trial haircut, so it stays \"experimental\" until its forward record has n ≥ 30. Gold and crypto 15m keep revpro@1.",
+      "trialId": "SPOTTING_LOG #4"
+    },
+    {
+      "id": "q-source-universal@1-crypto-1d-2026-12-07",
+      "date": "2026-12-07",
+      "kind": "source",
+      "rule": "universal@1 (experimental) is the BUY source for crypto 1d; Reversal Pro stays a \"why\" row",
+      "scope": {
+        "market": "crypto",
+        "tf": "1d",
+        "versionId": "universal@1"
+      },
+      "before": {
+        "n": 85,
+        "meanR": 0.331
+      },
+      "after": {
+        "n": 49,
+        "meanR": 0.995
+      },
+      "window": {
+        "from": "2024-07-01",
+        "to": "2026-12-05"
+      },
+      "why": "SPOTTING_LOG #4 verdict rule (higher OOS mean R, n ≥ 30, maxDD not worse). Before = revpro@1 crypto 1d (+0.33R, n 85), after = universal@1 + ML (+1.00R, n 49). The gain does not clear the 37-trial haircut, so it stays \"experimental\" until its forward record has n ≥ 30. Gold and crypto 15m keep revpro@1.",
+      "trialId": "SPOTTING_LOG #4"
+    },
+    {
+      "id": "q-source-universal@1-crypto-1h-2026-12-07",
+      "date": "2026-12-07",
+      "kind": "source",
+      "rule": "universal@1 (experimental) is the BUY source for crypto 1h; Reversal Pro stays a \"why\" row",
+      "scope": {
+        "market": "crypto",
+        "tf": "1h",
+        "versionId": "universal@1"
+      },
+      "before": {
+        "n": 265,
+        "meanR": 0.046
+      },
+      "after": {
+        "n": 86,
+        "meanR": 0.128
+      },
+      "window": {
+        "from": "2024-12-08",
+        "to": "2026-12-03"
+      },
+      "why": "SPOTTING_LOG #4 verdict rule (higher OOS mean R, n ≥ 30, maxDD not worse). Before = revpro@1 crypto 1h (+0.05R, n 265), after = universal@1 + ML (+0.13R, n 86). The gain does not clear the 37-trial haircut, so it stays \"experimental\" until its forward record has n ≥ 30. Gold and crypto 15m keep revpro@1.",
+      "trialId": "SPOTTING_LOG #4"
+    },
+    {
+      "id": "q-stop-revpro@1-crypto-1h-2026-12-07",
+      "date": "2026-12-07",
+      "kind": "stop_policy",
+      "rule": "Skip setups with a stop wider than the 1h cap (revpro@1, crypto 1h)",
+      "scope": {
+        "market": "crypto",
+        "tf": "1h",
+        "versionId": "revpro@1"
+      },
+      "before": {
+        "n": 265,
+        "meanR": 0.046
+      },
+      "after": {
+        "n": 119,
+        "meanR": 0.086
+      },
+      "window": {
+        "from": "2024-12-08",
+        "to": "2026-12-03"
+      },
+      "why": "Skipping stops wider than 3 ATR or 5 % kept mean R not worse (+0.09 vs +0.05R) and cut max drawdown 17.013 → 13R; the 146 skipped trades averaged +0.01R. 63 % of day-block resamples had after ≥ before. Fewer trades also shrink drawdown mechanically; not robust to the 45-trial haircut.",
+      "trialId": "SPOTTING_LOG #5 (trial #41)"
+    },
+    {
+      "id": "q-stop-revpro@1-crypto-4h-2026-12-07",
+      "date": "2026-12-07",
+      "kind": "stop_policy",
+      "rule": "Wide stops are flagged \"size down\", not skipped (revpro@1, crypto 4h)",
+      "scope": {
+        "market": "crypto",
+        "tf": "4h",
+        "versionId": "revpro@1"
+      },
+      "before": {
+        "n": 544,
+        "meanR": 0.136
+      },
+      "after": {
+        "n": 223,
+        "meanR": -0.137
+      },
+      "window": {
+        "from": "2024-07-03",
+        "to": "2026-12-04"
+      },
+      "why": "Rejected: skipping wide stops lowers mean R (-0.14 vs +0.14R; the 321 skipped trades averaged +0.33R). Wide stops stay \"size down\", not skipped.",
+      "trialId": "SPOTTING_LOG #5 (trial #41)"
+    },
+    {
+      "id": "q-stop-universal@1-crypto-4h-2026-12-07",
+      "date": "2026-12-07",
+      "kind": "stop_policy",
+      "rule": "Wide stops are flagged \"size down\", not skipped (universal@1, crypto 4h)",
+      "scope": {
+        "market": "crypto",
+        "tf": "4h",
+        "versionId": "universal@1"
+      },
+      "before": {
+        "n": 153,
+        "meanR": 0.336
+      },
+      "after": {
+        "n": 32,
+        "meanR": -0.042
+      },
+      "window": {
+        "from": "2024-07-03",
+        "to": "2026-12-04"
+      },
+      "why": "Rejected: skipping wide stops lowers mean R (-0.04 vs +0.34R; the 121 skipped trades averaged +0.44R). Wide stops stay \"size down\", not skipped.",
+      "trialId": "SPOTTING_LOG #5 (trial #41)"
+    },
+    {
+      "id": "q-regime-crypto-15m-breakout_retest-up_lowvol-2026-12-07",
+      "date": "2026-12-07",
+      "kind": "regime_block",
+      "rule": "breakout retest candidates blocked in up lowvol (crypto 15m)",
+      "scope": {
+        "market": "crypto",
+        "tf": "15m",
+        "detector": "breakout_retest",
+        "regime": "up_lowvol"
+      },
+      "before": {
+        "n": 551,
+        "meanR": -0.021
+      },
+      "after": {
+        "n": 0,
+        "meanR": 0
+      },
+      "window": {
+        "from": "2024-12-12",
+        "to": "2026-11-05"
+      },
+      "why": "Regime grid rule (MU8): out of sample this detector lost in this regime (-0.02R over 551 trades, n ≥ 30, mean R < 0), so its live candidates there are blocked (\"blocked by regime grid\"). Untested detector; blocking only removes candidates. After = n 0 (no candidates shown).",
+      "trialId": "SPOTTING_LOG #5 (trial #43)"
+    },
+    {
+      "id": "q-regime-crypto-15m-breakout_retest-up_highvol-2026-12-07",
+      "date": "2026-12-07",
+      "kind": "regime_block",
+      "rule": "breakout retest candidates blocked in up highvol (crypto 15m)",
+      "scope": {
+        "market": "crypto",
+        "tf": "15m",
+        "detector": "breakout_retest",
+        "regime": "up_highvol"
+      },
+      "before": {
+        "n": 142,
+        "meanR": -0.006
+      },
+      "after": {
+        "n": 0,
+        "meanR": 0
+      },
+      "window": {
+        "from": "2024-12-11",
+        "to": "2026-09-25"
+      },
+      "why": "Regime grid rule (MU8): out of sample this detector lost in this regime (-0.01R over 142 trades, n ≥ 30, mean R < 0), so its live candidates there are blocked (\"blocked by regime grid\"). Untested detector; blocking only removes candidates. After = n 0 (no candidates shown).",
+      "trialId": "SPOTTING_LOG #5 (trial #43)"
+    },
+    {
+      "id": "q-regime-crypto-15m-breakout_retest-down_lowvol-2026-12-07",
+      "date": "2026-12-07",
+      "kind": "regime_block",
+      "rule": "breakout retest candidates blocked in down lowvol (crypto 15m)",
+      "scope": {
+        "market": "crypto",
+        "tf": "15m",
+        "detector": "breakout_retest",
+        "regime": "down_lowvol"
+      },
+      "before": {
+        "n": 205,
+        "meanR": -0.122
+      },
+      "after": {
+        "n": 0,
+        "meanR": 0
+      },
+      "window": {
+        "from": "2025-02-27",
+        "to": "2026-11-11"
+      },
+      "why": "Regime grid rule (MU8): out of sample this detector lost in this regime (-0.12R over 205 trades, n ≥ 30, mean R < 0), so its live candidates there are blocked (\"blocked by regime grid\"). Untested detector; blocking only removes candidates. After = n 0 (no candidates shown).",
+      "trialId": "SPOTTING_LOG #5 (trial #43)"
+    },
+    {
+      "id": "q-regime-crypto-15m-pullback_trend-down_highvol-2026-12-07",
+      "date": "2026-12-07",
+      "kind": "regime_block",
+      "rule": "pullback trend candidates blocked in down highvol (crypto 15m)",
+      "scope": {
+        "market": "crypto",
+        "tf": "15m",
+        "detector": "pullback_trend",
+        "regime": "down_highvol"
+      },
+      "before": {
+        "n": 748,
+        "meanR": -0.003
+      },
+      "after": {
+        "n": 0,
+        "meanR": 0
+      },
+      "window": {
+        "from": "2025-03-12",
+        "to": "2026-12-03"
+      },
+      "why": "Regime grid rule (MU8): out of sample this detector lost in this regime (-0.00R over 748 trades, n ≥ 30, mean R < 0), so its live candidates there are blocked (\"blocked by regime grid\"). Untested detector; blocking only removes candidates. After = n 0 (no candidates shown).",
+      "trialId": "SPOTTING_LOG #5 (trial #43)"
+    },
+    {
+      "id": "q-regime-crypto-15m-sweep_spring-up_lowvol-2026-12-07",
+      "date": "2026-12-07",
+      "kind": "regime_block",
+      "rule": "sweep spring candidates blocked in up lowvol (crypto 15m)",
+      "scope": {
+        "market": "crypto",
+        "tf": "15m",
+        "detector": "sweep_spring",
+        "regime": "up_lowvol"
+      },
+      "before": {
+        "n": 2519,
+        "meanR": -0.044
+      },
+      "after": {
+        "n": 0,
+        "meanR": 0
+      },
+      "window": {
+        "from": "2024-12-12",
+        "to": "2026-11-06"
+      },
+      "why": "Regime grid rule (MU8): out of sample this detector lost in this regime (-0.04R over 2519 trades, n ≥ 30, mean R < 0), so its live candidates there are blocked (\"blocked by regime grid\"). Untested detector; blocking only removes candidates. After = n 0 (no candidates shown).",
+      "trialId": "SPOTTING_LOG #5 (trial #43)"
+    },
+    {
+      "id": "q-regime-crypto-15m-sweep_spring-up_highvol-2026-12-07",
+      "date": "2026-12-07",
+      "kind": "regime_block",
+      "rule": "sweep spring candidates blocked in up highvol (crypto 15m)",
+      "scope": {
+        "market": "crypto",
+        "tf": "15m",
+        "detector": "sweep_spring",
+        "regime": "up_highvol"
+      },
+      "before": {
+        "n": 749,
+        "meanR": -0.007
+      },
+      "after": {
+        "n": 0,
+        "meanR": 0
+      },
+      "window": {
+        "from": "2024-12-09",
+        "to": "2026-09-28"
+      },
+      "why": "Regime grid rule (MU8): out of sample this detector lost in this regime (-0.01R over 749 trades, n ≥ 30, mean R < 0), so its live candidates there are blocked (\"blocked by regime grid\"). Untested detector; blocking only removes candidates. After = n 0 (no candidates shown).",
+      "trialId": "SPOTTING_LOG #5 (trial #43)"
+    },
+    {
+      "id": "q-regime-crypto-15m-sweep_spring-down_lowvol-2026-12-07",
+      "date": "2026-12-07",
+      "kind": "regime_block",
+      "rule": "sweep spring candidates blocked in down lowvol (crypto 15m)",
+      "scope": {
+        "market": "crypto",
+        "tf": "15m",
+        "detector": "sweep_spring",
+        "regime": "down_lowvol"
+      },
+      "before": {
+        "n": 1306,
+        "meanR": -0.055
+      },
+      "after": {
+        "n": 0,
+        "meanR": 0
+      },
+      "window": {
+        "from": "2025-02-27",
+        "to": "2026-11-15"
+      },
+      "why": "Regime grid rule (MU8): out of sample this detector lost in this regime (-0.06R over 1306 trades, n ≥ 30, mean R < 0), so its live candidates there are blocked (\"blocked by regime grid\"). Untested detector; blocking only removes candidates. After = n 0 (no candidates shown).",
+      "trialId": "SPOTTING_LOG #5 (trial #43)"
+    },
+    {
+      "id": "q-regime-crypto-15m-sweep_spring-down_highvol-2026-12-07",
+      "date": "2026-12-07",
+      "kind": "regime_block",
+      "rule": "sweep spring candidates blocked in down highvol (crypto 15m)",
+      "scope": {
+        "market": "crypto",
+        "tf": "15m",
+        "detector": "sweep_spring",
+        "regime": "down_highvol"
+      },
+      "before": {
+        "n": 1856,
+        "meanR": -0.053
+      },
+      "after": {
+        "n": 0,
+        "meanR": 0
+      },
+      "window": {
+        "from": "2025-03-10",
+        "to": "2026-12-06"
+      },
+      "why": "Regime grid rule (MU8): out of sample this detector lost in this regime (-0.05R over 1856 trades, n ≥ 30, mean R < 0), so its live candidates there are blocked (\"blocked by regime grid\"). Untested detector; blocking only removes candidates. After = n 0 (no candidates shown).",
+      "trialId": "SPOTTING_LOG #5 (trial #43)"
+    },
+    {
+      "id": "q-regime-crypto-15m-fvg_fill-down_lowvol-2026-12-07",
+      "date": "2026-12-07",
+      "kind": "regime_block",
+      "rule": "fvg fill candidates blocked in down lowvol (crypto 15m)",
+      "scope": {
+        "market": "crypto",
+        "tf": "15m",
+        "detector": "fvg_fill",
+        "regime": "down_lowvol"
+      },
+      "before": {
+        "n": 160,
+        "meanR": -0.009
+      },
+      "after": {
+        "n": 0,
+        "meanR": 0
+      },
+      "window": {
+        "from": "2025-02-27",
+        "to": "2026-11-08"
+      },
+      "why": "Regime grid rule (MU8): out of sample this detector lost in this regime (-0.01R over 160 trades, n ≥ 30, mean R < 0), so its live candidates there are blocked (\"blocked by regime grid\"). Untested detector; blocking only removes candidates. After = n 0 (no candidates shown).",
+      "trialId": "SPOTTING_LOG #5 (trial #43)"
+    },
+    {
+      "id": "q-regime-crypto-15m-divergence-up_lowvol-2026-12-07",
+      "date": "2026-12-07",
+      "kind": "regime_block",
+      "rule": "divergence candidates blocked in up lowvol (crypto 15m)",
+      "scope": {
+        "market": "crypto",
+        "tf": "15m",
+        "detector": "divergence",
+        "regime": "up_lowvol"
+      },
+      "before": {
+        "n": 156,
+        "meanR": -0.162
+      },
+      "after": {
+        "n": 0,
+        "meanR": 0
+      },
+      "window": {
+        "from": "2024-12-14",
+        "to": "2026-11-05"
+      },
+      "why": "Regime grid rule (MU8): out of sample this detector lost in this regime (-0.16R over 156 trades, n ≥ 30, mean R < 0), so its live candidates there are blocked (\"blocked by regime grid\"). Untested detector; blocking only removes candidates. After = n 0 (no candidates shown).",
+      "trialId": "SPOTTING_LOG #5 (trial #43)"
+    },
+    {
+      "id": "q-regime-crypto-15m-divergence-up_highvol-2026-12-07",
+      "date": "2026-12-07",
+      "kind": "regime_block",
+      "rule": "divergence candidates blocked in up highvol (crypto 15m)",
+      "scope": {
+        "market": "crypto",
+        "tf": "15m",
+        "detector": "divergence",
+        "regime": "up_highvol"
+      },
+      "before": {
+        "n": 44,
+        "meanR": -0.314
+      },
+      "after": {
+        "n": 0,
+        "meanR": 0
+      },
+      "window": {
+        "from": "2024-12-08",
+        "to": "2026-09-23"
+      },
+      "why": "Regime grid rule (MU8): out of sample this detector lost in this regime (-0.31R over 44 trades, n ≥ 30, mean R < 0), so its live candidates there are blocked (\"blocked by regime grid\"). Untested detector; blocking only removes candidates. After = n 0 (no candidates shown).",
+      "trialId": "SPOTTING_LOG #5 (trial #43)"
+    },
+    {
+      "id": "q-regime-crypto-15m-divergence-down_lowvol-2026-12-07",
+      "date": "2026-12-07",
+      "kind": "regime_block",
+      "rule": "divergence candidates blocked in down lowvol (crypto 15m)",
+      "scope": {
+        "market": "crypto",
+        "tf": "15m",
+        "detector": "divergence",
+        "regime": "down_lowvol"
+      },
+      "before": {
+        "n": 86,
+        "meanR": -0.202
+      },
+      "after": {
+        "n": 0,
+        "meanR": 0
+      },
+      "window": {
+        "from": "2025-02-28",
+        "to": "2026-11-15"
+      },
+      "why": "Regime grid rule (MU8): out of sample this detector lost in this regime (-0.20R over 86 trades, n ≥ 30, mean R < 0), so its live candidates there are blocked (\"blocked by regime grid\"). Untested detector; blocking only removes candidates. After = n 0 (no candidates shown).",
+      "trialId": "SPOTTING_LOG #5 (trial #43)"
+    },
+    {
+      "id": "q-regime-crypto-15m-divergence-down_highvol-2026-12-07",
+      "date": "2026-12-07",
+      "kind": "regime_block",
+      "rule": "divergence candidates blocked in down highvol (crypto 15m)",
+      "scope": {
+        "market": "crypto",
+        "tf": "15m",
+        "detector": "divergence",
+        "regime": "down_highvol"
+      },
+      "before": {
+        "n": 103,
+        "meanR": -0.099
+      },
+      "after": {
+        "n": 0,
+        "meanR": 0
+      },
+      "window": {
+        "from": "2025-03-10",
+        "to": "2026-12-04"
+      },
+      "why": "Regime grid rule (MU8): out of sample this detector lost in this regime (-0.10R over 103 trades, n ≥ 30, mean R < 0), so its live candidates there are blocked (\"blocked by regime grid\"). Untested detector; blocking only removes candidates. After = n 0 (no candidates shown).",
+      "trialId": "SPOTTING_LOG #5 (trial #43)"
+    },
+    {
+      "id": "q-regime-crypto-15m-squeeze_release-down_lowvol-2026-12-07",
+      "date": "2026-12-07",
+      "kind": "regime_block",
+      "rule": "squeeze release candidates blocked in down lowvol (crypto 15m)",
+      "scope": {
+        "market": "crypto",
+        "tf": "15m",
+        "detector": "squeeze_release",
+        "regime": "down_lowvol"
+      },
+      "before": {
+        "n": 490,
+        "meanR": -0.061
+      },
+      "after": {
+        "n": 0,
+        "meanR": 0
+      },
+      "window": {
+        "from": "2025-02-27",
+        "to": "2026-11-12"
+      },
+      "why": "Regime grid rule (MU8): out of sample this detector lost in this regime (-0.06R over 490 trades, n ≥ 30, mean R < 0), so its live candidates there are blocked (\"blocked by regime grid\"). Untested detector; blocking only removes candidates. After = n 0 (no candidates shown).",
+      "trialId": "SPOTTING_LOG #5 (trial #43)"
+    },
+    {
+      "id": "q-regime-crypto-15m-squeeze_release-down_highvol-2026-12-07",
+      "date": "2026-12-07",
+      "kind": "regime_block",
+      "rule": "squeeze release candidates blocked in down highvol (crypto 15m)",
+      "scope": {
+        "market": "crypto",
+        "tf": "15m",
+        "detector": "squeeze_release",
+        "regime": "down_highvol"
+      },
+      "before": {
+        "n": 786,
+        "meanR": -0.023
+      },
+      "after": {
+        "n": 0,
+        "meanR": 0
+      },
+      "window": {
+        "from": "2025-03-10",
+        "to": "2026-12-06"
+      },
+      "why": "Regime grid rule (MU8): out of sample this detector lost in this regime (-0.02R over 786 trades, n ≥ 30, mean R < 0), so its live candidates there are blocked (\"blocked by regime grid\"). Untested detector; blocking only removes candidates. After = n 0 (no candidates shown).",
+      "trialId": "SPOTTING_LOG #5 (trial #43)"
+    },
+    {
+      "id": "q-regime-crypto-15m-rs_leader-down_lowvol-2026-12-07",
+      "date": "2026-12-07",
+      "kind": "regime_block",
+      "rule": "rs leader candidates blocked in down lowvol (crypto 15m)",
+      "scope": {
+        "market": "crypto",
+        "tf": "15m",
+        "detector": "rs_leader",
+        "regime": "down_lowvol"
+      },
+      "before": {
+        "n": 431,
+        "meanR": -0.004
+      },
+      "after": {
+        "n": 0,
+        "meanR": 0
+      },
+      "window": {
+        "from": "2025-02-27",
+        "to": "2026-11-13"
+      },
+      "why": "Regime grid rule (MU8): out of sample this detector lost in this regime (-0.00R over 431 trades, n ≥ 30, mean R < 0), so its live candidates there are blocked (\"blocked by regime grid\"). Untested detector; blocking only removes candidates. After = n 0 (no candidates shown).",
+      "trialId": "SPOTTING_LOG #5 (trial #43)"
+    },
+    {
+      "id": "q-regime-crypto-15m-rs_leader-down_highvol-2026-12-07",
+      "date": "2026-12-07",
+      "kind": "regime_block",
+      "rule": "rs leader candidates blocked in down highvol (crypto 15m)",
+      "scope": {
+        "market": "crypto",
+        "tf": "15m",
+        "detector": "rs_leader",
+        "regime": "down_highvol"
+      },
+      "before": {
+        "n": 698,
+        "meanR": -0.067
+      },
+      "after": {
+        "n": 0,
+        "meanR": 0
+      },
+      "window": {
+        "from": "2025-03-11",
+        "to": "2026-12-06"
+      },
+      "why": "Regime grid rule (MU8): out of sample this detector lost in this regime (-0.07R over 698 trades, n ≥ 30, mean R < 0), so its live candidates there are blocked (\"blocked by regime grid\"). Untested detector; blocking only removes candidates. After = n 0 (no candidates shown).",
+      "trialId": "SPOTTING_LOG #5 (trial #43)"
+    },
+    {
+      "id": "q-regime-crypto-15m-funding_reset-up_lowvol-2026-12-07",
+      "date": "2026-12-07",
+      "kind": "regime_block",
+      "rule": "funding reset candidates blocked in up lowvol (crypto 15m)",
+      "scope": {
+        "market": "crypto",
+        "tf": "15m",
+        "detector": "funding_reset",
+        "regime": "up_lowvol"
+      },
+      "before": {
+        "n": 632,
+        "meanR": -0.092
+      },
+      "after": {
+        "n": 0,
+        "meanR": 0
+      },
+      "window": {
+        "from": "2024-12-12",
+        "to": "2026-11-01"
+      },
+      "why": "Regime grid rule (MU8): out of sample this detector lost in this regime (-0.09R over 632 trades, n ≥ 30, mean R < 0), so its live candidates there are blocked (\"blocked by regime grid\"). Untested detector; blocking only removes candidates. After = n 0 (no candidates shown).",
+      "trialId": "SPOTTING_LOG #5 (trial #43)"
+    },
+    {
+      "id": "q-regime-crypto-15m-funding_reset-up_highvol-2026-12-07",
+      "date": "2026-12-07",
+      "kind": "regime_block",
+      "rule": "funding reset candidates blocked in up highvol (crypto 15m)",
+      "scope": {
+        "market": "crypto",
+        "tf": "15m",
+        "detector": "funding_reset",
+        "regime": "up_highvol"
+      },
+      "before": {
+        "n": 202,
+        "meanR": -0.052
+      },
+      "after": {
+        "n": 0,
+        "meanR": 0
+      },
+      "window": {
+        "from": "2024-12-10",
+        "to": "2026-09-27"
+      },
+      "why": "Regime grid rule (MU8): out of sample this detector lost in this regime (-0.05R over 202 trades, n ≥ 30, mean R < 0), so its live candidates there are blocked (\"blocked by regime grid\"). Untested detector; blocking only removes candidates. After = n 0 (no candidates shown).",
+      "trialId": "SPOTTING_LOG #5 (trial #43)"
+    },
+    {
+      "id": "q-regime-crypto-15m-funding_reset-down_lowvol-2026-12-07",
+      "date": "2026-12-07",
+      "kind": "regime_block",
+      "rule": "funding reset candidates blocked in down lowvol (crypto 15m)",
+      "scope": {
+        "market": "crypto",
+        "tf": "15m",
+        "detector": "funding_reset",
+        "regime": "down_lowvol"
+      },
+      "before": {
+        "n": 210,
+        "meanR": -0.041
+      },
+      "after": {
+        "n": 0,
+        "meanR": 0
+      },
+      "window": {
+        "from": "2025-02-27",
+        "to": "2026-11-14"
+      },
+      "why": "Regime grid rule (MU8): out of sample this detector lost in this regime (-0.04R over 210 trades, n ≥ 30, mean R < 0), so its live candidates there are blocked (\"blocked by regime grid\"). Untested detector; blocking only removes candidates. After = n 0 (no candidates shown).",
+      "trialId": "SPOTTING_LOG #5 (trial #43)"
+    },
+    {
+      "id": "q-regime-crypto-15m-funding_reset-down_highvol-2026-12-07",
+      "date": "2026-12-07",
+      "kind": "regime_block",
+      "rule": "funding reset candidates blocked in down highvol (crypto 15m)",
+      "scope": {
+        "market": "crypto",
+        "tf": "15m",
+        "detector": "funding_reset",
+        "regime": "down_highvol"
+      },
+      "before": {
+        "n": 520,
+        "meanR": -0.041
+      },
+      "after": {
+        "n": 0,
+        "meanR": 0
+      },
+      "window": {
+        "from": "2025-03-10",
+        "to": "2026-12-06"
+      },
+      "why": "Regime grid rule (MU8): out of sample this detector lost in this regime (-0.04R over 520 trades, n ≥ 30, mean R < 0), so its live candidates there are blocked (\"blocked by regime grid\"). Untested detector; blocking only removes candidates. After = n 0 (no candidates shown).",
+      "trialId": "SPOTTING_LOG #5 (trial #43)"
+    },
+    {
+      "id": "q-regime-crypto-1h-breakout_retest-down_lowvol-2026-12-07",
+      "date": "2026-12-07",
+      "kind": "regime_block",
+      "rule": "breakout retest candidates blocked in down lowvol (crypto 1h)",
+      "scope": {
+        "market": "crypto",
+        "tf": "1h",
+        "detector": "breakout_retest",
+        "regime": "down_lowvol"
+      },
+      "before": {
+        "n": 37,
+        "meanR": -0.172
+      },
+      "after": {
+        "n": 0,
+        "meanR": 0
+      },
+      "window": {
+        "from": "2025-12-26",
+        "to": "2026-08-20"
+      },
+      "why": "Regime grid rule (MU8): out of sample this detector lost in this regime (-0.17R over 37 trades, n ≥ 30, mean R < 0), so its live candidates there are blocked (\"blocked by regime grid\"). Untested detector; blocking only removes candidates. After = n 0 (no candidates shown).",
+      "trialId": "SPOTTING_LOG #5 (trial #43)"
+    },
+    {
+      "id": "q-regime-crypto-1h-pullback_trend-up_highvol-2026-12-07",
+      "date": "2026-12-07",
+      "kind": "regime_block",
+      "rule": "pullback trend candidates blocked in up highvol (crypto 1h)",
+      "scope": {
+        "market": "crypto",
+        "tf": "1h",
+        "detector": "pullback_trend",
+        "regime": "up_highvol"
+      },
+      "before": {
+        "n": 106,
+        "meanR": -0.115
+      },
+      "after": {
+        "n": 0,
+        "meanR": 0
+      },
+      "window": {
+        "from": "2025-03-03",
+        "to": "2026-09-28"
+      },
+      "why": "Regime grid rule (MU8): out of sample this detector lost in this regime (-0.12R over 106 trades, n ≥ 30, mean R < 0), so its live candidates there are blocked (\"blocked by regime grid\"). Untested detector; blocking only removes candidates. After = n 0 (no candidates shown).",
+      "trialId": "SPOTTING_LOG #5 (trial #43)"
+    },
+    {
+      "id": "q-regime-crypto-1h-pullback_trend-down_highvol-2026-12-07",
+      "date": "2026-12-07",
+      "kind": "regime_block",
+      "rule": "pullback trend candidates blocked in down highvol (crypto 1h)",
+      "scope": {
+        "market": "crypto",
+        "tf": "1h",
+        "detector": "pullback_trend",
+        "regime": "down_highvol"
+      },
+      "before": {
+        "n": 131,
+        "meanR": -0.136
+      },
+      "after": {
+        "n": 0,
+        "meanR": 0
+      },
+      "window": {
+        "from": "2025-03-14",
+        "to": "2026-12-02"
+      },
+      "why": "Regime grid rule (MU8): out of sample this detector lost in this regime (-0.14R over 131 trades, n ≥ 30, mean R < 0), so its live candidates there are blocked (\"blocked by regime grid\"). Untested detector; blocking only removes candidates. After = n 0 (no candidates shown).",
+      "trialId": "SPOTTING_LOG #5 (trial #43)"
+    },
+    {
+      "id": "q-regime-crypto-1h-sweep_spring-up_highvol-2026-12-07",
+      "date": "2026-12-07",
+      "kind": "regime_block",
+      "rule": "sweep spring candidates blocked in up highvol (crypto 1h)",
+      "scope": {
+        "market": "crypto",
+        "tf": "1h",
+        "detector": "sweep_spring",
+        "regime": "up_highvol"
+      },
+      "before": {
+        "n": 178,
+        "meanR": -0.047
+      },
+      "after": {
+        "n": 0,
+        "meanR": 0
+      },
+      "window": {
+        "from": "2025-03-03",
+        "to": "2026-09-28"
+      },
+      "why": "Regime grid rule (MU8): out of sample this detector lost in this regime (-0.05R over 178 trades, n ≥ 30, mean R < 0), so its live candidates there are blocked (\"blocked by regime grid\"). Untested detector; blocking only removes candidates. After = n 0 (no candidates shown).",
+      "trialId": "SPOTTING_LOG #5 (trial #43)"
+    },
+    {
+      "id": "q-regime-crypto-1h-sweep_spring-down_lowvol-2026-12-07",
+      "date": "2026-12-07",
+      "kind": "regime_block",
+      "rule": "sweep spring candidates blocked in down lowvol (crypto 1h)",
+      "scope": {
+        "market": "crypto",
+        "tf": "1h",
+        "detector": "sweep_spring",
+        "regime": "down_lowvol"
+      },
+      "before": {
+        "n": 309,
+        "meanR": -0.237
+      },
+      "after": {
+        "n": 0,
+        "meanR": 0
+      },
+      "window": {
+        "from": "2025-02-27",
+        "to": "2026-11-16"
+      },
+      "why": "Regime grid rule (MU8): out of sample this detector lost in this regime (-0.24R over 309 trades, n ≥ 30, mean R < 0), so its live candidates there are blocked (\"blocked by regime grid\"). Untested detector; blocking only removes candidates. After = n 0 (no candidates shown).",
+      "trialId": "SPOTTING_LOG #5 (trial #43)"
+    },
+    {
+      "id": "q-regime-crypto-1h-sweep_spring-down_highvol-2026-12-07",
+      "date": "2026-12-07",
+      "kind": "regime_block",
+      "rule": "sweep spring candidates blocked in down highvol (crypto 1h)",
+      "scope": {
+        "market": "crypto",
+        "tf": "1h",
+        "detector": "sweep_spring",
+        "regime": "down_highvol"
+      },
+      "before": {
+        "n": 404,
+        "meanR": -0.006
+      },
+      "after": {
+        "n": 0,
+        "meanR": 0
+      },
+      "window": {
+        "from": "2025-03-10",
+        "to": "2026-12-04"
+      },
+      "why": "Regime grid rule (MU8): out of sample this detector lost in this regime (-0.01R over 404 trades, n ≥ 30, mean R < 0), so its live candidates there are blocked (\"blocked by regime grid\"). Untested detector; blocking only removes candidates. After = n 0 (no candidates shown).",
+      "trialId": "SPOTTING_LOG #5 (trial #43)"
+    },
+    {
+      "id": "q-regime-crypto-1h-fvg_fill-down_highvol-2026-12-07",
+      "date": "2026-12-07",
+      "kind": "regime_block",
+      "rule": "fvg fill candidates blocked in down highvol (crypto 1h)",
+      "scope": {
+        "market": "crypto",
+        "tf": "1h",
+        "detector": "fvg_fill",
+        "regime": "down_highvol"
+      },
+      "before": {
+        "n": 40,
+        "meanR": -0.023
+      },
+      "after": {
+        "n": 0,
+        "meanR": 0
+      },
+      "window": {
+        "from": "2025-03-15",
+        "to": "2026-12-02"
+      },
+      "why": "Regime grid rule (MU8): out of sample this detector lost in this regime (-0.02R over 40 trades, n ≥ 30, mean R < 0), so its live candidates there are blocked (\"blocked by regime grid\"). Untested detector; blocking only removes candidates. After = n 0 (no candidates shown).",
+      "trialId": "SPOTTING_LOG #5 (trial #43)"
+    },
+    {
+      "id": "q-regime-crypto-1h-divergence-up_lowvol-2026-12-07",
+      "date": "2026-12-07",
+      "kind": "regime_block",
+      "rule": "divergence candidates blocked in up lowvol (crypto 1h)",
+      "scope": {
+        "market": "crypto",
+        "tf": "1h",
+        "detector": "divergence",
+        "regime": "up_lowvol"
+      },
+      "before": {
+        "n": 30,
+        "meanR": -0.229
+      },
+      "after": {
+        "n": 0,
+        "meanR": 0
+      },
+      "window": {
+        "from": "2024-12-19",
+        "to": "2026-11-04"
+      },
+      "why": "Regime grid rule (MU8): out of sample this detector lost in this regime (-0.23R over 30 trades, n ≥ 30, mean R < 0), so its live candidates there are blocked (\"blocked by regime grid\"). Untested detector; blocking only removes candidates. After = n 0 (no candidates shown).",
+      "trialId": "SPOTTING_LOG #5 (trial #43)"
+    },
+    {
+      "id": "q-regime-crypto-1h-squeeze_release-down_highvol-2026-12-07",
+      "date": "2026-12-07",
+      "kind": "regime_block",
+      "rule": "squeeze release candidates blocked in down highvol (crypto 1h)",
+      "scope": {
+        "market": "crypto",
+        "tf": "1h",
+        "detector": "squeeze_release",
+        "regime": "down_highvol"
+      },
+      "before": {
+        "n": 218,
+        "meanR": -0.063
+      },
+      "after": {
+        "n": 0,
+        "meanR": 0
+      },
+      "window": {
+        "from": "2025-03-12",
+        "to": "2026-12-02"
+      },
+      "why": "Regime grid rule (MU8): out of sample this detector lost in this regime (-0.06R over 218 trades, n ≥ 30, mean R < 0), so its live candidates there are blocked (\"blocked by regime grid\"). Untested detector; blocking only removes candidates. After = n 0 (no candidates shown).",
+      "trialId": "SPOTTING_LOG #5 (trial #43)"
+    },
+    {
+      "id": "q-regime-crypto-1h-rs_leader-up_highvol-2026-12-07",
+      "date": "2026-12-07",
+      "kind": "regime_block",
+      "rule": "rs leader candidates blocked in up highvol (crypto 1h)",
+      "scope": {
+        "market": "crypto",
+        "tf": "1h",
+        "detector": "rs_leader",
+        "regime": "up_highvol"
+      },
+      "before": {
+        "n": 78,
+        "meanR": -0.405
+      },
+      "after": {
+        "n": 0,
+        "meanR": 0
+      },
+      "window": {
+        "from": "2025-03-03",
+        "to": "2026-09-28"
+      },
+      "why": "Regime grid rule (MU8): out of sample this detector lost in this regime (-0.41R over 78 trades, n ≥ 30, mean R < 0), so its live candidates there are blocked (\"blocked by regime grid\"). Untested detector; blocking only removes candidates. After = n 0 (no candidates shown).",
+      "trialId": "SPOTTING_LOG #5 (trial #43)"
+    },
+    {
+      "id": "q-regime-crypto-1h-rs_leader-down_lowvol-2026-12-07",
+      "date": "2026-12-07",
+      "kind": "regime_block",
+      "rule": "rs leader candidates blocked in down lowvol (crypto 1h)",
+      "scope": {
+        "market": "crypto",
+        "tf": "1h",
+        "detector": "rs_leader",
+        "regime": "down_lowvol"
+      },
+      "before": {
+        "n": 126,
+        "meanR": -0.228
+      },
+      "after": {
+        "n": 0,
+        "meanR": 0
+      },
+      "window": {
+        "from": "2025-11-10",
+        "to": "2026-11-11"
+      },
+      "why": "Regime grid rule (MU8): out of sample this detector lost in this regime (-0.23R over 126 trades, n ≥ 30, mean R < 0), so its live candidates there are blocked (\"blocked by regime grid\"). Untested detector; blocking only removes candidates. After = n 0 (no candidates shown).",
+      "trialId": "SPOTTING_LOG #5 (trial #43)"
+    },
+    {
+      "id": "q-regime-crypto-1h-rs_leader-down_highvol-2026-12-07",
+      "date": "2026-12-07",
+      "kind": "regime_block",
+      "rule": "rs leader candidates blocked in down highvol (crypto 1h)",
+      "scope": {
+        "market": "crypto",
+        "tf": "1h",
+        "detector": "rs_leader",
+        "regime": "down_highvol"
+      },
+      "before": {
+        "n": 161,
+        "meanR": -0.088
+      },
+      "after": {
+        "n": 0,
+        "meanR": 0
+      },
+      "window": {
+        "from": "2025-03-10",
+        "to": "2026-12-04"
+      },
+      "why": "Regime grid rule (MU8): out of sample this detector lost in this regime (-0.09R over 161 trades, n ≥ 30, mean R < 0), so its live candidates there are blocked (\"blocked by regime grid\"). Untested detector; blocking only removes candidates. After = n 0 (no candidates shown).",
+      "trialId": "SPOTTING_LOG #5 (trial #43)"
+    },
+    {
+      "id": "q-regime-crypto-1h-funding_reset-up_highvol-2026-12-07",
+      "date": "2026-12-07",
+      "kind": "regime_block",
+      "rule": "funding reset candidates blocked in up highvol (crypto 1h)",
+      "scope": {
+        "market": "crypto",
+        "tf": "1h",
+        "detector": "funding_reset",
+        "regime": "up_highvol"
+      },
+      "before": {
+        "n": 90,
+        "meanR": -0.116
+      },
+      "after": {
+        "n": 0,
+        "meanR": 0
+      },
+      "window": {
+        "from": "2025-03-03",
+        "to": "2026-09-28"
+      },
+      "why": "Regime grid rule (MU8): out of sample this detector lost in this regime (-0.12R over 90 trades, n ≥ 30, mean R < 0), so its live candidates there are blocked (\"blocked by regime grid\"). Untested detector; blocking only removes candidates. After = n 0 (no candidates shown).",
+      "trialId": "SPOTTING_LOG #5 (trial #43)"
+    },
+    {
+      "id": "q-regime-crypto-1h-funding_reset-down_lowvol-2026-12-07",
+      "date": "2026-12-07",
+      "kind": "regime_block",
+      "rule": "funding reset candidates blocked in down lowvol (crypto 1h)",
+      "scope": {
+        "market": "crypto",
+        "tf": "1h",
+        "detector": "funding_reset",
+        "regime": "down_lowvol"
+      },
+      "before": {
+        "n": 120,
+        "meanR": -0.158
+      },
+      "after": {
+        "n": 0,
+        "meanR": 0
+      },
+      "window": {
+        "from": "2025-02-27",
+        "to": "2026-11-14"
+      },
+      "why": "Regime grid rule (MU8): out of sample this detector lost in this regime (-0.16R over 120 trades, n ≥ 30, mean R < 0), so its live candidates there are blocked (\"blocked by regime grid\"). Untested detector; blocking only removes candidates. After = n 0 (no candidates shown).",
+      "trialId": "SPOTTING_LOG #5 (trial #43)"
+    },
+    {
+      "id": "q-regime-crypto-1h-funding_reset-down_highvol-2026-12-07",
+      "date": "2026-12-07",
+      "kind": "regime_block",
+      "rule": "funding reset candidates blocked in down highvol (crypto 1h)",
+      "scope": {
+        "market": "crypto",
+        "tf": "1h",
+        "detector": "funding_reset",
+        "regime": "down_highvol"
+      },
+      "before": {
+        "n": 221,
+        "meanR": -0.11
+      },
+      "after": {
+        "n": 0,
+        "meanR": 0
+      },
+      "window": {
+        "from": "2025-03-10",
+        "to": "2026-12-05"
+      },
+      "why": "Regime grid rule (MU8): out of sample this detector lost in this regime (-0.11R over 221 trades, n ≥ 30, mean R < 0), so its live candidates there are blocked (\"blocked by regime grid\"). Untested detector; blocking only removes candidates. After = n 0 (no candidates shown).",
+      "trialId": "SPOTTING_LOG #5 (trial #43)"
+    },
+    {
+      "id": "q-regime-crypto-4h-breakout_retest-down_highvol-2026-12-07",
+      "date": "2026-12-07",
+      "kind": "regime_block",
+      "rule": "breakout retest candidates blocked in down highvol (crypto 4h)",
+      "scope": {
+        "market": "crypto",
+        "tf": "4h",
+        "detector": "breakout_retest",
+        "regime": "down_highvol"
+      },
+      "before": {
+        "n": 95,
+        "meanR": -0.255
+      },
+      "after": {
+        "n": 0,
+        "meanR": 0
+      },
+      "window": {
+        "from": "2024-08-21",
+        "to": "2026-12-03"
+      },
+      "why": "Regime grid rule (MU8): out of sample this detector lost in this regime (-0.26R over 95 trades, n ≥ 30, mean R < 0), so its live candidates there are blocked (\"blocked by regime grid\"). Untested detector; blocking only removes candidates. After = n 0 (no candidates shown).",
+      "trialId": "SPOTTING_LOG #5 (trial #43)"
+    },
+    {
+      "id": "q-regime-crypto-4h-pullback_trend-up_lowvol-2026-12-07",
+      "date": "2026-12-07",
+      "kind": "regime_block",
+      "rule": "pullback trend candidates blocked in up lowvol (crypto 4h)",
+      "scope": {
+        "market": "crypto",
+        "tf": "4h",
+        "detector": "pullback_trend",
+        "regime": "up_lowvol"
+      },
+      "before": {
+        "n": 552,
+        "meanR": -0.121
+      },
+      "after": {
+        "n": 0,
+        "meanR": 0
+      },
+      "window": {
+        "from": "2024-09-23",
+        "to": "2026-11-08"
+      },
+      "why": "Regime grid rule (MU8): out of sample this detector lost in this regime (-0.12R over 552 trades, n ≥ 30, mean R < 0), so its live candidates there are blocked (\"blocked by regime grid\"). Untested detector; blocking only removes candidates. After = n 0 (no candidates shown).",
+      "trialId": "SPOTTING_LOG #5 (trial #43)"
+    },
+    {
+      "id": "q-regime-crypto-4h-pullback_trend-down_highvol-2026-12-07",
+      "date": "2026-12-07",
+      "kind": "regime_block",
+      "rule": "pullback trend candidates blocked in down highvol (crypto 4h)",
+      "scope": {
+        "market": "crypto",
+        "tf": "4h",
+        "detector": "pullback_trend",
+        "regime": "down_highvol"
+      },
+      "before": {
+        "n": 81,
+        "meanR": -0.14
+      },
+      "after": {
+        "n": 0,
+        "meanR": 0
+      },
+      "window": {
+        "from": "2024-08-08",
+        "to": "2026-07-08"
+      },
+      "why": "Regime grid rule (MU8): out of sample this detector lost in this regime (-0.14R over 81 trades, n ≥ 30, mean R < 0), so its live candidates there are blocked (\"blocked by regime grid\"). Untested detector; blocking only removes candidates. After = n 0 (no candidates shown).",
+      "trialId": "SPOTTING_LOG #5 (trial #43)"
+    },
+    {
+      "id": "q-regime-crypto-4h-sweep_spring-up_lowvol-2026-12-07",
+      "date": "2026-12-07",
+      "kind": "regime_block",
+      "rule": "sweep spring candidates blocked in up lowvol (crypto 4h)",
+      "scope": {
+        "market": "crypto",
+        "tf": "4h",
+        "detector": "sweep_spring",
+        "regime": "up_lowvol"
+      },
+      "before": {
+        "n": 1145,
+        "meanR": -0.143
+      },
+      "after": {
+        "n": 0,
+        "meanR": 0
+      },
+      "window": {
+        "from": "2024-07-03",
+        "to": "2026-11-08"
+      },
+      "why": "Regime grid rule (MU8): out of sample this detector lost in this regime (-0.14R over 1145 trades, n ≥ 30, mean R < 0), so its live candidates there are blocked (\"blocked by regime grid\"). Untested detector; blocking only removes candidates. After = n 0 (no candidates shown).",
+      "trialId": "SPOTTING_LOG #5 (trial #43)"
+    },
+    {
+      "id": "q-regime-crypto-4h-sweep_spring-up_highvol-2026-12-07",
+      "date": "2026-12-07",
+      "kind": "regime_block",
+      "rule": "sweep spring candidates blocked in up highvol (crypto 4h)",
+      "scope": {
+        "market": "crypto",
+        "tf": "4h",
+        "detector": "sweep_spring",
+        "regime": "up_highvol"
+      },
+      "before": {
+        "n": 515,
+        "meanR": -0.194
+      },
+      "after": {
+        "n": 0,
+        "meanR": 0
+      },
+      "window": {
+        "from": "2024-07-16",
+        "to": "2026-09-29"
+      },
+      "why": "Regime grid rule (MU8): out of sample this detector lost in this regime (-0.19R over 515 trades, n ≥ 30, mean R < 0), so its live candidates there are blocked (\"blocked by regime grid\"). Untested detector; blocking only removes candidates. After = n 0 (no candidates shown).",
+      "trialId": "SPOTTING_LOG #5 (trial #43)"
+    },
+    {
+      "id": "q-regime-crypto-4h-sweep_spring-down_lowvol-2026-12-07",
+      "date": "2026-12-07",
+      "kind": "regime_block",
+      "rule": "sweep spring candidates blocked in down lowvol (crypto 4h)",
+      "scope": {
+        "market": "crypto",
+        "tf": "4h",
+        "detector": "sweep_spring",
+        "regime": "down_lowvol"
+      },
+      "before": {
+        "n": 614,
+        "meanR": -0.172
+      },
+      "after": {
+        "n": 0,
+        "meanR": 0
+      },
+      "window": {
+        "from": "2024-07-05",
+        "to": "2026-11-19"
+      },
+      "why": "Regime grid rule (MU8): out of sample this detector lost in this regime (-0.17R over 614 trades, n ≥ 30, mean R < 0), so its live candidates there are blocked (\"blocked by regime grid\"). Untested detector; blocking only removes candidates. After = n 0 (no candidates shown).",
+      "trialId": "SPOTTING_LOG #5 (trial #43)"
+    },
+    {
+      "id": "q-regime-crypto-4h-fvg_fill-up_lowvol-2026-12-07",
+      "date": "2026-12-07",
+      "kind": "regime_block",
+      "rule": "fvg fill candidates blocked in up lowvol (crypto 4h)",
+      "scope": {
+        "market": "crypto",
+        "tf": "4h",
+        "detector": "fvg_fill",
+        "regime": "up_lowvol"
+      },
+      "before": {
+        "n": 119,
+        "meanR": -0.047
+      },
+      "after": {
+        "n": 0,
+        "meanR": 0
+      },
+      "window": {
+        "from": "2024-07-01",
+        "to": "2026-11-04"
+      },
+      "why": "Regime grid rule (MU8): out of sample this detector lost in this regime (-0.05R over 119 trades, n ≥ 30, mean R < 0), so its live candidates there are blocked (\"blocked by regime grid\"). Untested detector; blocking only removes candidates. After = n 0 (no candidates shown).",
+      "trialId": "SPOTTING_LOG #5 (trial #43)"
+    },
+    {
+      "id": "q-regime-crypto-4h-squeeze_release-down_highvol-2026-12-07",
+      "date": "2026-12-07",
+      "kind": "regime_block",
+      "rule": "squeeze release candidates blocked in down highvol (crypto 4h)",
+      "scope": {
+        "market": "crypto",
+        "tf": "4h",
+        "detector": "squeeze_release",
+        "regime": "down_highvol"
+      },
+      "before": {
+        "n": 324,
+        "meanR": -0.206
+      },
+      "after": {
+        "n": 0,
+        "meanR": 0
+      },
+      "window": {
+        "from": "2024-08-08",
+        "to": "2026-12-04"
+      },
+      "why": "Regime grid rule (MU8): out of sample this detector lost in this regime (-0.21R over 324 trades, n ≥ 30, mean R < 0), so its live candidates there are blocked (\"blocked by regime grid\"). Untested detector; blocking only removes candidates. After = n 0 (no candidates shown).",
+      "trialId": "SPOTTING_LOG #5 (trial #43)"
+    },
+    {
+      "id": "q-regime-crypto-4h-rs_leader-up_lowvol-2026-12-07",
+      "date": "2026-12-07",
+      "kind": "regime_block",
+      "rule": "rs leader candidates blocked in up lowvol (crypto 4h)",
+      "scope": {
+        "market": "crypto",
+        "tf": "4h",
+        "detector": "rs_leader",
+        "regime": "up_lowvol"
+      },
+      "before": {
+        "n": 486,
+        "meanR": -0.063
+      },
+      "after": {
+        "n": 0,
+        "meanR": 0
+      },
+      "window": {
+        "from": "2024-07-01",
+        "to": "2026-11-09"
+      },
+      "why": "Regime grid rule (MU8): out of sample this detector lost in this regime (-0.06R over 486 trades, n ≥ 30, mean R < 0), so its live candidates there are blocked (\"blocked by regime grid\"). Untested detector; blocking only removes candidates. After = n 0 (no candidates shown).",
+      "trialId": "SPOTTING_LOG #5 (trial #43)"
+    },
+    {
+      "id": "q-regime-crypto-4h-rs_leader-down_lowvol-2026-12-07",
+      "date": "2026-12-07",
+      "kind": "regime_block",
+      "rule": "rs leader candidates blocked in down lowvol (crypto 4h)",
+      "scope": {
+        "market": "crypto",
+        "tf": "4h",
+        "detector": "rs_leader",
+        "regime": "down_lowvol"
+      },
+      "before": {
+        "n": 274,
+        "meanR": -0.17
+      },
+      "after": {
+        "n": 0,
+        "meanR": 0
+      },
+      "window": {
+        "from": "2024-07-05",
+        "to": "2026-11-11"
+      },
+      "why": "Regime grid rule (MU8): out of sample this detector lost in this regime (-0.17R over 274 trades, n ≥ 30, mean R < 0), so its live candidates there are blocked (\"blocked by regime grid\"). Untested detector; blocking only removes candidates. After = n 0 (no candidates shown).",
+      "trialId": "SPOTTING_LOG #5 (trial #43)"
+    },
+    {
+      "id": "q-regime-crypto-4h-rs_leader-down_highvol-2026-12-07",
+      "date": "2026-12-07",
+      "kind": "regime_block",
+      "rule": "rs leader candidates blocked in down highvol (crypto 4h)",
+      "scope": {
+        "market": "crypto",
+        "tf": "4h",
+        "detector": "rs_leader",
+        "regime": "down_highvol"
+      },
+      "before": {
+        "n": 332,
+        "meanR": -0.209
+      },
+      "after": {
+        "n": 0,
+        "meanR": 0
+      },
+      "window": {
+        "from": "2024-08-06",
+        "to": "2026-12-05"
+      },
+      "why": "Regime grid rule (MU8): out of sample this detector lost in this regime (-0.21R over 332 trades, n ≥ 30, mean R < 0), so its live candidates there are blocked (\"blocked by regime grid\"). Untested detector; blocking only removes candidates. After = n 0 (no candidates shown).",
+      "trialId": "SPOTTING_LOG #5 (trial #43)"
+    },
+    {
+      "id": "q-regime-crypto-4h-volume_thrust-down_highvol-2026-12-07",
+      "date": "2026-12-07",
+      "kind": "regime_block",
+      "rule": "volume thrust candidates blocked in down highvol (crypto 4h)",
+      "scope": {
+        "market": "crypto",
+        "tf": "4h",
+        "detector": "volume_thrust",
+        "regime": "down_highvol"
+      },
+      "before": {
+        "n": 352,
+        "meanR": -0.187
+      },
+      "after": {
+        "n": 0,
+        "meanR": 0
+      },
+      "window": {
+        "from": "2024-08-05",
+        "to": "2026-12-04"
+      },
+      "why": "Regime grid rule (MU8): out of sample this detector lost in this regime (-0.19R over 352 trades, n ≥ 30, mean R < 0), so its live candidates there are blocked (\"blocked by regime grid\"). Untested detector; blocking only removes candidates. After = n 0 (no candidates shown).",
+      "trialId": "SPOTTING_LOG #5 (trial #43)"
+    },
+    {
+      "id": "q-regime-crypto-4h-funding_reset-up_highvol-2026-12-07",
+      "date": "2026-12-07",
+      "kind": "regime_block",
+      "rule": "funding reset candidates blocked in up highvol (crypto 4h)",
+      "scope": {
+        "market": "crypto",
+        "tf": "4h",
+        "detector": "funding_reset",
+        "regime": "up_highvol"
+      },
+      "before": {
+        "n": 356,
+        "meanR": -0.115
+      },
+      "after": {
+        "n": 0,
+        "meanR": 0
+      },
+      "window": {
+        "from": "2024-07-16",
+        "to": "2026-10-01"
+      },
+      "why": "Regime grid rule (MU8): out of sample this detector lost in this regime (-0.12R over 356 trades, n ≥ 30, mean R < 0), so its live candidates there are blocked (\"blocked by regime grid\"). Untested detector; blocking only removes candidates. After = n 0 (no candidates shown).",
+      "trialId": "SPOTTING_LOG #5 (trial #43)"
+    },
+    {
+      "id": "q-regime-crypto-4h-funding_reset-down_lowvol-2026-12-07",
+      "date": "2026-12-07",
+      "kind": "regime_block",
+      "rule": "funding reset candidates blocked in down lowvol (crypto 4h)",
+      "scope": {
+        "market": "crypto",
+        "tf": "4h",
+        "detector": "funding_reset",
+        "regime": "down_lowvol"
+      },
+      "before": {
+        "n": 589,
+        "meanR": -0.105
+      },
+      "after": {
+        "n": 0,
+        "meanR": 0
+      },
+      "window": {
+        "from": "2024-07-05",
+        "to": "2026-11-14"
+      },
+      "why": "Regime grid rule (MU8): out of sample this detector lost in this regime (-0.10R over 589 trades, n ≥ 30, mean R < 0), so its live candidates there are blocked (\"blocked by regime grid\"). Untested detector; blocking only removes candidates. After = n 0 (no candidates shown).",
+      "trialId": "SPOTTING_LOG #5 (trial #43)"
+    },
+    {
+      "id": "q-regime-crypto-1d-breakout_retest-up_lowvol-2026-12-07",
+      "date": "2026-12-07",
+      "kind": "regime_block",
+      "rule": "breakout retest candidates blocked in up lowvol (crypto 1d)",
+      "scope": {
+        "market": "crypto",
+        "tf": "1d",
+        "detector": "breakout_retest",
+        "regime": "up_lowvol"
+      },
+      "before": {
+        "n": 33,
+        "meanR": -0.16
+      },
+      "after": {
+        "n": 0,
+        "meanR": 0
+      },
+      "window": {
+        "from": "2024-09-23",
+        "to": "2026-10-24"
+      },
+      "why": "Regime grid rule (MU8): out of sample this detector lost in this regime (-0.16R over 33 trades, n ≥ 30, mean R < 0), so its live candidates there are blocked (\"blocked by regime grid\"). Untested detector; blocking only removes candidates. After = n 0 (no candidates shown).",
+      "trialId": "SPOTTING_LOG #5 (trial #43)"
+    },
+    {
+      "id": "q-regime-crypto-1d-pullback_trend-up_lowvol-2026-12-07",
+      "date": "2026-12-07",
+      "kind": "regime_block",
+      "rule": "pullback trend candidates blocked in up lowvol (crypto 1d)",
+      "scope": {
+        "market": "crypto",
+        "tf": "1d",
+        "detector": "pullback_trend",
+        "regime": "up_lowvol"
+      },
+      "before": {
+        "n": 121,
+        "meanR": -0.317
+      },
+      "after": {
+        "n": 0,
+        "meanR": 0
+      },
+      "window": {
+        "from": "2024-07-15",
+        "to": "2026-11-15"
+      },
+      "why": "Regime grid rule (MU8): out of sample this detector lost in this regime (-0.32R over 121 trades, n ≥ 30, mean R < 0), so its live candidates there are blocked (\"blocked by regime grid\"). Untested detector; blocking only removes candidates. After = n 0 (no candidates shown).",
+      "trialId": "SPOTTING_LOG #5 (trial #43)"
+    },
+    {
+      "id": "q-regime-crypto-1d-sweep_spring-up_lowvol-2026-12-07",
+      "date": "2026-12-07",
+      "kind": "regime_block",
+      "rule": "sweep spring candidates blocked in up lowvol (crypto 1d)",
+      "scope": {
+        "market": "crypto",
+        "tf": "1d",
+        "detector": "sweep_spring",
+        "regime": "up_lowvol"
+      },
+      "before": {
+        "n": 168,
+        "meanR": -0.541
+      },
+      "after": {
+        "n": 0,
+        "meanR": 0
+      },
+      "window": {
+        "from": "2024-07-02",
+        "to": "2026-11-14"
+      },
+      "why": "Regime grid rule (MU8): out of sample this detector lost in this regime (-0.54R over 168 trades, n ≥ 30, mean R < 0), so its live candidates there are blocked (\"blocked by regime grid\"). Untested detector; blocking only removes candidates. After = n 0 (no candidates shown).",
+      "trialId": "SPOTTING_LOG #5 (trial #43)"
+    },
+    {
+      "id": "q-regime-crypto-1d-sweep_spring-down_lowvol-2026-12-07",
+      "date": "2026-12-07",
+      "kind": "regime_block",
+      "rule": "sweep spring candidates blocked in down lowvol (crypto 1d)",
+      "scope": {
+        "market": "crypto",
+        "tf": "1d",
+        "detector": "sweep_spring",
+        "regime": "down_lowvol"
+      },
+      "before": {
+        "n": 71,
+        "meanR": -0.127
+      },
+      "after": {
+        "n": 0,
+        "meanR": 0
+      },
+      "window": {
+        "from": "2024-07-05",
+        "to": "2026-11-14"
+      },
+      "why": "Regime grid rule (MU8): out of sample this detector lost in this regime (-0.13R over 71 trades, n ≥ 30, mean R < 0), so its live candidates there are blocked (\"blocked by regime grid\"). Untested detector; blocking only removes candidates. After = n 0 (no candidates shown).",
+      "trialId": "SPOTTING_LOG #5 (trial #43)"
+    },
+    {
+      "id": "q-regime-crypto-1d-rs_leader-up_lowvol-2026-12-07",
+      "date": "2026-12-07",
+      "kind": "regime_block",
+      "rule": "rs leader candidates blocked in up lowvol (crypto 1d)",
+      "scope": {
+        "market": "crypto",
+        "tf": "1d",
+        "detector": "rs_leader",
+        "regime": "up_lowvol"
+      },
+      "before": {
+        "n": 161,
+        "meanR": -0.132
+      },
+      "after": {
+        "n": 0,
+        "meanR": 0
+      },
+      "window": {
+        "from": "2024-07-02",
+        "to": "2026-11-04"
+      },
+      "why": "Regime grid rule (MU8): out of sample this detector lost in this regime (-0.13R over 161 trades, n ≥ 30, mean R < 0), so its live candidates there are blocked (\"blocked by regime grid\"). Untested detector; blocking only removes candidates. After = n 0 (no candidates shown).",
+      "trialId": "SPOTTING_LOG #5 (trial #43)"
+    },
+    {
+      "id": "q-regime-crypto-1d-rs_leader-down_lowvol-2026-12-07",
+      "date": "2026-12-07",
+      "kind": "regime_block",
+      "rule": "rs leader candidates blocked in down lowvol (crypto 1d)",
+      "scope": {
+        "market": "crypto",
+        "tf": "1d",
+        "detector": "rs_leader",
+        "regime": "down_lowvol"
+      },
+      "before": {
+        "n": 63,
+        "meanR": -0.05
+      },
+      "after": {
+        "n": 0,
+        "meanR": 0
+      },
+      "window": {
+        "from": "2024-07-10",
+        "to": "2026-09-09"
+      },
+      "why": "Regime grid rule (MU8): out of sample this detector lost in this regime (-0.05R over 63 trades, n ≥ 30, mean R < 0), so its live candidates there are blocked (\"blocked by regime grid\"). Untested detector; blocking only removes candidates. After = n 0 (no candidates shown).",
+      "trialId": "SPOTTING_LOG #5 (trial #43)"
+    },
+    {
+      "id": "q-regime-crypto-1d-trend_ride-up_lowvol-2026-12-07",
+      "date": "2026-12-07",
+      "kind": "regime_block",
+      "rule": "trend ride candidates blocked in up lowvol (crypto 1d)",
+      "scope": {
+        "market": "crypto",
+        "tf": "1d",
+        "detector": "trend_ride",
+        "regime": "up_lowvol"
+      },
+      "before": {
+        "n": 81,
+        "meanR": -0.008
+      },
+      "after": {
+        "n": 0,
+        "meanR": 0
+      },
+      "window": {
+        "from": "2024-07-15",
+        "to": "2026-11-12"
+      },
+      "why": "Regime grid rule (MU8): out of sample this detector lost in this regime (-0.01R over 81 trades, n ≥ 30, mean R < 0), so its live candidates there are blocked (\"blocked by regime grid\"). Untested detector; blocking only removes candidates. After = n 0 (no candidates shown).",
+      "trialId": "SPOTTING_LOG #5 (trial #43)"
+    },
+    {
+      "id": "q-regime-crypto-1d-volume_thrust-up_lowvol-2026-12-07",
+      "date": "2026-12-07",
+      "kind": "regime_block",
+      "rule": "volume thrust candidates blocked in up lowvol (crypto 1d)",
+      "scope": {
+        "market": "crypto",
+        "tf": "1d",
+        "detector": "volume_thrust",
+        "regime": "up_lowvol"
+      },
+      "before": {
+        "n": 76,
+        "meanR": -0.127
+      },
+      "after": {
+        "n": 0,
+        "meanR": 0
+      },
+      "window": {
+        "from": "2024-09-23",
+        "to": "2026-11-12"
+      },
+      "why": "Regime grid rule (MU8): out of sample this detector lost in this regime (-0.13R over 76 trades, n ≥ 30, mean R < 0), so its live candidates there are blocked (\"blocked by regime grid\"). Untested detector; blocking only removes candidates. After = n 0 (no candidates shown).",
+      "trialId": "SPOTTING_LOG #5 (trial #43)"
+    },
+    {
+      "id": "q-regime-crypto-1d-funding_reset-up_lowvol-2026-12-07",
+      "date": "2026-12-07",
+      "kind": "regime_block",
+      "rule": "funding reset candidates blocked in up lowvol (crypto 1d)",
+      "scope": {
+        "market": "crypto",
+        "tf": "1d",
+        "detector": "funding_reset",
+        "regime": "up_lowvol"
+      },
+      "before": {
+        "n": 153,
+        "meanR": -0.062
+      },
+      "after": {
+        "n": 0,
+        "meanR": 0
+      },
+      "window": {
+        "from": "2024-10-03",
+        "to": "2026-11-12"
+      },
+      "why": "Regime grid rule (MU8): out of sample this detector lost in this regime (-0.06R over 153 trades, n ≥ 30, mean R < 0), so its live candidates there are blocked (\"blocked by regime grid\"). Untested detector; blocking only removes candidates. After = n 0 (no candidates shown).",
+      "trialId": "SPOTTING_LOG #5 (trial #43)"
+    },
+    {
+      "id": "q-regime-crypto-1d-funding_reset-down_highvol-2026-12-07",
+      "date": "2026-12-07",
+      "kind": "regime_block",
+      "rule": "funding reset candidates blocked in down highvol (crypto 1d)",
+      "scope": {
+        "market": "crypto",
+        "tf": "1d",
+        "detector": "funding_reset",
+        "regime": "down_highvol"
+      },
+      "before": {
+        "n": 153,
+        "meanR": -0.055
+      },
+      "after": {
+        "n": 0,
+        "meanR": 0
+      },
+      "window": {
+        "from": "2024-08-06",
+        "to": "2026-12-04"
+      },
+      "why": "Regime grid rule (MU8): out of sample this detector lost in this regime (-0.06R over 153 trades, n ≥ 30, mean R < 0), so its live candidates there are blocked (\"blocked by regime grid\"). Untested detector; blocking only removes candidates. After = n 0 (no candidates shown).",
+      "trialId": "SPOTTING_LOG #5 (trial #43)"
+    },
+    {
+      "id": "q-regime-gold-15m-breakout_retest-up_highvol-2026-12-07",
+      "date": "2026-12-07",
+      "kind": "regime_block",
+      "rule": "breakout retest candidates blocked in up highvol (gold 15m)",
+      "scope": {
+        "market": "gold",
+        "tf": "15m",
+        "detector": "breakout_retest",
+        "regime": "up_highvol"
+      },
+      "before": {
+        "n": 33,
+        "meanR": -0.142
+      },
+      "after": {
+        "n": 0,
+        "meanR": 0
+      },
+      "window": {
+        "from": "2024-12-09",
+        "to": "2026-09-25"
+      },
+      "why": "Regime grid rule (MU8): out of sample this detector lost in this regime (-0.14R over 33 trades, n ≥ 30, mean R < 0), so its live candidates there are blocked (\"blocked by regime grid\"). Untested detector; blocking only removes candidates. After = n 0 (no candidates shown).",
+      "trialId": "SPOTTING_LOG #5 (trial #43)"
+    },
+    {
+      "id": "q-regime-gold-15m-breakout_retest-down_lowvol-2026-12-07",
+      "date": "2026-12-07",
+      "kind": "regime_block",
+      "rule": "breakout retest candidates blocked in down lowvol (gold 15m)",
+      "scope": {
+        "market": "gold",
+        "tf": "15m",
+        "detector": "breakout_retest",
+        "regime": "down_lowvol"
+      },
+      "before": {
+        "n": 49,
+        "meanR": -0.041
+      },
+      "after": {
+        "n": 0,
+        "meanR": 0
+      },
+      "window": {
+        "from": "2025-11-11",
+        "to": "2026-11-11"
+      },
+      "why": "Regime grid rule (MU8): out of sample this detector lost in this regime (-0.04R over 49 trades, n ≥ 30, mean R < 0), so its live candidates there are blocked (\"blocked by regime grid\"). Untested detector; blocking only removes candidates. After = n 0 (no candidates shown).",
+      "trialId": "SPOTTING_LOG #5 (trial #43)"
+    },
+    {
+      "id": "q-regime-gold-15m-sweep_spring-up_highvol-2026-12-07",
+      "date": "2026-12-07",
+      "kind": "regime_block",
+      "rule": "sweep spring candidates blocked in up highvol (gold 15m)",
+      "scope": {
+        "market": "gold",
+        "tf": "15m",
+        "detector": "sweep_spring",
+        "regime": "up_highvol"
+      },
+      "before": {
+        "n": 109,
+        "meanR": -0.077
+      },
+      "after": {
+        "n": 0,
+        "meanR": 0
+      },
+      "window": {
+        "from": "2025-03-05",
+        "to": "2026-09-28"
+      },
+      "why": "Regime grid rule (MU8): out of sample this detector lost in this regime (-0.08R over 109 trades, n ≥ 30, mean R < 0), so its live candidates there are blocked (\"blocked by regime grid\"). Untested detector; blocking only removes candidates. After = n 0 (no candidates shown).",
+      "trialId": "SPOTTING_LOG #5 (trial #43)"
+    },
+    {
+      "id": "q-regime-gold-15m-sweep_spring-down_lowvol-2026-12-07",
+      "date": "2026-12-07",
+      "kind": "regime_block",
+      "rule": "sweep spring candidates blocked in down lowvol (gold 15m)",
+      "scope": {
+        "market": "gold",
+        "tf": "15m",
+        "detector": "sweep_spring",
+        "regime": "down_lowvol"
+      },
+      "before": {
+        "n": 222,
+        "meanR": -0.138
+      },
+      "after": {
+        "n": 0,
+        "meanR": 0
+      },
+      "window": {
+        "from": "2025-02-27",
+        "to": "2026-11-14"
+      },
+      "why": "Regime grid rule (MU8): out of sample this detector lost in this regime (-0.14R over 222 trades, n ≥ 30, mean R < 0), so its live candidates there are blocked (\"blocked by regime grid\"). Untested detector; blocking only removes candidates. After = n 0 (no candidates shown).",
+      "trialId": "SPOTTING_LOG #5 (trial #43)"
+    },
+    {
+      "id": "q-regime-gold-15m-sweep_spring-down_highvol-2026-12-07",
+      "date": "2026-12-07",
+      "kind": "regime_block",
+      "rule": "sweep spring candidates blocked in down highvol (gold 15m)",
+      "scope": {
+        "market": "gold",
+        "tf": "15m",
+        "detector": "sweep_spring",
+        "regime": "down_highvol"
+      },
+      "before": {
+        "n": 296,
+        "meanR": -0.005
+      },
+      "after": {
+        "n": 0,
+        "meanR": 0
+      },
+      "window": {
+        "from": "2025-03-10",
+        "to": "2026-12-05"
+      },
+      "why": "Regime grid rule (MU8): out of sample this detector lost in this regime (-0.01R over 296 trades, n ≥ 30, mean R < 0), so its live candidates there are blocked (\"blocked by regime grid\"). Untested detector; blocking only removes candidates. After = n 0 (no candidates shown).",
+      "trialId": "SPOTTING_LOG #5 (trial #43)"
+    },
+    {
+      "id": "q-regime-gold-15m-fvg_fill-down_lowvol-2026-12-07",
+      "date": "2026-12-07",
+      "kind": "regime_block",
+      "rule": "fvg fill candidates blocked in down lowvol (gold 15m)",
+      "scope": {
+        "market": "gold",
+        "tf": "15m",
+        "detector": "fvg_fill",
+        "regime": "down_lowvol"
+      },
+      "before": {
+        "n": 32,
+        "meanR": -0.204
+      },
+      "after": {
+        "n": 0,
+        "meanR": 0
+      },
+      "window": {
+        "from": "2025-11-19",
+        "to": "2026-08-20"
+      },
+      "why": "Regime grid rule (MU8): out of sample this detector lost in this regime (-0.20R over 32 trades, n ≥ 30, mean R < 0), so its live candidates there are blocked (\"blocked by regime grid\"). Untested detector; blocking only removes candidates. After = n 0 (no candidates shown).",
+      "trialId": "SPOTTING_LOG #5 (trial #43)"
+    },
+    {
+      "id": "q-regime-gold-15m-squeeze_release-up_lowvol-2026-12-07",
+      "date": "2026-12-07",
+      "kind": "regime_block",
+      "rule": "squeeze release candidates blocked in up lowvol (gold 15m)",
+      "scope": {
+        "market": "gold",
+        "tf": "15m",
+        "detector": "squeeze_release",
+        "regime": "up_lowvol"
+      },
+      "before": {
+        "n": 137,
+        "meanR": -0.143
+      },
+      "after": {
+        "n": 0,
+        "meanR": 0
+      },
+      "window": {
+        "from": "2024-12-12",
+        "to": "2026-11-05"
+      },
+      "why": "Regime grid rule (MU8): out of sample this detector lost in this regime (-0.14R over 137 trades, n ≥ 30, mean R < 0), so its live candidates there are blocked (\"blocked by regime grid\"). Untested detector; blocking only removes candidates. After = n 0 (no candidates shown).",
+      "trialId": "SPOTTING_LOG #5 (trial #43)"
+    },
+    {
+      "id": "q-regime-gold-15m-squeeze_release-down_lowvol-2026-12-07",
+      "date": "2026-12-07",
+      "kind": "regime_block",
+      "rule": "squeeze release candidates blocked in down lowvol (gold 15m)",
+      "scope": {
+        "market": "gold",
+        "tf": "15m",
+        "detector": "squeeze_release",
+        "regime": "down_lowvol"
+      },
+      "before": {
+        "n": 112,
+        "meanR": -0.136
+      },
+      "after": {
+        "n": 0,
+        "meanR": 0
+      },
+      "window": {
+        "from": "2025-02-28",
+        "to": "2026-11-14"
+      },
+      "why": "Regime grid rule (MU8): out of sample this detector lost in this regime (-0.14R over 112 trades, n ≥ 30, mean R < 0), so its live candidates there are blocked (\"blocked by regime grid\"). Untested detector; blocking only removes candidates. After = n 0 (no candidates shown).",
+      "trialId": "SPOTTING_LOG #5 (trial #43)"
+    },
+    {
+      "id": "q-regime-gold-1h-breakout_retest-up_lowvol-2026-12-07",
+      "date": "2026-12-07",
+      "kind": "regime_block",
+      "rule": "breakout retest candidates blocked in up lowvol (gold 1h)",
+      "scope": {
+        "market": "gold",
+        "tf": "1h",
+        "detector": "breakout_retest",
+        "regime": "up_lowvol"
+      },
+      "before": {
+        "n": 30,
+        "meanR": -0.241
+      },
+      "after": {
+        "n": 0,
+        "meanR": 0
+      },
+      "window": {
+        "from": "2025-01-24",
+        "to": "2026-11-05"
+      },
+      "why": "Regime grid rule (MU8): out of sample this detector lost in this regime (-0.24R over 30 trades, n ≥ 30, mean R < 0), so its live candidates there are blocked (\"blocked by regime grid\"). Untested detector; blocking only removes candidates. After = n 0 (no candidates shown).",
+      "trialId": "SPOTTING_LOG #5 (trial #43)"
+    },
+    {
+      "id": "q-regime-gold-1h-sweep_spring-down_lowvol-2026-12-07",
+      "date": "2026-12-07",
+      "kind": "regime_block",
+      "rule": "sweep spring candidates blocked in down lowvol (gold 1h)",
+      "scope": {
+        "market": "gold",
+        "tf": "1h",
+        "detector": "sweep_spring",
+        "regime": "down_lowvol"
+      },
+      "before": {
+        "n": 67,
+        "meanR": -0.369
+      },
+      "after": {
+        "n": 0,
+        "meanR": 0
+      },
+      "window": {
+        "from": "2025-02-27",
+        "to": "2026-11-14"
+      },
+      "why": "Regime grid rule (MU8): out of sample this detector lost in this regime (-0.37R over 67 trades, n ≥ 30, mean R < 0), so its live candidates there are blocked (\"blocked by regime grid\"). Untested detector; blocking only removes candidates. After = n 0 (no candidates shown).",
+      "trialId": "SPOTTING_LOG #5 (trial #43)"
+    },
+    {
+      "id": "q-regime-gold-1h-squeeze_release-up_lowvol-2026-12-07",
+      "date": "2026-12-07",
+      "kind": "regime_block",
+      "rule": "squeeze release candidates blocked in up lowvol (gold 1h)",
+      "scope": {
+        "market": "gold",
+        "tf": "1h",
+        "detector": "squeeze_release",
+        "regime": "up_lowvol"
+      },
+      "before": {
+        "n": 57,
+        "meanR": -0.045
+      },
+      "after": {
+        "n": 0,
+        "meanR": 0
+      },
+      "window": {
+        "from": "2024-12-23",
+        "to": "2026-11-02"
+      },
+      "why": "Regime grid rule (MU8): out of sample this detector lost in this regime (-0.04R over 57 trades, n ≥ 30, mean R < 0), so its live candidates there are blocked (\"blocked by regime grid\"). Untested detector; blocking only removes candidates. After = n 0 (no candidates shown).",
+      "trialId": "SPOTTING_LOG #5 (trial #43)"
+    },
+    {
+      "id": "q-regime-gold-1h-squeeze_release-down_highvol-2026-12-07",
+      "date": "2026-12-07",
+      "kind": "regime_block",
+      "rule": "squeeze release candidates blocked in down highvol (gold 1h)",
+      "scope": {
+        "market": "gold",
+        "tf": "1h",
+        "detector": "squeeze_release",
+        "regime": "down_highvol"
+      },
+      "before": {
+        "n": 51,
+        "meanR": -0.078
+      },
+      "after": {
+        "n": 0,
+        "meanR": 0
+      },
+      "window": {
+        "from": "2025-03-13",
+        "to": "2026-12-04"
+      },
+      "why": "Regime grid rule (MU8): out of sample this detector lost in this regime (-0.08R over 51 trades, n ≥ 30, mean R < 0), so its live candidates there are blocked (\"blocked by regime grid\"). Untested detector; blocking only removes candidates. After = n 0 (no candidates shown).",
+      "trialId": "SPOTTING_LOG #5 (trial #43)"
+    },
+    {
+      "id": "q-event-crypto-48h-2026-12-07",
+      "date": "2026-12-07",
+      "kind": "event_rule",
+      "rule": "Event caution (FOMC/CPI/NFP within 48 h) stays \"untested\" (crypto)",
+      "scope": {
+        "market": "crypto"
+      },
+      "before": {
+        "n": 298,
+        "meanR": 0.37
+      },
+      "after": {
+        "n": 65,
+        "meanR": 0.444
+      },
+      "window": {
+        "from": "2024-07-01",
+        "to": "2026-12-04"
+      },
+      "why": "Before = BUY-source trades entered away from events, after = entered in the 48 h before one. Effect -0.07R [-0.47, +0.35], 40 % of day-block resamples > 0. Rule: label drops \"untested\" only if inside n ≥ 30, effect > 0 and ≥ 80 % resamples > 0. ±2 h window: inside n 11. The non-blocking caution row is kept either way (risk context, not an edge claim).",
+      "trialId": "SPOTTING_LOG #5 (trial #42)"
+    },
+    {
+      "id": "q-event-gold-48h-2026-12-07",
+      "date": "2026-12-07",
+      "kind": "event_rule",
+      "rule": "Event caution (FOMC/CPI/NFP within 48 h) stays \"untested\" (gold)",
+      "scope": {
+        "market": "gold"
+      },
+      "before": {
+        "n": 43,
+        "meanR": 0.4
+      },
+      "after": {
+        "n": 12,
+        "meanR": 0.919
+      },
+      "window": {
+        "from": "2024-10-01",
+        "to": "2026-11-24"
+      },
+      "why": "Before = BUY-source trades entered away from events, after = entered in the 48 h before one. Effect -0.52R [-1.23, +0.18], 17 % of day-block resamples > 0. Rule: label drops \"untested\" only if inside n ≥ 30, effect > 0 and ≥ 80 % resamples > 0. ±2 h window: inside n 1. The non-blocking caution row is kept either way (risk context, not an edge claim).",
+      "trialId": "SPOTTING_LOG #5 (trial #42)"
+    },
+    {
+      "id": "q-v030-stop-reentry-2026-12-08",
+      "date": "2026-12-08",
+      "kind": "stop_policy",
+      "rule": "No stop-beyond-liquidity and no stop-hunt re-entry (not justified)",
+      "scope": {
+        "market": "crypto",
+        "versionId": "universal / revpro (RP next open)"
+      },
+      "before": {
+        "n": 440,
+        "meanR": 0.161
+      },
+      "after": {
+        "n": 440,
+        "meanR": 0.161
+      },
+      "window": {
+        "from": "2017-08-17",
+        "to": "2024-06-30"
+      },
+      "why": "Random-entry baseline: Reversal Pro stopped trades traded back to the entry LESS often than matched random entries (35 % vs 39 %, lift 0.90 [0.82, 0.99], n 440 in-sample; stop hunt to +1R lift 0.70). All versions: 63 % vs 65 % random (n 35,471). The 63 % share is the base rate, not stop hunting, so the wider-stop and re-entry trials were not run (trials not spent). Nothing changes.",
+      "trialId": "SPOTTING_LOG #11 (trials #88–#97)"
+    },
+    {
+      "id": "q-v030-trail-2026-12-08",
+      "date": "2026-12-08",
+      "kind": "other",
+      "rule": "Reversal Pro trail kept (earlier or looser trail rejected in-sample)",
+      "scope": {
+        "market": "crypto",
+        "tf": "4h",
+        "versionId": "universal / revpro (RP next open)"
+      },
+      "before": {
+        "n": 947,
+        "meanR": 0.164
+      },
+      "after": {
+        "n": 949,
+        "meanR": 0.162
+      },
+      "window": {
+        "from": "2017-08-17",
+        "to": "2024-06-30"
+      },
+      "why": "Profit exits do leave ≥ 1R more than random (lift 1.16 [1.06, 1.27] in-sample), but trailing from +1R (+0.162R, maxDD 62.9R) and a 0.5·ATR looser trail (+0.161R) both lost to the current trail (+0.164R, maxDD 57.5R) on crypto 4h+1d in-sample; gold followed. Nothing changes.",
+      "trialId": "SPOTTING_LOG #11 (trials #98–#101)"
+    },
+    {
+      "id": "q-v030-universal3-2026-12-08",
+      "date": "2026-12-08",
+      "kind": "source",
+      "rule": "universal@3 (Ichimoku + risk-on features, per-regime ML skip) not registered",
+      "scope": {
+        "market": "crypto",
+        "versionId": "universal@3 (candidate)"
+      },
+      "before": {
+        "n": 279,
+        "meanR": 0.43
+      },
+      "after": {
+        "n": 293,
+        "meanR": 0.38
+      },
+      "window": {
+        "from": "2024-07-01",
+        "to": "2026-12-07"
+      },
+      "why": "Chosen in-sample (+0.66R vs +0.57R, n 244), but out of sample it lost to universal@2 on crypto 4h (+0.34R vs +0.45R) and 1h, and on 1d (+1.11R, n 40) its CI lower bound (0.03) is below universal@1 (0.12). Sources unchanged: universal@2 crypto 4h/1h, universal@1 crypto 1d, revpro@1 crypto 15m and gold. Haircut z ≈ 3.16 (127 trials).",
+      "trialId": "SPOTTING_LOG #11 (trials #102–#105)"
+    },
+    {
+      "id": "q-v030-trend-legs-2026-12-08",
+      "date": "2026-12-08",
+      "kind": "source",
+      "rule": "Trend legs (trend ride, trend pullback, lab adaptive) not added to universal",
+      "scope": {
+        "versionId": "universal (trend legs)"
+      },
+      "before": {
+        "n": 323,
+        "meanR": 0.49
+      },
+      "after": {
+        "n": 471,
+        "meanR": 0.46
+      },
+      "window": {
+        "from": "2017-08-17",
+        "to": "2024-06-30"
+      },
+      "why": "Each leg, taken only in a trending regime (close > rising EMA200, ADX ≥ 20), lowered universal's in-sample mean R on crypto (trend ride +0.46R vs +0.49R; pullback +0.20R; lab adaptive +0.21R with maxDD 40–51R vs 12R) and on gold. Out of sample the legs alone were flat to negative on crypto (pullback −0.00R n 4,675; lab adaptive −0.02R n 8,953) and positive on gold (pullback +0.18R n 842, lab adaptive +0.11R n 1,555) but below Reversal Pro on gold (+0.51R n 55). Kept as tracked versions only.",
+      "trialId": "SPOTTING_LOG #11 (trials #108–#115)"
+    },
+    {
+      "id": "q-ranking-crypto-15m-2026-12-10",
+      "date": "2026-12-10",
+      "kind": "ranking",
+      "rule": "Ranking switched off (pool@1 rule · crypto 15m)",
+      "scope": {
+        "market": "crypto",
+        "tf": "15m",
+        "versionId": "pool@1 rule"
+      },
+      "before": {
+        "n": 18094,
+        "meanR": -0.019
+      },
+      "after": {
+        "n": 4372,
+        "meanR": -0.049
+      },
+      "window": {
+        "from": "2024-12-08",
+        "to": "2026-12-06"
+      },
+      "why": "Ranking off: top picks -0.05R (n 4372) vs all candidates -0.02R (n 18094), crypto 15m; spread ≤ 0; only 14 % of resamples positive (needs 80 %). Rule (M6): on only if spread > 0 with ≥ 80 % of day-block bootstrap resamples positive and n ≥ 100 picks. Before = all candidates, after = the ranked top picks. Off → the Catcher orders by source evidence then trigger proximity.",
+      "trialId": "SPOTTING_LOG #5 (trial #40)"
+    },
+    {
+      "id": "q-ranking-crypto-1h-2026-12-10",
+      "date": "2026-12-10",
+      "kind": "ranking",
+      "rule": "Ranking switched off (pool@1 rule · crypto 1h)",
+      "scope": {
+        "market": "crypto",
+        "tf": "1h",
+        "versionId": "pool@1 rule"
+      },
+      "before": {
+        "n": 5716,
+        "meanR": 0.001
+      },
+      "after": {
+        "n": 3714,
+        "meanR": 0.026
+      },
+      "window": {
+        "from": "2024-12-08",
+        "to": "2026-12-05"
+      },
+      "why": "Ranking off: top picks +0.03R (n 3714) vs all candidates +0.00R (n 5716), crypto 1h; . Rule (M6): on only if spread > 0 with ≥ 80 % of day-block bootstrap resamples positive and n ≥ 100 picks. Before = all candidates, after = the ranked top picks. Off → the Catcher orders by source evidence then trigger proximity.",
+      "trialId": "SPOTTING_LOG #5 (trial #40)"
+    },
+    {
+      "id": "q-ranking-crypto-4h-2026-12-10",
+      "date": "2026-12-10",
+      "kind": "ranking",
+      "rule": "Ranking switched off (pool@1 · crypto 4h)",
+      "scope": {
+        "market": "crypto",
+        "tf": "4h",
+        "versionId": "pool@1"
+      },
+      "before": {
+        "n": 12900,
+        "meanR": 0
+      },
+      "after": {
+        "n": 4781,
+        "meanR": -0.036
+      },
+      "window": {
+        "from": "2024-07-01",
+        "to": "2026-12-06"
+      },
+      "why": "Ranking off: top picks -0.04R (n 4781) vs all candidates +0.00R (n 12900), crypto 4h; spread ≤ 0; only 9 % of resamples positive (needs 80 %). Rule (M6): on only if spread > 0 with ≥ 80 % of day-block bootstrap resamples positive and n ≥ 100 picks. Before = all candidates, after = the ranked top picks. Off → the Catcher orders by source evidence then trigger proximity.",
+      "trialId": "SPOTTING_LOG #5 (trial #40)"
+    },
+    {
+      "id": "q-ranking-crypto-1d-2026-12-10",
+      "date": "2026-12-10",
+      "kind": "ranking",
+      "rule": "Ranking switched off (pool@1 rule · crypto 1d)",
+      "scope": {
+        "market": "crypto",
+        "tf": "1d",
+        "versionId": "pool@1 rule"
+      },
+      "before": {
+        "n": 2149,
+        "meanR": -0.021
+      },
+      "after": {
+        "n": 1141,
+        "meanR": -0.014
+      },
+      "window": {
+        "from": "2024-07-01",
+        "to": "2026-12-05"
+      },
+      "why": "Ranking off: top picks -0.01R (n 1141) vs all candidates -0.02R (n 2149), crypto 1d; only 56 % of resamples positive (needs 80 %). Rule (M6): on only if spread > 0 with ≥ 80 % of day-block bootstrap resamples positive and n ≥ 100 picks. Before = all candidates, after = the ranked top picks. Off → the Catcher orders by source evidence then trigger proximity.",
+      "trialId": "SPOTTING_LOG #5 (trial #40)"
+    },
+    {
+      "id": "q-ranking-gold-15m-2026-12-10",
+      "date": "2026-12-10",
+      "kind": "ranking",
+      "rule": "Ranking switched off (pool@1 rule · gold 15m)",
+      "scope": {
+        "market": "gold",
+        "tf": "15m",
+        "versionId": "pool@1 rule"
+      },
+      "before": {
+        "n": 2571,
+        "meanR": 0.025
+      },
+      "after": {
+        "n": 2439,
+        "meanR": 0.011
+      },
+      "window": {
+        "from": "2024-12-08",
+        "to": "2026-12-06"
+      },
+      "why": "Ranking off: top picks +0.01R (n 2439) vs all candidates +0.03R (n 2571), gold 15m; spread ≤ 0; only 2 % of resamples positive (needs 80 %). Rule (M6): on only if spread > 0 with ≥ 80 % of day-block bootstrap resamples positive and n ≥ 100 picks. Before = all candidates, after = the ranked top picks. Off → the Catcher orders by source evidence then trigger proximity.",
+      "trialId": "SPOTTING_LOG #5 (trial #40)"
+    },
+    {
+      "id": "q-ranking-gold-1h-2026-12-10",
+      "date": "2026-12-10",
+      "kind": "ranking",
+      "rule": "Ranking switched off (pool@1 rule · gold 1h)",
+      "scope": {
+        "market": "gold",
+        "tf": "1h",
+        "versionId": "pool@1 rule"
+      },
+      "before": {
+        "n": 891,
+        "meanR": 0.045
+      },
+      "after": {
+        "n": 812,
+        "meanR": 0.047
+      },
+      "window": {
+        "from": "2024-12-16",
+        "to": "2026-12-06"
+      },
+      "why": "Ranking off: top picks +0.05R (n 812) vs all candidates +0.04R (n 891), gold 1h; only 56 % of resamples positive (needs 80 %). Rule (M6): on only if spread > 0 with ≥ 80 % of day-block bootstrap resamples positive and n ≥ 100 picks. Before = all candidates, after = the ranked top picks. Off → the Catcher orders by source evidence then trigger proximity.",
+      "trialId": "SPOTTING_LOG #5 (trial #40)"
+    },
+    {
+      "id": "q-ranking-gold-4h-2026-12-10",
+      "date": "2026-12-10",
+      "kind": "ranking",
+      "rule": "Ranking switched off (pool@1 rule · gold 4h)",
+      "scope": {
+        "market": "gold",
+        "tf": "4h",
+        "versionId": "pool@1 rule"
+      },
+      "before": {
+        "n": 253,
+        "meanR": 0.321
+      },
+      "after": {
+        "n": 232,
+        "meanR": 0.299
+      },
+      "window": {
+        "from": "2024-07-01",
+        "to": "2026-12-04"
+      },
+      "why": "Ranking off: top picks +0.30R (n 232) vs all candidates +0.32R (n 253), gold 4h; spread ≤ 0; only 21 % of resamples positive (needs 80 %). Rule (M6): on only if spread > 0 with ≥ 80 % of day-block bootstrap resamples positive and n ≥ 100 picks. Before = all candidates, after = the ranked top picks. Off → the Catcher orders by source evidence then trigger proximity.",
+      "trialId": "SPOTTING_LOG #5 (trial #40)"
+    },
+    {
+      "id": "q-ranking-gold-1d-2026-12-10",
+      "date": "2026-12-10",
+      "kind": "ranking",
+      "rule": "Ranking switched off (pool@1 rule · gold 1d)",
+      "scope": {
+        "market": "gold",
+        "tf": "1d",
+        "versionId": "pool@1 rule"
+      },
+      "before": {
+        "n": 65,
+        "meanR": 0.616
+      },
+      "after": {
+        "n": 61,
+        "meanR": 0.559
+      },
+      "window": {
+        "from": "2024-07-05",
+        "to": "2026-11-12"
+      },
+      "why": "Ranking off: top picks +0.56R (n 61) vs all candidates +0.62R (n 65), gold 1d; spread ≤ 0; only 5 % of resamples positive (needs 80 %); top n 61 < 100. Rule (M6): on only if spread > 0 with ≥ 80 % of day-block bootstrap resamples positive and n ≥ 100 picks. Before = all candidates, after = the ranked top picks. Off → the Catcher orders by source evidence then trigger proximity.",
+      "trialId": "SPOTTING_LOG #5 (trial #40)"
+    },
+    {
+      "id": "q-control-pool@1-crypto-2026-12-10",
+      "date": "2026-12-10",
+      "kind": "control_group",
+      "rule": "pool@1 moved to the control group (crypto): paper-tracked, no verdict, out of default lists",
+      "scope": {
+        "market": "crypto",
+        "versionId": "pool@1"
+      },
+      "before": {
+        "n": 4685,
+        "meanR": -0.034
+      },
+      "after": {
+        "n": 0,
+        "meanR": 0
+      },
+      "window": {
+        "from": "2024-07-01",
+        "to": "2026-12-06"
+      },
+      "why": "Out of sample it has no edge in crypto: -0.03R [-0.08, +0.01] over 4685 trades. Its live trades are still recorded as a control group but never shown as HOLD or BUY. After = n 0 in the default lists."
+    },
+    {
+      "id": "q-control-labadaptive@1-crypto-2026-12-10",
+      "date": "2026-12-10",
+      "kind": "control_group",
+      "rule": "labadaptive@1 moved to the control group (crypto): paper-tracked, no verdict, out of default lists",
+      "scope": {
+        "market": "crypto",
+        "versionId": "labadaptive@1"
+      },
+      "before": {
+        "n": 8953,
+        "meanR": -0.016
+      },
+      "after": {
+        "n": 0,
+        "meanR": 0
+      },
+      "window": {
+        "from": "2024-07-01",
+        "to": "2026-12-04"
+      },
+      "why": "Out of sample it has no edge in crypto: -0.02R [-0.05, +0.01] over 8953 trades. Its live trades are still recorded as a control group but never shown as HOLD or BUY. After = n 0 in the default lists."
+    },
+    {
+      "id": "q-control-detector:pullback_trend@1-crypto-2026-12-10",
+      "date": "2026-12-10",
+      "kind": "control_group",
+      "rule": "detector:pullback_trend@1 moved to the control group (crypto): paper-tracked, no verdict, out of default lists",
+      "scope": {
+        "market": "crypto",
+        "versionId": "detector:pullback_trend@1"
+      },
+      "before": {
+        "n": 4675,
+        "meanR": -0.003
+      },
+      "after": {
+        "n": 0,
+        "meanR": 0
+      },
+      "window": {
+        "from": "2024-07-09",
+        "to": "2026-12-03"
+      },
+      "why": "Out of sample it has no edge in crypto: -0.00R [-0.04, +0.03] over 4675 trades. Its live trades are still recorded as a control group but never shown as HOLD or BUY. After = n 0 in the default lists."
+    },
+    {
+      "id": "q-control-detector:sweep_spring@1-crypto-2026-12-10",
+      "date": "2026-12-10",
+      "kind": "control_group",
+      "rule": "detector:sweep_spring@1 moved to the control group (crypto): paper-tracked, no verdict, out of default lists",
+      "scope": {
+        "market": "crypto",
+        "versionId": "detector:sweep_spring@1"
+      },
+      "before": {
+        "n": 11644,
+        "meanR": -0.065
+      },
+      "after": {
+        "n": 0,
+        "meanR": 0
+      },
+      "window": {
+        "from": "2024-07-02",
+        "to": "2026-12-06"
+      },
+      "why": "Out of sample it has no edge in crypto: -0.07R [-0.10, -0.03] over 11644 trades. Its live trades are still recorded as a control group but never shown as HOLD or BUY. After = n 0 in the default lists."
+    },
+    {
+      "id": "q-control-detector:sweep_spring@1-gold-2026-12-10",
+      "date": "2026-12-10",
+      "kind": "control_group",
+      "rule": "detector:sweep_spring@1 moved to the control group (gold): paper-tracked, no verdict, out of default lists",
+      "scope": {
+        "market": "gold",
+        "versionId": "detector:sweep_spring@1"
+      },
+      "before": {
+        "n": 1329,
+        "meanR": -0.026
+      },
+      "after": {
+        "n": 0,
+        "meanR": 0
+      },
+      "window": {
+        "from": "2024-08-05",
+        "to": "2026-12-05"
+      },
+      "why": "Out of sample it has no edge in gold: -0.03R [-0.08, +0.03] over 1329 trades. Its live trades are still recorded as a control group but never shown as HOLD or BUY. After = n 0 in the default lists."
+    },
+    {
+      "id": "q-control-detector:divergence@1-crypto-2026-12-10",
+      "date": "2026-12-10",
+      "kind": "control_group",
+      "rule": "detector:divergence@1 moved to the control group (crypto): paper-tracked, no verdict, out of default lists",
+      "scope": {
+        "market": "crypto",
+        "versionId": "detector:divergence@1"
+      },
+      "before": {
+        "n": 682,
+        "meanR": -0.084
+      },
+      "after": {
+        "n": 0,
+        "meanR": 0
+      },
+      "window": {
+        "from": "2024-07-01",
+        "to": "2026-12-04"
+      },
+      "why": "Out of sample it has no edge in crypto: -0.08R [-0.15, -0.01] over 682 trades. Its live trades are still recorded as a control group but never shown as HOLD or BUY. After = n 0 in the default lists."
+    },
+    {
+      "id": "q-control-detector:rs_leader@1-crypto-2026-12-10",
+      "date": "2026-12-10",
+      "kind": "control_group",
+      "rule": "detector:rs_leader@1 moved to the control group (crypto): paper-tracked, no verdict, out of default lists",
+      "scope": {
+        "market": "crypto",
+        "versionId": "detector:rs_leader@1"
+      },
+      "before": {
+        "n": 4646,
+        "meanR": -0.02
+      },
+      "after": {
+        "n": 0,
+        "meanR": 0
+      },
+      "window": {
+        "from": "2024-07-01",
+        "to": "2026-12-06"
+      },
+      "why": "Out of sample it has no edge in crypto: -0.02R [-0.06, +0.02] over 4646 trades. Its live trades are still recorded as a control group but never shown as HOLD or BUY. After = n 0 in the default lists."
+    },
+    {
+      "id": "q-control-detector:funding_reset@1-crypto-2026-12-10",
+      "date": "2026-12-10",
+      "kind": "control_group",
+      "rule": "detector:funding_reset@1 moved to the control group (crypto): paper-tracked, no verdict, out of default lists",
+      "scope": {
+        "market": "crypto",
+        "versionId": "detector:funding_reset@1"
+      },
+      "before": {
+        "n": 5598,
+        "meanR": -0.021
+      },
+      "after": {
+        "n": 0,
+        "meanR": 0
+      },
+      "window": {
+        "from": "2024-07-01",
+        "to": "2026-12-06"
+      },
+      "why": "Out of sample it has no edge in crypto: -0.02R [-0.07, +0.03] over 5598 trades. Its live trades are still recorded as a control group but never shown as HOLD or BUY. After = n 0 in the default lists."
+    },
+    {
+      "id": "q-source-universal@1-crypto-4h-2026-12-10",
+      "date": "2026-12-10",
+      "kind": "source",
+      "rule": "universal@1 (experimental) is the BUY source for crypto 4h; Reversal Pro stays a \"why\" row",
+      "scope": {
+        "market": "crypto",
+        "tf": "4h",
+        "versionId": "universal@1"
+      },
+      "before": {
+        "n": 544,
+        "meanR": 0.136
+      },
+      "after": {
+        "n": 153,
+        "meanR": 0.336
+      },
+      "window": {
+        "from": "2024-07-03",
+        "to": "2026-12-04"
+      },
+      "why": "SPOTTING_LOG #4 verdict rule (higher OOS mean R, n ≥ 30, maxDD not worse). Before = revpro@1 crypto 4h (+0.14R, n 544), after = universal@1 + ML (+0.34R, n 153). The gain does not clear the 37-trial haircut, so it stays \"experimental\" until its forward record has n ≥ 30. Gold and crypto 15m keep revpro@1.",
+      "trialId": "SPOTTING_LOG #4"
+    },
+    {
+      "id": "q-source-universal@1-crypto-1d-2026-12-10",
+      "date": "2026-12-10",
+      "kind": "source",
+      "rule": "universal@1 (experimental) is the BUY source for crypto 1d; Reversal Pro stays a \"why\" row",
+      "scope": {
+        "market": "crypto",
+        "tf": "1d",
+        "versionId": "universal@1"
+      },
+      "before": {
+        "n": 85,
+        "meanR": 0.331
+      },
+      "after": {
+        "n": 49,
+        "meanR": 0.995
+      },
+      "window": {
+        "from": "2024-07-01",
+        "to": "2026-12-05"
+      },
+      "why": "SPOTTING_LOG #4 verdict rule (higher OOS mean R, n ≥ 30, maxDD not worse). Before = revpro@1 crypto 1d (+0.33R, n 85), after = universal@1 + ML (+1.00R, n 49). The gain does not clear the 37-trial haircut, so it stays \"experimental\" until its forward record has n ≥ 30. Gold and crypto 15m keep revpro@1.",
+      "trialId": "SPOTTING_LOG #4"
+    },
+    {
+      "id": "q-source-universal@1-crypto-1h-2026-12-10",
+      "date": "2026-12-10",
+      "kind": "source",
+      "rule": "universal@1 (experimental) is the BUY source for crypto 1h; Reversal Pro stays a \"why\" row",
+      "scope": {
+        "market": "crypto",
+        "tf": "1h",
+        "versionId": "universal@1"
+      },
+      "before": {
+        "n": 265,
+        "meanR": 0.046
+      },
+      "after": {
+        "n": 86,
+        "meanR": 0.128
+      },
+      "window": {
+        "from": "2024-12-08",
+        "to": "2026-12-03"
+      },
+      "why": "SPOTTING_LOG #4 verdict rule (higher OOS mean R, n ≥ 30, maxDD not worse). Before = revpro@1 crypto 1h (+0.05R, n 265), after = universal@1 + ML (+0.13R, n 86). The gain does not clear the 37-trial haircut, so it stays \"experimental\" until its forward record has n ≥ 30. Gold and crypto 15m keep revpro@1.",
+      "trialId": "SPOTTING_LOG #4"
+    }
+  ]
+}

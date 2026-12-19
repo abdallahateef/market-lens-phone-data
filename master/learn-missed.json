@@ -1,0 +1,1169 @@
+{
+ "version": "learn-missed@1",
+ "label": "past, not odds",
+ "window": "validation (reused) + H-C spent (training)",
+ "minN": 30,
+ "cells": [
+  {
+   "tf": "15m",
+   "engine": "RP",
+   "regime": "all",
+   "n": 5272,
+   "status": "ok",
+   "missRate": 0.999,
+   "reasons": [
+    {
+     "tag": "not_seen:different_pattern",
+     "k": 5158,
+     "n": 5272,
+     "shrunk": 0.978,
+     "wilson95": [
+      0.974,
+      0.982
+     ]
+    },
+    {
+     "tag": "late",
+     "k": 72,
+     "n": 5272,
+     "shrunk": 0.014,
+     "wilson95": [
+      0.011,
+      0.017
+     ]
+    },
+    {
+     "tag": "not_seen:near_miss",
+     "k": 39,
+     "n": 5272,
+     "shrunk": 0.007,
+     "wilson95": [
+      0.005,
+      0.01
+     ]
+    }
+   ]
+  },
+  {
+   "tf": "15m",
+   "engine": "RP",
+   "regime": "trend",
+   "n": 2310,
+   "status": "ok",
+   "missRate": 0.999,
+   "reasons": [
+    {
+     "tag": "not_seen:different_pattern",
+     "k": 2249,
+     "n": 2310,
+     "shrunk": 0.974,
+     "wilson95": [
+      0.966,
+      0.979
+     ]
+    },
+    {
+     "tag": "late",
+     "k": 48,
+     "n": 2310,
+     "shrunk": 0.02,
+     "wilson95": [
+      0.016,
+      0.027
+     ]
+    },
+    {
+     "tag": "not_seen:near_miss",
+     "k": 11,
+     "n": 2310,
+     "shrunk": 0.005,
+     "wilson95": [
+      0.003,
+      0.009
+     ]
+    }
+   ]
+  },
+  {
+   "tf": "15m",
+   "engine": "RP",
+   "regime": "range",
+   "n": 2960,
+   "status": "ok",
+   "missRate": 1,
+   "reasons": [
+    {
+     "tag": "not_seen:different_pattern",
+     "k": 2907,
+     "n": 2960,
+     "shrunk": 0.982,
+     "wilson95": [
+      0.977,
+      0.986
+     ]
+    },
+    {
+     "tag": "not_seen:near_miss",
+     "k": 28,
+     "n": 2960,
+     "shrunk": 0.009,
+     "wilson95": [
+      0.007,
+      0.014
+     ]
+    },
+    {
+     "tag": "late",
+     "k": 24,
+     "n": 2960,
+     "shrunk": 0.008,
+     "wilson95": [
+      0.005,
+      0.012
+     ]
+    }
+   ]
+  },
+  {
+   "tf": "15m",
+   "engine": "RP",
+   "regime": "unknown",
+   "n": 2,
+   "status": "insufficient sample",
+   "missRate": null,
+   "reasons": []
+  },
+  {
+   "tf": "15m",
+   "engine": "H-PB1",
+   "regime": "all",
+   "n": 5272,
+   "status": "ok",
+   "missRate": 0.968,
+   "reasons": [
+    {
+     "tag": "not_seen:different_pattern",
+     "k": 2000,
+     "n": 5272,
+     "shrunk": 0.379,
+     "wilson95": [
+      0.366,
+      0.393
+     ]
+    },
+    {
+     "tag": "late",
+     "k": 1703,
+     "n": 5272,
+     "shrunk": 0.323,
+     "wilson95": [
+      0.311,
+      0.336
+     ]
+    },
+    {
+     "tag": "not_seen:near_miss",
+     "k": 764,
+     "n": 5272,
+     "shrunk": 0.145,
+     "wilson95": [
+      0.136,
+      0.155
+     ]
+    }
+   ]
+  },
+  {
+   "tf": "15m",
+   "engine": "H-PB1",
+   "regime": "trend",
+   "n": 2310,
+   "status": "ok",
+   "missRate": 0.99,
+   "reasons": [
+    {
+     "tag": "not_seen:different_pattern",
+     "k": 1038,
+     "n": 2310,
+     "shrunk": 0.444,
+     "wilson95": [
+      0.429,
+      0.47
+     ]
+    },
+    {
+     "tag": "late",
+     "k": 793,
+     "n": 2310,
+     "shrunk": 0.342,
+     "wilson95": [
+      0.324,
+      0.363
+     ]
+    },
+    {
+     "tag": "not_seen:near_miss",
+     "k": 385,
+     "n": 2310,
+     "shrunk": 0.165,
+     "wilson95": [
+      0.152,
+      0.182
+     ]
+    }
+   ]
+  },
+  {
+   "tf": "15m",
+   "engine": "H-PB1",
+   "regime": "range",
+   "n": 2960,
+   "status": "ok",
+   "missRate": 0.951,
+   "reasons": [
+    {
+     "tag": "not_seen:different_pattern",
+     "k": 960,
+     "n": 2960,
+     "shrunk": 0.327,
+     "wilson95": [
+      0.308,
+      0.341
+     ]
+    },
+    {
+     "tag": "late",
+     "k": 910,
+     "n": 2960,
+     "shrunk": 0.308,
+     "wilson95": [
+      0.291,
+      0.324
+     ]
+    },
+    {
+     "tag": "not_seen:near_miss",
+     "k": 379,
+     "n": 2960,
+     "shrunk": 0.129,
+     "wilson95": [
+      0.116,
+      0.141
+     ]
+    }
+   ]
+  },
+  {
+   "tf": "15m",
+   "engine": "H-PB1",
+   "regime": "unknown",
+   "n": 2,
+   "status": "insufficient sample",
+   "missRate": null,
+   "reasons": []
+  },
+  {
+   "tf": "15m",
+   "engine": "squeeze",
+   "regime": "all",
+   "n": 5272,
+   "status": "ok",
+   "missRate": 0.973,
+   "reasons": [
+    {
+     "tag": "not_seen:different_pattern",
+     "k": 2163,
+     "n": 5272,
+     "shrunk": 0.41,
+     "wilson95": [
+      0.397,
+      0.424
+     ]
+    },
+    {
+     "tag": "late",
+     "k": 2053,
+     "n": 5272,
+     "shrunk": 0.389,
+     "wilson95": [
+      0.376,
+      0.403
+     ]
+    },
+    {
+     "tag": "not_seen:near_miss",
+     "k": 892,
+     "n": 5272,
+     "shrunk": 0.169,
+     "wilson95": [
+      0.159,
+      0.18
+     ]
+    }
+   ]
+  },
+  {
+   "tf": "15m",
+   "engine": "squeeze",
+   "regime": "trend",
+   "n": 2310,
+   "status": "ok",
+   "missRate": 0.988,
+   "reasons": [
+    {
+     "tag": "not_seen:different_pattern",
+     "k": 1228,
+     "n": 2310,
+     "shrunk": 0.523,
+     "wilson95": [
+      0.511,
+      0.552
+     ]
+    },
+    {
+     "tag": "late",
+     "k": 674,
+     "n": 2310,
+     "shrunk": 0.299,
+     "wilson95": [
+      0.274,
+      0.311
+     ]
+    },
+    {
+     "tag": "not_seen:near_miss",
+     "k": 376,
+     "n": 2310,
+     "shrunk": 0.163,
+     "wilson95": [
+      0.148,
+      0.178
+     ]
+    }
+   ]
+  },
+  {
+   "tf": "15m",
+   "engine": "squeeze",
+   "regime": "range",
+   "n": 2960,
+   "status": "ok",
+   "missRate": 0.961,
+   "reasons": [
+    {
+     "tag": "late",
+     "k": 1379,
+     "n": 2960,
+     "shrunk": 0.461,
+     "wilson95": [
+      0.448,
+      0.484
+     ]
+    },
+    {
+     "tag": "not_seen:different_pattern",
+     "k": 933,
+     "n": 2960,
+     "shrunk": 0.321,
+     "wilson95": [
+      0.299,
+      0.332
+     ]
+    },
+    {
+     "tag": "not_seen:near_miss",
+     "k": 516,
+     "n": 2960,
+     "shrunk": 0.174,
+     "wilson95": [
+      0.161,
+      0.188
+     ]
+    }
+   ]
+  },
+  {
+   "tf": "15m",
+   "engine": "squeeze",
+   "regime": "unknown",
+   "n": 2,
+   "status": "insufficient sample",
+   "missRate": null,
+   "reasons": []
+  },
+  {
+   "tf": "15m",
+   "engine": "breakout",
+   "regime": "all",
+   "n": 5272,
+   "status": "ok",
+   "missRate": 0.993,
+   "reasons": [
+    {
+     "tag": "late",
+     "k": 2719,
+     "n": 5272,
+     "shrunk": 0.516,
+     "wilson95": [
+      0.502,
+      0.529
+     ]
+    },
+    {
+     "tag": "not_seen:different_pattern",
+     "k": 1390,
+     "n": 5272,
+     "shrunk": 0.264,
+     "wilson95": [
+      0.252,
+      0.276
+     ]
+    },
+    {
+     "tag": "not_seen:near_miss",
+     "k": 1015,
+     "n": 5272,
+     "shrunk": 0.193,
+     "wilson95": [
+      0.182,
+      0.203
+     ]
+    }
+   ]
+  },
+  {
+   "tf": "15m",
+   "engine": "breakout",
+   "regime": "trend",
+   "n": 2310,
+   "status": "ok",
+   "missRate": 0.995,
+   "reasons": [
+    {
+     "tag": "late",
+     "k": 1082,
+     "n": 2310,
+     "shrunk": 0.472,
+     "wilson95": [
+      0.448,
+      0.489
+     ]
+    },
+    {
+     "tag": "not_seen:different_pattern",
+     "k": 779,
+     "n": 2310,
+     "shrunk": 0.332,
+     "wilson95": [
+      0.318,
+      0.357
+     ]
+    },
+    {
+     "tag": "not_seen:near_miss",
+     "k": 403,
+     "n": 2310,
+     "shrunk": 0.176,
+     "wilson95": [
+      0.16,
+      0.19
+     ]
+    }
+   ]
+  },
+  {
+   "tf": "15m",
+   "engine": "breakout",
+   "regime": "range",
+   "n": 2960,
+   "status": "ok",
+   "missRate": 0.992,
+   "reasons": [
+    {
+     "tag": "late",
+     "k": 1637,
+     "n": 2960,
+     "shrunk": 0.551,
+     "wilson95": [
+      0.535,
+      0.571
+     ]
+    },
+    {
+     "tag": "not_seen:different_pattern",
+     "k": 609,
+     "n": 2960,
+     "shrunk": 0.209,
+     "wilson95": [
+      0.192,
+      0.221
+     ]
+    },
+    {
+     "tag": "not_seen:near_miss",
+     "k": 612,
+     "n": 2960,
+     "shrunk": 0.206,
+     "wilson95": [
+      0.193,
+      0.222
+     ]
+    }
+   ]
+  },
+  {
+   "tf": "15m",
+   "engine": "breakout",
+   "regime": "unknown",
+   "n": 2,
+   "status": "insufficient sample",
+   "missRate": null,
+   "reasons": []
+  },
+  {
+   "tf": "4h",
+   "engine": "RP",
+   "regime": "all",
+   "n": 3303,
+   "status": "ok",
+   "missRate": 0.991,
+   "reasons": [
+    {
+     "tag": "not_seen:different_pattern",
+     "k": 2618,
+     "n": 3303,
+     "shrunk": 0.793,
+     "wilson95": [
+      0.778,
+      0.806
+     ]
+    },
+    {
+     "tag": "late",
+     "k": 393,
+     "n": 3303,
+     "shrunk": 0.119,
+     "wilson95": [
+      0.108,
+      0.13
+     ]
+    },
+    {
+     "tag": "not_seen:near_miss",
+     "k": 263,
+     "n": 3303,
+     "shrunk": 0.08,
+     "wilson95": [
+      0.071,
+      0.089
+     ]
+    }
+   ]
+  },
+  {
+   "tf": "4h",
+   "engine": "RP",
+   "regime": "trend",
+   "n": 1623,
+   "status": "ok",
+   "missRate": 0.99,
+   "reasons": [
+    {
+     "tag": "not_seen:different_pattern",
+     "k": 1207,
+     "n": 1623,
+     "shrunk": 0.749,
+     "wilson95": [
+      0.722,
+      0.764
+     ]
+    },
+    {
+     "tag": "late",
+     "k": 282,
+     "n": 1623,
+     "shrunk": 0.168,
+     "wilson95": [
+      0.156,
+      0.193
+     ]
+    },
+    {
+     "tag": "not_seen:near_miss",
+     "k": 118,
+     "n": 1623,
+     "shrunk": 0.073,
+     "wilson95": [
+      0.061,
+      0.086
+     ]
+    }
+   ]
+  },
+  {
+   "tf": "4h",
+   "engine": "RP",
+   "regime": "range",
+   "n": 1680,
+   "status": "ok",
+   "missRate": 0.992,
+   "reasons": [
+    {
+     "tag": "not_seen:different_pattern",
+     "k": 1411,
+     "n": 1680,
+     "shrunk": 0.835,
+     "wilson95": [
+      0.822,
+      0.857
+     ]
+    },
+    {
+     "tag": "not_seen:near_miss",
+     "k": 145,
+     "n": 1680,
+     "shrunk": 0.086,
+     "wilson95": [
+      0.074,
+      0.101
+     ]
+    },
+    {
+     "tag": "late",
+     "k": 111,
+     "n": 1680,
+     "shrunk": 0.071,
+     "wilson95": [
+      0.055,
+      0.079
+     ]
+    }
+   ]
+  },
+  {
+   "tf": "4h",
+   "engine": "RP",
+   "regime": "unknown",
+   "n": 0,
+   "status": "insufficient sample",
+   "missRate": null,
+   "reasons": []
+  },
+  {
+   "tf": "4h",
+   "engine": "H-PB1",
+   "regime": "all",
+   "n": 3303,
+   "status": "ok",
+   "missRate": 0.969,
+   "reasons": [
+    {
+     "tag": "not_seen:different_pattern",
+     "k": 1797,
+     "n": 3303,
+     "shrunk": 0.544,
+     "wilson95": [
+      0.527,
+      0.561
+     ]
+    },
+    {
+     "tag": "late",
+     "k": 780,
+     "n": 3303,
+     "shrunk": 0.236,
+     "wilson95": [
+      0.222,
+      0.251
+     ]
+    },
+    {
+     "tag": "not_seen:near_miss",
+     "k": 325,
+     "n": 3303,
+     "shrunk": 0.098,
+     "wilson95": [
+      0.089,
+      0.109
+     ]
+    }
+   ]
+  },
+  {
+   "tf": "4h",
+   "engine": "H-PB1",
+   "regime": "trend",
+   "n": 1623,
+   "status": "ok",
+   "missRate": 0.99,
+   "reasons": [
+    {
+     "tag": "not_seen:different_pattern",
+     "k": 968,
+     "n": 1623,
+     "shrunk": 0.591,
+     "wilson95": [
+      0.572,
+      0.62
+     ]
+    },
+    {
+     "tag": "late",
+     "k": 426,
+     "n": 1623,
+     "shrunk": 0.26,
+     "wilson95": [
+      0.242,
+      0.284
+     ]
+    },
+    {
+     "tag": "not_seen:near_miss",
+     "k": 168,
+     "n": 1623,
+     "shrunk": 0.103,
+     "wilson95": [
+      0.09,
+      0.119
+     ]
+    }
+   ]
+  },
+  {
+   "tf": "4h",
+   "engine": "H-PB1",
+   "regime": "range",
+   "n": 1680,
+   "status": "ok",
+   "missRate": 0.948,
+   "reasons": [
+    {
+     "tag": "not_seen:different_pattern",
+     "k": 829,
+     "n": 1680,
+     "shrunk": 0.498,
+     "wilson95": [
+      0.47,
+      0.517
+     ]
+    },
+    {
+     "tag": "late",
+     "k": 354,
+     "n": 1680,
+     "shrunk": 0.213,
+     "wilson95": [
+      0.192,
+      0.231
+     ]
+    },
+    {
+     "tag": "not_seen:near_miss",
+     "k": 157,
+     "n": 1680,
+     "shrunk": 0.094,
+     "wilson95": [
+      0.08,
+      0.108
+     ]
+    }
+   ]
+  },
+  {
+   "tf": "4h",
+   "engine": "H-PB1",
+   "regime": "unknown",
+   "n": 0,
+   "status": "insufficient sample",
+   "missRate": null,
+   "reasons": []
+  },
+  {
+   "tf": "4h",
+   "engine": "H-VT1",
+   "regime": "all",
+   "n": 3303,
+   "status": "ok",
+   "missRate": 0.953,
+   "reasons": [
+    {
+     "tag": "not_seen:different_pattern",
+     "k": 1675,
+     "n": 3303,
+     "shrunk": 0.507,
+     "wilson95": [
+      0.49,
+      0.524
+     ]
+    },
+    {
+     "tag": "late",
+     "k": 1029,
+     "n": 3303,
+     "shrunk": 0.312,
+     "wilson95": [
+      0.296,
+      0.328
+     ]
+    },
+    {
+     "tag": "not_seen:near_miss",
+     "k": 429,
+     "n": 3303,
+     "shrunk": 0.13,
+     "wilson95": [
+      0.119,
+      0.142
+     ]
+    }
+   ]
+  },
+  {
+   "tf": "4h",
+   "engine": "H-VT1",
+   "regime": "trend",
+   "n": 1623,
+   "status": "ok",
+   "missRate": 0.952,
+   "reasons": [
+    {
+     "tag": "not_seen:different_pattern",
+     "k": 926,
+     "n": 1623,
+     "shrunk": 0.564,
+     "wilson95": [
+      0.546,
+      0.594
+     ]
+    },
+    {
+     "tag": "late",
+     "k": 429,
+     "n": 1623,
+     "shrunk": 0.269,
+     "wilson95": [
+      0.243,
+      0.286
+     ]
+    },
+    {
+     "tag": "not_seen:near_miss",
+     "k": 179,
+     "n": 1623,
+     "shrunk": 0.112,
+     "wilson95": [
+      0.096,
+      0.126
+     ]
+    }
+   ]
+  },
+  {
+   "tf": "4h",
+   "engine": "H-VT1",
+   "regime": "range",
+   "n": 1680,
+   "status": "ok",
+   "missRate": 0.955,
+   "reasons": [
+    {
+     "tag": "not_seen:different_pattern",
+     "k": 749,
+     "n": 1680,
+     "shrunk": 0.452,
+     "wilson95": [
+      0.422,
+      0.47
+     ]
+    },
+    {
+     "tag": "late",
+     "k": 600,
+     "n": 1680,
+     "shrunk": 0.353,
+     "wilson95": [
+      0.335,
+      0.38
+     ]
+    },
+    {
+     "tag": "not_seen:near_miss",
+     "k": 250,
+     "n": 1680,
+     "shrunk": 0.147,
+     "wilson95": [
+      0.133,
+      0.167
+     ]
+    }
+   ]
+  },
+  {
+   "tf": "4h",
+   "engine": "H-VT1",
+   "regime": "unknown",
+   "n": 0,
+   "status": "insufficient sample",
+   "missRate": null,
+   "reasons": []
+  },
+  {
+   "tf": "4h",
+   "engine": "squeeze",
+   "regime": "all",
+   "n": 3303,
+   "status": "ok",
+   "missRate": 0.966,
+   "reasons": [
+    {
+     "tag": "not_seen:different_pattern",
+     "k": 1699,
+     "n": 3303,
+     "shrunk": 0.514,
+     "wilson95": [
+      0.497,
+      0.531
+     ]
+    },
+    {
+     "tag": "late",
+     "k": 1052,
+     "n": 3303,
+     "shrunk": 0.318,
+     "wilson95": [
+      0.303,
+      0.335
+     ]
+    },
+    {
+     "tag": "not_seen:near_miss",
+     "k": 424,
+     "n": 3303,
+     "shrunk": 0.128,
+     "wilson95": [
+      0.117,
+      0.14
+     ]
+    }
+   ]
+  },
+  {
+   "tf": "4h",
+   "engine": "squeeze",
+   "regime": "trend",
+   "n": 1623,
+   "status": "ok",
+   "missRate": 0.978,
+   "reasons": [
+    {
+     "tag": "not_seen:different_pattern",
+     "k": 1046,
+     "n": 1623,
+     "shrunk": 0.631,
+     "wilson95": [
+      0.621,
+      0.667
+     ]
+    },
+    {
+     "tag": "late",
+     "k": 359,
+     "n": 1623,
+     "shrunk": 0.231,
+     "wilson95": [
+      0.202,
+      0.242
+     ]
+    },
+    {
+     "tag": "not_seen:near_miss",
+     "k": 173,
+     "n": 1623,
+     "shrunk": 0.109,
+     "wilson95": [
+      0.092,
+      0.123
+     ]
+    }
+   ]
+  },
+  {
+   "tf": "4h",
+   "engine": "squeeze",
+   "regime": "range",
+   "n": 1680,
+   "status": "ok",
+   "missRate": 0.954,
+   "reasons": [
+    {
+     "tag": "late",
+     "k": 693,
+     "n": 1680,
+     "shrunk": 0.403,
+     "wilson95": [
+      0.389,
+      0.436
+     ]
+    },
+    {
+     "tag": "not_seen:different_pattern",
+     "k": 653,
+     "n": 1680,
+     "shrunk": 0.401,
+     "wilson95": [
+      0.366,
+      0.412
+     ]
+    },
+    {
+     "tag": "not_seen:near_miss",
+     "k": 251,
+     "n": 1680,
+     "shrunk": 0.147,
+     "wilson95": [
+      0.133,
+      0.167
+     ]
+    }
+   ]
+  },
+  {
+   "tf": "4h",
+   "engine": "squeeze",
+   "regime": "unknown",
+   "n": 0,
+   "status": "insufficient sample",
+   "missRate": null,
+   "reasons": []
+  },
+  {
+   "tf": "4h",
+   "engine": "breakout",
+   "regime": "all",
+   "n": 3303,
+   "status": "ok",
+   "missRate": 0.99,
+   "reasons": [
+    {
+     "tag": "not_seen:different_pattern",
+     "k": 1494,
+     "n": 3303,
+     "shrunk": 0.452,
+     "wilson95": [
+      0.435,
+      0.469
+     ]
+    },
+    {
+     "tag": "late",
+     "k": 1192,
+     "n": 3303,
+     "shrunk": 0.361,
+     "wilson95": [
+      0.345,
+      0.377
+     ]
+    },
+    {
+     "tag": "not_seen:near_miss",
+     "k": 484,
+     "n": 3303,
+     "shrunk": 0.147,
+     "wilson95": [
+      0.135,
+      0.159
+     ]
+    }
+   ]
+  },
+  {
+   "tf": "4h",
+   "engine": "breakout",
+   "regime": "trend",
+   "n": 1623,
+   "status": "ok",
+   "missRate": 0.989,
+   "reasons": [
+    {
+     "tag": "not_seen:different_pattern",
+     "k": 888,
+     "n": 1623,
+     "shrunk": 0.538,
+     "wilson95": [
+      0.523,
+      0.571
+     ]
+    },
+    {
+     "tag": "late",
+     "k": 491,
+     "n": 1623,
+     "shrunk": 0.308,
+     "wilson95": [
+      0.281,
+      0.325
+     ]
+    },
+    {
+     "tag": "not_seen:near_miss",
+     "k": 185,
+     "n": 1623,
+     "shrunk": 0.117,
+     "wilson95": [
+      0.099,
+      0.13
+     ]
+    }
+   ]
+  },
+  {
+   "tf": "4h",
+   "engine": "breakout",
+   "regime": "range",
+   "n": 1680,
+   "status": "ok",
+   "missRate": 0.992,
+   "reasons": [
+    {
+     "tag": "late",
+     "k": 701,
+     "n": 1680,
+     "shrunk": 0.412,
+     "wilson95": [
+      0.394,
+      0.441
+     ]
+    },
+    {
+     "tag": "not_seen:different_pattern",
+     "k": 606,
+     "n": 1680,
+     "shrunk": 0.37,
+     "wilson95": [
+      0.338,
+      0.384
+     ]
+    },
+    {
+     "tag": "not_seen:near_miss",
+     "k": 299,
+     "n": 1680,
+     "shrunk": 0.175,
+     "wilson95": [
+      0.16,
+      0.197
+     ]
+    }
+   ]
+  },
+  {
+   "tf": "4h",
+   "engine": "breakout",
+   "regime": "unknown",
+   "n": 0,
+   "status": "insufficient sample",
+   "missRate": null,
+   "reasons": []
+  }
+ ]
+}

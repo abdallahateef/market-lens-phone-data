@@ -1,0 +1,49 @@
+{
+ "month": "2026-12",
+ "descriptive": true,
+ "rulesTried": 141,
+ "rows": [
+  {
+   "engine": "revpro@1",
+   "market": "crypto",
+   "tf": "4h",
+   "windowKind": "forward",
+   "n": 0,
+   "meanR": 0,
+   "ci95": [
+    0,
+    0
+   ],
+   "pf": null,
+   "totalR": 0,
+   "maxDrawdownR": 0,
+   "top3Share": null,
+   "timeInTradeBars": 0,
+   "sampleOk": false
+  },
+  {
+   "engine": "revpro@1",
+   "market": "crypto",
+   "tf": "15m",
+   "windowKind": "forward",
+   "n": 0,
+   "meanR": 0,
+   "ci95": [
+    0,
+    0
+   ],
+   "pf": null,
+   "totalR": 0,
+   "maxDrawdownR": 0,
+   "top3Share": null,
+   "timeInTradeBars": 0,
+   "sampleOk": false
+  }
+ ],
+ "asOf": 1796922312151,
+ "notes": [
+  "Descriptive only. No row decides anything.",
+  "Forward rows start 2026-12-07; the forward appender (Chunk S) is not yet writing closed trades.",
+  "Validation (reused) rows (2024-07-01 → 2026-12-07) are not computed in this run."
+ ]
+}

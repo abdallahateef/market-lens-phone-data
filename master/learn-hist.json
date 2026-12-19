@@ -1,0 +1,745 @@
+{
+ "version": "learn-hist@1",
+ "generatedAt": "2026-12-10T20:40:13.247Z",
+ "label": "past, not odds",
+ "window": "history (validation reused + H-C spent)",
+ "minN": 30,
+ "notes": [
+  "Descriptive. Training data only. Not forward evidence. Not odds."
+ ],
+ "noteVersion": "hist-postmortem@1",
+ "cells": [
+  {
+   "engine": "H-PB1",
+   "cell": "trend",
+   "window": "history",
+   "n": 704,
+   "status": "ok",
+   "tags": {
+    "trigger_never_held": {
+     "k": 179,
+     "shrunk": 0.241,
+     "wilson95": [
+      0.223,
+      0.288
+     ]
+    },
+    "stop_too_tight_vs_noise": {
+     "k": 1,
+     "shrunk": 0.001,
+     "wilson95": [
+      0,
+      0.008
+     ]
+    },
+    "room_gone_before_t1": {
+     "k": 0,
+     "shrunk": 0,
+     "wilson95": [
+      0,
+      0.005
+     ]
+    },
+    "regime_flipped_in_trade": {
+     "k": 239,
+     "shrunk": 0.309,
+     "wilson95": [
+      0.305,
+      0.375
+     ]
+    },
+    "vol_spike_stopped_out": {
+     "k": 0,
+     "shrunk": 0,
+     "wilson95": [
+      0,
+      0.005
+     ]
+    },
+    "no_clear_failure": {
+     "k": 285,
+     "shrunk": 0.448,
+     "wilson95": [
+      0.369,
+      0.442
+     ]
+    }
+   }
+  },
+  {
+   "engine": "H-PB1",
+   "cell": "range",
+   "window": "history",
+   "n": 4813,
+   "status": "ok",
+   "tags": {
+    "trigger_never_held": {
+     "k": 877,
+     "shrunk": 0.183,
+     "wilson95": [
+      0.172,
+      0.193
+     ]
+    },
+    "stop_too_tight_vs_noise": {
+     "k": 3,
+     "shrunk": 0.001,
+     "wilson95": [
+      0,
+      0.002
+     ]
+    },
+    "room_gone_before_t1": {
+     "k": 0,
+     "shrunk": 0,
+     "wilson95": [
+      0,
+      0.001
+     ]
+    },
+    "regime_flipped_in_trade": {
+     "k": 809,
+     "shrunk": 0.169,
+     "wilson95": [
+      0.158,
+      0.179
+     ]
+    },
+    "vol_spike_stopped_out": {
+     "k": 0,
+     "shrunk": 0,
+     "wilson95": [
+      0,
+      0.001
+     ]
+    },
+    "no_clear_failure": {
+     "k": 3124,
+     "shrunk": 0.648,
+     "wilson95": [
+      0.635,
+      0.662
+     ]
+    }
+   }
+  },
+  {
+   "engine": "H-PB1",
+   "cell": "unknown",
+   "window": "history",
+   "n": 0,
+   "status": "insufficient sample",
+   "tags": null
+  },
+  {
+   "engine": "H-VT1",
+   "cell": "trend",
+   "window": "history",
+   "n": 1313,
+   "status": "ok",
+   "tags": {
+    "trigger_never_held": {
+     "k": 315,
+     "shrunk": 0.24,
+     "wilson95": [
+      0.218,
+      0.264
+     ]
+    },
+    "stop_too_tight_vs_noise": {
+     "k": 4,
+     "shrunk": 0.003,
+     "wilson95": [
+      0.001,
+      0.008
+     ]
+    },
+    "room_gone_before_t1": {
+     "k": 0,
+     "shrunk": 0,
+     "wilson95": [
+      0,
+      0.003
+     ]
+    },
+    "regime_flipped_in_trade": {
+     "k": 456,
+     "shrunk": 0.338,
+     "wilson95": [
+      0.322,
+      0.373
+     ]
+    },
+    "vol_spike_stopped_out": {
+     "k": 0,
+     "shrunk": 0,
+     "wilson95": [
+      0,
+      0.003
+     ]
+    },
+    "no_clear_failure": {
+     "k": 538,
+     "shrunk": 0.419,
+     "wilson95": [
+      0.383,
+      0.437
+     ]
+    }
+   }
+  },
+  {
+   "engine": "H-VT1",
+   "cell": "range",
+   "window": "history",
+   "n": 1224,
+   "status": "ok",
+   "tags": {
+    "trigger_never_held": {
+     "k": 301,
+     "shrunk": 0.246,
+     "wilson95": [
+      0.223,
+      0.271
+     ]
+    },
+    "stop_too_tight_vs_noise": {
+     "k": 2,
+     "shrunk": 0.002,
+     "wilson95": [
+      0,
+      0.006
+     ]
+    },
+    "room_gone_before_t1": {
+     "k": 0,
+     "shrunk": 0,
+     "wilson95": [
+      0,
+      0.003
+     ]
+    },
+    "regime_flipped_in_trade": {
+     "k": 230,
+     "shrunk": 0.198,
+     "wilson95": [
+      0.167,
+      0.211
+     ]
+    },
+    "vol_spike_stopped_out": {
+     "k": 0,
+     "shrunk": 0,
+     "wilson95": [
+      0,
+      0.003
+     ]
+    },
+    "no_clear_failure": {
+     "k": 691,
+     "shrunk": 0.554,
+     "wilson95": [
+      0.537,
+      0.592
+     ]
+    }
+   }
+  },
+  {
+   "engine": "H-VT1",
+   "cell": "unknown",
+   "window": "history",
+   "n": 0,
+   "status": "insufficient sample",
+   "tags": null
+  },
+  {
+   "engine": "RP",
+   "cell": "trend",
+   "window": "history",
+   "n": 819,
+   "status": "ok",
+   "tags": {
+    "trigger_never_held": {
+     "k": 182,
+     "shrunk": 0.212,
+     "wilson95": [
+      0.195,
+      0.252
+     ]
+    },
+    "stop_too_tight_vs_noise": {
+     "k": 1,
+     "shrunk": 0.001,
+     "wilson95": [
+      0,
+      0.007
+     ]
+    },
+    "room_gone_before_t1": {
+     "k": 0,
+     "shrunk": 0,
+     "wilson95": [
+      0,
+      0.005
+     ]
+    },
+    "regime_flipped_in_trade": {
+     "k": 490,
+     "shrunk": 0.587,
+     "wilson95": [
+      0.564,
+      0.631
+     ]
+    },
+    "vol_spike_stopped_out": {
+     "k": 1,
+     "shrunk": 0.001,
+     "wilson95": [
+      0,
+      0.007
+     ]
+    },
+    "no_clear_failure": {
+     "k": 145,
+     "shrunk": 0.199,
+     "wilson95": [
+      0.152,
+      0.205
+     ]
+    }
+   }
+  },
+  {
+   "engine": "RP",
+   "cell": "range",
+   "window": "history",
+   "n": 12239,
+   "status": "ok",
+   "tags": {
+    "trigger_never_held": {
+     "k": 1951,
+     "shrunk": 0.159,
+     "wilson95": [
+      0.153,
+      0.166
+     ]
+    },
+    "stop_too_tight_vs_noise": {
+     "k": 1,
+     "shrunk": 0,
+     "wilson95": [
+      0,
+      0
+     ]
+    },
+    "room_gone_before_t1": {
+     "k": 0,
+     "shrunk": 0,
+     "wilson95": [
+      0,
+      0
+     ]
+    },
+    "regime_flipped_in_trade": {
+     "k": 6487,
+     "shrunk": 0.53,
+     "wilson95": [
+      0.521,
+      0.539
+     ]
+    },
+    "vol_spike_stopped_out": {
+     "k": 32,
+     "shrunk": 0.003,
+     "wilson95": [
+      0.002,
+      0.004
+     ]
+    },
+    "no_clear_failure": {
+     "k": 3768,
+     "shrunk": 0.308,
+     "wilson95": [
+      0.3,
+      0.316
+     ]
+    }
+   }
+  },
+  {
+   "engine": "RP",
+   "cell": "unknown",
+   "window": "history",
+   "n": 0,
+   "status": "insufficient sample",
+   "tags": null
+  },
+  {
+   "engine": "breakout",
+   "cell": "trend",
+   "window": "history",
+   "n": 1431,
+   "status": "ok",
+   "tags": {
+    "trigger_never_held": {
+     "k": 345,
+     "shrunk": 0.241,
+     "wilson95": [
+      0.22,
+      0.264
+     ]
+    },
+    "stop_too_tight_vs_noise": {
+     "k": 0,
+     "shrunk": 0,
+     "wilson95": [
+      0,
+      0.003
+     ]
+    },
+    "room_gone_before_t1": {
+     "k": 0,
+     "shrunk": 0,
+     "wilson95": [
+      0,
+      0.003
+     ]
+    },
+    "regime_flipped_in_trade": {
+     "k": 467,
+     "shrunk": 0.317,
+     "wilson95": [
+      0.303,
+      0.351
+     ]
+    },
+    "vol_spike_stopped_out": {
+     "k": 0,
+     "shrunk": 0,
+     "wilson95": [
+      0,
+      0.003
+     ]
+    },
+    "no_clear_failure": {
+     "k": 619,
+     "shrunk": 0.442,
+     "wilson95": [
+      0.407,
+      0.458
+     ]
+    }
+   }
+  },
+  {
+   "engine": "breakout",
+   "cell": "range",
+   "window": "history",
+   "n": 916,
+   "status": "ok",
+   "tags": {
+    "trigger_never_held": {
+     "k": 217,
+     "shrunk": 0.237,
+     "wilson95": [
+      0.21,
+      0.265
+     ]
+    },
+    "stop_too_tight_vs_noise": {
+     "k": 0,
+     "shrunk": 0,
+     "wilson95": [
+      0,
+      0.004
+     ]
+    },
+    "room_gone_before_t1": {
+     "k": 0,
+     "shrunk": 0,
+     "wilson95": [
+      0,
+      0.004
+     ]
+    },
+    "regime_flipped_in_trade": {
+     "k": 96,
+     "shrunk": 0.127,
+     "wilson95": [
+      0.087,
+      0.126
+     ]
+    },
+    "vol_spike_stopped_out": {
+     "k": 0,
+     "shrunk": 0,
+     "wilson95": [
+      0,
+      0.004
+     ]
+    },
+    "no_clear_failure": {
+     "k": 603,
+     "shrunk": 0.636,
+     "wilson95": [
+      0.627,
+      0.688
+     ]
+    }
+   }
+  },
+  {
+   "engine": "breakout",
+   "cell": "unknown",
+   "window": "history",
+   "n": 0,
+   "status": "insufficient sample",
+   "tags": null
+  },
+  {
+   "engine": "squeeze",
+   "cell": "trend",
+   "window": "history",
+   "n": 2135,
+   "status": "ok",
+   "tags": {
+    "trigger_never_held": {
+     "k": 637,
+     "shrunk": 0.298,
+     "wilson95": [
+      0.279,
+      0.318
+     ]
+    },
+    "stop_too_tight_vs_noise": {
+     "k": 1,
+     "shrunk": 0,
+     "wilson95": [
+      0,
+      0.003
+     ]
+    },
+    "room_gone_before_t1": {
+     "k": 0,
+     "shrunk": 0,
+     "wilson95": [
+      0,
+      0.002
+     ]
+    },
+    "regime_flipped_in_trade": {
+     "k": 670,
+     "shrunk": 0.305,
+     "wilson95": [
+      0.294,
+      0.334
+     ]
+    },
+    "vol_spike_stopped_out": {
+     "k": 1,
+     "shrunk": 0,
+     "wilson95": [
+      0,
+      0.003
+     ]
+    },
+    "no_clear_failure": {
+     "k": 826,
+     "shrunk": 0.396,
+     "wilson95": [
+      0.366,
+      0.408
+     ]
+    }
+   }
+  },
+  {
+   "engine": "squeeze",
+   "cell": "range",
+   "window": "history",
+   "n": 3453,
+   "status": "ok",
+   "tags": {
+    "trigger_never_held": {
+     "k": 1022,
+     "shrunk": 0.296,
+     "wilson95": [
+      0.281,
+      0.311
+     ]
+    },
+    "stop_too_tight_vs_noise": {
+     "k": 3,
+     "shrunk": 0.001,
+     "wilson95": [
+      0,
+      0.003
+     ]
+    },
+    "room_gone_before_t1": {
+     "k": 0,
+     "shrunk": 0,
+     "wilson95": [
+      0,
+      0.001
+     ]
+    },
+    "regime_flipped_in_trade": {
+     "k": 429,
+     "shrunk": 0.128,
+     "wilson95": [
+      0.114,
+      0.136
+     ]
+    },
+    "vol_spike_stopped_out": {
+     "k": 0,
+     "shrunk": 0,
+     "wilson95": [
+      0,
+      0.001
+     ]
+    },
+    "no_clear_failure": {
+     "k": 1999,
+     "shrunk": 0.575,
+     "wilson95": [
+      0.562,
+      0.595
+     ]
+    }
+   }
+  },
+  {
+   "engine": "squeeze",
+   "cell": "unknown",
+   "window": "history",
+   "n": 0,
+   "status": "insufficient sample",
+   "tags": null
+  },
+  {
+   "engine": "trend_ride",
+   "cell": "trend",
+   "window": "history",
+   "n": 53,
+   "status": "ok",
+   "tags": {
+    "trigger_never_held": {
+     "k": 6,
+     "shrunk": 0.135,
+     "wilson95": [
+      0.053,
+      0.226
+     ]
+    },
+    "stop_too_tight_vs_noise": {
+     "k": 0,
+     "shrunk": 0,
+     "wilson95": [
+      0,
+      0.068
+     ]
+    },
+    "room_gone_before_t1": {
+     "k": 0,
+     "shrunk": 0,
+     "wilson95": [
+      0,
+      0.068
+     ]
+    },
+    "regime_flipped_in_trade": {
+     "k": 33,
+     "shrunk": 0.404,
+     "wilson95": [
+      0.488,
+      0.741
+     ]
+    },
+    "vol_spike_stopped_out": {
+     "k": 0,
+     "shrunk": 0,
+     "wilson95": [
+      0,
+      0.068
+     ]
+    },
+    "no_clear_failure": {
+     "k": 14,
+     "shrunk": 0.461,
+     "wilson95": [
+      0.164,
+      0.396
+     ]
+    }
+   }
+  },
+  {
+   "engine": "trend_ride",
+   "cell": "range",
+   "window": "history",
+   "n": 103,
+   "status": "ok",
+   "tags": {
+    "trigger_never_held": {
+     "k": 16,
+     "shrunk": 0.146,
+     "wilson95": [
+      0.098,
+      0.238
+     ]
+    },
+    "stop_too_tight_vs_noise": {
+     "k": 0,
+     "shrunk": 0,
+     "wilson95": [
+      0,
+      0.036
+     ]
+    },
+    "room_gone_before_t1": {
+     "k": 0,
+     "shrunk": 0,
+     "wilson95": [
+      0,
+      0.036
+     ]
+    },
+    "regime_flipped_in_trade": {
+     "k": 20,
+     "shrunk": 0.287,
+     "wilson95": [
+      0.129,
+      0.281
+     ]
+    },
+    "vol_spike_stopped_out": {
+     "k": 0,
+     "shrunk": 0,
+     "wilson95": [
+      0,
+      0.036
+     ]
+    },
+    "no_clear_failure": {
+     "k": 67,
+     "shrunk": 0.567,
+     "wilson95": [
+      0.555,
+      0.736
+     ]
+    }
+   }
+  },
+  {
+   "engine": "trend_ride",
+   "cell": "unknown",
+   "window": "history",
+   "n": 0,
+   "status": "insufficient sample",
+   "tags": null
+  }
+ ]
+}

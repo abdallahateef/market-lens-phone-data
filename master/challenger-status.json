@@ -1,0 +1,23 @@
+{
+  "trial": "#143",
+  "challenger": "SEL-M5",
+  "preregistered": true,
+  "controlCandidates": 0,
+  "controlClosed": 0,
+  "pairedBars": 0,
+  "judgement": {
+    "schema": "sel-m5-judgement@1",
+    "trial": "#143",
+    "challenger": "SEL-M5",
+    "shadow": true,
+    "affectsVerdict": false,
+    "affectsSelector": false,
+    "n": 0,
+    "status": "collecting",
+    "call": "collecting (n 0 of 150); no call",
+    "meanDiffR": null,
+    "ciTwoSided98": null,
+    "mdeAt80R": null,
+    "passed": null
+  }
+}

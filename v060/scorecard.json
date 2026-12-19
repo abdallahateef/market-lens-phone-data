@@ -1,0 +1,721 @@
+{
+ "version": "scorecard@v060",
+ "generatedAt": "2026-12-19T19:47:21.193Z",
+ "evidenceEpoch": "2026-12-11T00:00:00Z",
+ "forwardFrom": "2026-12-11T00:00:00Z",
+ "descriptive": true,
+ "labels": {
+  "forward": "forward (live ledger)",
+  "history": "history (validation reused)",
+  "history_rank": "history rank (past, not odds)"
+ },
+ "minN": 30,
+ "shrinkK": 100,
+ "promotionCheckN": 60,
+ "rows": [
+  {
+   "engine": "RP",
+   "windows": {
+    "validation_reused": {
+     "window": "validation_reused",
+     "status": "ok",
+     "n": 1024,
+     "totalR": 170.068,
+     "meanR": 0.166,
+     "pf": 1.333,
+     "winPct": 30.176,
+     "maxDrawdownR": 60.435,
+     "longestLosingStreak": 36,
+     "ci95WeekMean": [
+      -0.039,
+      0.402
+     ]
+    },
+    "hc_clean": {
+     "window": "hc_clean",
+     "status": "ok",
+     "n": 12034,
+     "totalR": -793.756,
+     "meanR": -0.066,
+     "pf": 0.868,
+     "winPct": 22.644,
+     "maxDrawdownR": 1045.078,
+     "longestLosingStreak": 55,
+     "ci95WeekMean": [
+      -0.164,
+      0.045
+     ]
+    },
+    "forward_live": {
+     "window": "forward_live",
+     "status": "not run",
+     "n": 0,
+     "totalR": null,
+     "meanR": null,
+     "pf": null,
+     "winPct": null,
+     "maxDrawdownR": null,
+     "longestLosingStreak": null,
+     "ci95WeekMean": null
+    }
+   },
+   "forwardScore": null,
+   "forwardShrunkMeanR": null,
+   "forwardCi95": null,
+   "forwardRank": null,
+   "promotionCheck": "promotion check at n 60: not yet (forward n 0 of 60)",
+   "historyRank": 1,
+   "historyMeanR": 0.166,
+   "historyN": 1024,
+   "historyCi95": [
+    -0.039,
+    0.402
+   ],
+   "historyPooledMeanR": 0.166,
+   "historyPooledN": 1024,
+   "inSample": false,
+   "inSampleLabel": null,
+   "hcEdgeVsRandom": {
+    "trial": 142,
+    "n": 12034,
+    "weeks": 404,
+    "rpMeanR": -0.066,
+    "randomMeanR": -0.061,
+    "diffR": -0.005,
+    "ci": [
+     -0.124,
+     0.12
+    ],
+    "status": "fail",
+    "source": "engine/data/holdout/results-142.json"
+   },
+   "bestForwardScoreSoFar": null,
+   "targetToBeat": null,
+   "targetLeader": null,
+   "forwardStreak": 0,
+   "pilot": {
+    "label": "v0.6 pilot (pre-epoch)",
+    "forwardN": 0
+   },
+   "forwardEvidence": {
+    "trial": "#136",
+    "closedDisplay": 1,
+    "source": "engine/data/v050/forward/H-RP-A.jsonl"
+   },
+   "notes": [
+    "forward: not run (n 0 of 30); no forward rank",
+    "history rank is validation (reused) only; the fresh-coin test (H-C, trial #142) did not confirm it: see hcEdgeVsRandom",
+    "forward n 0 here differs from the evidence reader (#136, 1, engine/data/v050/forward/H-RP-A.jsonl); both are shown"
+   ]
+  },
+  {
+   "engine": "H-PB1",
+   "windows": {
+    "validation_reused": {
+     "window": "validation_reused",
+     "status": "ok",
+     "n": 5517,
+     "totalR": 134.302,
+     "meanR": 0.024,
+     "pf": 1.043,
+     "winPct": 40.294,
+     "maxDrawdownR": 120.131,
+     "longestLosingStreak": 30,
+     "ci95WeekMean": [
+      -0.045,
+      0.092
+     ]
+    },
+    "hc_clean": {
+     "window": "hc_clean",
+     "status": "not run",
+     "n": 0,
+     "totalR": null,
+     "meanR": null,
+     "pf": null,
+     "winPct": null,
+     "maxDrawdownR": null,
+     "longestLosingStreak": null,
+     "ci95WeekMean": null
+    },
+    "forward_live": {
+     "window": "forward_live",
+     "status": "not run",
+     "n": 0,
+     "totalR": null,
+     "meanR": null,
+     "pf": null,
+     "winPct": null,
+     "maxDrawdownR": null,
+     "longestLosingStreak": null,
+     "ci95WeekMean": null
+    }
+   },
+   "forwardScore": null,
+   "forwardShrunkMeanR": null,
+   "forwardCi95": null,
+   "forwardRank": null,
+   "promotionCheck": "promotion check at n 60: not yet (forward n 0 of 60)",
+   "historyRank": 6,
+   "historyMeanR": 0.024,
+   "historyN": 5517,
+   "historyCi95": [
+    -0.045,
+    0.092
+   ],
+   "historyPooledMeanR": 0.024,
+   "historyPooledN": 5517,
+   "inSample": false,
+   "inSampleLabel": null,
+   "hcEdgeVsRandom": null,
+   "bestForwardScoreSoFar": null,
+   "targetToBeat": null,
+   "targetLeader": null,
+   "forwardStreak": 0,
+   "pilot": {
+    "label": "v0.6 pilot (pre-epoch)",
+    "forwardN": 0
+   },
+   "forwardEvidence": null,
+   "notes": [
+    "forward: not run (n 0 of 30); no forward rank",
+    "H-C: not run for this engine"
+   ]
+  },
+  {
+   "engine": "H-VT1",
+   "windows": {
+    "validation_reused": {
+     "window": "validation_reused",
+     "status": "ok",
+     "n": 2537,
+     "totalR": 225.902,
+     "meanR": 0.089,
+     "pf": 1.156,
+     "winPct": 39.141,
+     "maxDrawdownR": 127.949,
+     "longestLosingStreak": 29,
+     "ci95WeekMean": [
+      -0.025,
+      0.199
+     ]
+    },
+    "hc_clean": {
+     "window": "hc_clean",
+     "status": "not run",
+     "n": 0,
+     "totalR": null,
+     "meanR": null,
+     "pf": null,
+     "winPct": null,
+     "maxDrawdownR": null,
+     "longestLosingStreak": null,
+     "ci95WeekMean": null
+    },
+    "forward_live": {
+     "window": "forward_live",
+     "status": "not run",
+     "n": 0,
+     "totalR": null,
+     "meanR": null,
+     "pf": null,
+     "winPct": null,
+     "maxDrawdownR": null,
+     "longestLosingStreak": null,
+     "ci95WeekMean": null
+    }
+   },
+   "forwardScore": null,
+   "forwardShrunkMeanR": null,
+   "forwardCi95": null,
+   "forwardRank": null,
+   "promotionCheck": "promotion check at n 60: not yet (forward n 0 of 60)",
+   "historyRank": 4,
+   "historyMeanR": 0.089,
+   "historyN": 2537,
+   "historyCi95": [
+    -0.025,
+    0.199
+   ],
+   "historyPooledMeanR": 0.089,
+   "historyPooledN": 2537,
+   "inSample": false,
+   "inSampleLabel": null,
+   "hcEdgeVsRandom": null,
+   "bestForwardScoreSoFar": null,
+   "targetToBeat": null,
+   "targetLeader": null,
+   "forwardStreak": 0,
+   "pilot": {
+    "label": "v0.6 pilot (pre-epoch)",
+    "forwardN": 0
+   },
+   "forwardEvidence": {
+    "trial": "#138",
+    "closedDisplay": 4,
+    "source": "engine/data/v050/forward/H-VT1.jsonl"
+   },
+   "notes": [
+    "forward: not run (n 0 of 30); no forward rank",
+    "H-C: not run for this engine",
+    "forward n 0 here differs from the evidence reader (#138, 4, engine/data/v050/forward/H-VT1.jsonl); both are shown"
+   ]
+  },
+  {
+   "engine": "trend_ride",
+   "windows": {
+    "validation_reused": {
+     "window": "validation_reused",
+     "status": "ok",
+     "n": 156,
+     "totalR": 16.687,
+     "meanR": 0.107,
+     "pf": 1.27,
+     "winPct": 46.795,
+     "maxDrawdownR": 10.966,
+     "longestLosingStreak": 8,
+     "ci95WeekMean": [
+      -0.13,
+      0.354
+     ]
+    },
+    "hc_clean": {
+     "window": "hc_clean",
+     "status": "not run",
+     "n": 0,
+     "totalR": null,
+     "meanR": null,
+     "pf": null,
+     "winPct": null,
+     "maxDrawdownR": null,
+     "longestLosingStreak": null,
+     "ci95WeekMean": null
+    },
+    "forward_live": {
+     "window": "forward_live",
+     "status": "not run",
+     "n": 0,
+     "totalR": null,
+     "meanR": null,
+     "pf": null,
+     "winPct": null,
+     "maxDrawdownR": null,
+     "longestLosingStreak": null,
+     "ci95WeekMean": null
+    }
+   },
+   "forwardScore": null,
+   "forwardShrunkMeanR": null,
+   "forwardCi95": null,
+   "forwardRank": null,
+   "promotionCheck": "promotion check at n 60: not yet (forward n 0 of 60)",
+   "historyRank": 3,
+   "historyMeanR": 0.107,
+   "historyN": 156,
+   "historyCi95": [
+    -0.13,
+    0.354
+   ],
+   "historyPooledMeanR": 0.107,
+   "historyPooledN": 156,
+   "inSample": false,
+   "inSampleLabel": null,
+   "hcEdgeVsRandom": null,
+   "bestForwardScoreSoFar": null,
+   "targetToBeat": null,
+   "targetLeader": null,
+   "forwardStreak": 0,
+   "pilot": {
+    "label": "v0.6 pilot (pre-epoch)",
+    "forwardN": 0
+   },
+   "forwardEvidence": null,
+   "notes": [
+    "forward: not run (n 0 of 30); no forward rank",
+    "H-C: not run for this engine"
+   ]
+  },
+  {
+   "engine": "structure",
+   "windows": {
+    "validation_reused": {
+     "window": "validation_reused",
+     "status": "ok",
+     "n": 1336,
+     "totalR": 173.421,
+     "meanR": 0.13,
+     "pf": 1.191,
+     "winPct": 32.036,
+     "maxDrawdownR": 96.393,
+     "longestLosingStreak": 36,
+     "ci95WeekMean": [
+      -0.083,
+      0.362
+     ]
+    },
+    "hc_clean": {
+     "window": "hc_clean",
+     "status": "not run",
+     "n": 0,
+     "totalR": null,
+     "meanR": null,
+     "pf": null,
+     "winPct": null,
+     "maxDrawdownR": null,
+     "longestLosingStreak": null,
+     "ci95WeekMean": null
+    },
+    "forward_live": {
+     "window": "forward_live",
+     "status": "not run",
+     "n": 0,
+     "totalR": null,
+     "meanR": null,
+     "pf": null,
+     "winPct": null,
+     "maxDrawdownR": null,
+     "longestLosingStreak": null,
+     "ci95WeekMean": null
+    }
+   },
+   "forwardScore": null,
+   "forwardShrunkMeanR": null,
+   "forwardCi95": null,
+   "forwardRank": null,
+   "promotionCheck": "promotion check at n 60: not yet (forward n 0 of 60)",
+   "historyRank": 2,
+   "historyMeanR": 0.13,
+   "historyN": 1336,
+   "historyCi95": [
+    -0.083,
+    0.362
+   ],
+   "historyPooledMeanR": 0.13,
+   "historyPooledN": 1336,
+   "inSample": false,
+   "inSampleLabel": null,
+   "hcEdgeVsRandom": null,
+   "bestForwardScoreSoFar": null,
+   "targetToBeat": null,
+   "targetLeader": null,
+   "forwardStreak": 0,
+   "pilot": {
+    "label": "v0.6 pilot (pre-epoch)",
+    "forwardN": 0
+   },
+   "forwardEvidence": null,
+   "notes": [
+    "forward: not run (n 0 of 30); no forward rank",
+    "H-C: not run for this engine"
+   ]
+  },
+  {
+   "engine": "squeeze",
+   "windows": {
+    "validation_reused": {
+     "window": "validation_reused",
+     "status": "ok",
+     "n": 5588,
+     "totalR": 214.671,
+     "meanR": 0.038,
+     "pf": 1.059,
+     "winPct": 34.95,
+     "maxDrawdownR": 224.576,
+     "longestLosingStreak": 24,
+     "ci95WeekMean": [
+      -0.037,
+      0.118
+     ]
+    },
+    "hc_clean": {
+     "window": "hc_clean",
+     "status": "not run",
+     "n": 0,
+     "totalR": null,
+     "meanR": null,
+     "pf": null,
+     "winPct": null,
+     "maxDrawdownR": null,
+     "longestLosingStreak": null,
+     "ci95WeekMean": null
+    },
+    "forward_live": {
+     "window": "forward_live",
+     "status": "not run",
+     "n": 0,
+     "totalR": null,
+     "meanR": null,
+     "pf": null,
+     "winPct": null,
+     "maxDrawdownR": null,
+     "longestLosingStreak": null,
+     "ci95WeekMean": null
+    }
+   },
+   "forwardScore": null,
+   "forwardShrunkMeanR": null,
+   "forwardCi95": null,
+   "forwardRank": null,
+   "promotionCheck": "promotion check at n 60: not yet (forward n 0 of 60)",
+   "historyRank": 5,
+   "historyMeanR": 0.038,
+   "historyN": 5588,
+   "historyCi95": [
+    -0.037,
+    0.118
+   ],
+   "historyPooledMeanR": 0.038,
+   "historyPooledN": 5588,
+   "inSample": false,
+   "inSampleLabel": null,
+   "hcEdgeVsRandom": null,
+   "bestForwardScoreSoFar": null,
+   "targetToBeat": null,
+   "targetLeader": null,
+   "forwardStreak": 0,
+   "pilot": {
+    "label": "v0.6 pilot (pre-epoch)",
+    "forwardN": 0
+   },
+   "forwardEvidence": null,
+   "notes": [
+    "forward: not run (n 0 of 30); no forward rank",
+    "H-C: not run for this engine"
+   ]
+  },
+  {
+   "engine": "breakout",
+   "windows": {
+    "validation_reused": {
+     "window": "validation_reused",
+     "status": "ok",
+     "n": 2347,
+     "totalR": 34.803,
+     "meanR": 0.015,
+     "pf": 1.025,
+     "winPct": 40.094,
+     "maxDrawdownR": 67.11,
+     "longestLosingStreak": 16,
+     "ci95WeekMean": [
+      -0.051,
+      0.079
+     ]
+    },
+    "hc_clean": {
+     "window": "hc_clean",
+     "status": "not run",
+     "n": 0,
+     "totalR": null,
+     "meanR": null,
+     "pf": null,
+     "winPct": null,
+     "maxDrawdownR": null,
+     "longestLosingStreak": null,
+     "ci95WeekMean": null
+    },
+    "forward_live": {
+     "window": "forward_live",
+     "status": "not run",
+     "n": 0,
+     "totalR": null,
+     "meanR": null,
+     "pf": null,
+     "winPct": null,
+     "maxDrawdownR": null,
+     "longestLosingStreak": null,
+     "ci95WeekMean": null
+    }
+   },
+   "forwardScore": null,
+   "forwardShrunkMeanR": null,
+   "forwardCi95": null,
+   "forwardRank": null,
+   "promotionCheck": "promotion check at n 60: not yet (forward n 0 of 60)",
+   "historyRank": 7,
+   "historyMeanR": 0.015,
+   "historyN": 2347,
+   "historyCi95": [
+    -0.051,
+    0.079
+   ],
+   "historyPooledMeanR": 0.015,
+   "historyPooledN": 2347,
+   "inSample": false,
+   "inSampleLabel": null,
+   "hcEdgeVsRandom": null,
+   "bestForwardScoreSoFar": null,
+   "targetToBeat": null,
+   "targetLeader": null,
+   "forwardStreak": 0,
+   "pilot": {
+    "label": "v0.6 pilot (pre-epoch)",
+    "forwardN": 0
+   },
+   "forwardEvidence": null,
+   "notes": [
+    "forward: not run (n 0 of 30); no forward rank",
+    "H-C: not run for this engine"
+   ]
+  },
+  {
+   "engine": "Universal selector",
+   "windows": {
+    "validation_reused": {
+     "window": "validation_reused",
+     "status": "ok",
+     "n": 334,
+     "totalR": 147.656,
+     "meanR": 0.442,
+     "pf": 1.98,
+     "winPct": 38.922,
+     "maxDrawdownR": 18.595,
+     "longestLosingStreak": 11,
+     "ci95WeekMean": [
+      0.124,
+      0.819
+     ]
+    },
+    "hc_clean": {
+     "window": "hc_clean",
+     "status": "not run",
+     "n": 0,
+     "totalR": null,
+     "meanR": null,
+     "pf": null,
+     "winPct": null,
+     "maxDrawdownR": null,
+     "longestLosingStreak": null,
+     "ci95WeekMean": null
+    },
+    "forward_live": {
+     "window": "forward_live",
+     "status": "not run",
+     "n": 0,
+     "totalR": null,
+     "meanR": null,
+     "pf": null,
+     "winPct": null,
+     "maxDrawdownR": null,
+     "longestLosingStreak": null,
+     "ci95WeekMean": null
+    }
+   },
+   "forwardScore": null,
+   "forwardShrunkMeanR": null,
+   "forwardCi95": null,
+   "forwardRank": null,
+   "promotionCheck": "promotion check at n 60: not yet (forward n 0 of 60)",
+   "historyRank": null,
+   "historyMeanR": 0.442,
+   "historyN": 334,
+   "historyCi95": [
+    0.124,
+    0.819
+   ],
+   "historyPooledMeanR": 0.442,
+   "historyPooledN": 334,
+   "inSample": true,
+   "inSampleLabel": "in-sample (rules chosen on this window)",
+   "hcEdgeVsRandom": null,
+   "bestForwardScoreSoFar": null,
+   "targetToBeat": null,
+   "targetLeader": null,
+   "forwardStreak": 0,
+   "pilot": {
+    "label": "v0.6 pilot (pre-epoch)",
+    "forwardN": 0
+   },
+   "forwardEvidence": null,
+   "notes": [
+    "forward: not run (n 0 of 30); no forward rank",
+    "H-C: not run for this engine",
+    "in-sample (rules chosen on this window): its validation rows were used to set its rules or settings; no history rank"
+   ]
+  },
+  {
+   "engine": "lab adaptive",
+   "windows": {
+    "validation_reused": {
+     "window": "validation_reused",
+     "status": "ok",
+     "n": 10508,
+     "totalR": 18.49,
+     "meanR": 0.002,
+     "pf": 1.004,
+     "winPct": 43.253,
+     "maxDrawdownR": 223.886,
+     "longestLosingStreak": 26,
+     "ci95WeekMean": [
+      -0.049,
+      0.053
+     ]
+    },
+    "hc_clean": {
+     "window": "hc_clean",
+     "status": "not run",
+     "n": 0,
+     "totalR": null,
+     "meanR": null,
+     "pf": null,
+     "winPct": null,
+     "maxDrawdownR": null,
+     "longestLosingStreak": null,
+     "ci95WeekMean": null
+    },
+    "forward_live": {
+     "window": "forward_live",
+     "status": "not run",
+     "n": 0,
+     "totalR": null,
+     "meanR": null,
+     "pf": null,
+     "winPct": null,
+     "maxDrawdownR": null,
+     "longestLosingStreak": null,
+     "ci95WeekMean": null
+    }
+   },
+   "forwardScore": null,
+   "forwardShrunkMeanR": null,
+   "forwardCi95": null,
+   "forwardRank": null,
+   "promotionCheck": "promotion check at n 60: not yet (forward n 0 of 60)",
+   "historyRank": null,
+   "historyMeanR": 0.002,
+   "historyN": 10508,
+   "historyCi95": [
+    -0.049,
+    0.053
+   ],
+   "historyPooledMeanR": 0.002,
+   "historyPooledN": 10508,
+   "inSample": true,
+   "inSampleLabel": "in-sample (settings tuned on this window)",
+   "hcEdgeVsRandom": null,
+   "bestForwardScoreSoFar": null,
+   "targetToBeat": null,
+   "targetLeader": null,
+   "forwardStreak": 0,
+   "pilot": {
+    "label": "v0.6 pilot (pre-epoch)",
+    "forwardN": 0
+   },
+   "forwardEvidence": null,
+   "notes": [
+    "forward: not run (n 0 of 30); no forward rank",
+    "H-C: not run for this engine",
+    "in-sample (settings tuned on this window): its validation rows were used to set its rules or settings; no history rank"
+   ]
+  }
+ ],
+ "notes": [
+  "Descriptive only. Nothing here changes a verdict, a stop, a target or a trade.",
+  "Forward rank: shrunk mean R (sum R / (n + 100)) with week-block 95 % CI, at forward n 30 or more. Promotion check at n 60.",
+  "Forward = signals from the display epoch 2026-12-11T00:00:00Z (clock B). Earlier rows are the \"v0.6 pilot (pre-epoch)\" tally: counted, never ranked or scored.",
+  "History rank: validation (reused) window only, the same window for every engine. In-sample rows carry their flag and take no history rank.",
+  "H-C (trial #142) is its own column. RP's edge vs matched random entries is shown with its interval.",
+  "Under n 30 a window reads 'insufficient sample' and carries no score and no rank.",
+  "Streak = consecutive most recent forward trades with R > 0. No odds are implied.",
+  "Universal selector validation window: universal@2 OOS rows (engine/data/universal/universal@2.oos.json)"
+ ]
+}

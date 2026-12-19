@@ -1,0 +1,465 @@
+{
+  "id": "selector-hist@1.ci",
+  "parent": "selector-hist@1",
+  "descriptive": true,
+  "shadow": true,
+  "verdictRole": "none",
+  "label": "past, not odds; history (validation reused + H-C spent)",
+  "interval": "week-block 95% bootstrap on the raw cell mean (not the shrunk expected R)",
+  "draws": 2000,
+  "seed": 20261211,
+  "trades": 29203,
+  "mismatches": [],
+  "cells": [
+    {
+      "engine": "H-PB1",
+      "cell": 0,
+      "label": "ER<0.1",
+      "n": 2069,
+      "nModel": 2069,
+      "rawMeanR": 0.012,
+      "rawMeanRModel": 0.012,
+      "weeks": 123,
+      "ci95": [
+        -0.061,
+        0.09
+      ],
+      "note": "week-block 95% CI on the raw mean"
+    },
+    {
+      "engine": "H-PB1",
+      "cell": 1,
+      "label": "ER 0.1–0.2",
+      "n": 1592,
+      "nModel": 1592,
+      "rawMeanR": 0.031,
+      "rawMeanRModel": 0.031,
+      "weeks": 123,
+      "ci95": [
+        -0.052,
+        0.12
+      ],
+      "note": "week-block 95% CI on the raw mean"
+    },
+    {
+      "engine": "H-PB1",
+      "cell": 2,
+      "label": "ER 0.2–0.3",
+      "n": 1152,
+      "nModel": 1152,
+      "rawMeanR": 0.051,
+      "rawMeanRModel": 0.051,
+      "weeks": 118,
+      "ci95": [
+        -0.047,
+        0.143
+      ],
+      "note": "week-block 95% CI on the raw mean"
+    },
+    {
+      "engine": "H-PB1",
+      "cell": 3,
+      "label": "ER 0.3–0.4",
+      "n": 535,
+      "nModel": 535,
+      "rawMeanR": -0.017,
+      "rawMeanRModel": -0.017,
+      "weeks": 112,
+      "ci95": [
+        -0.155,
+        0.113
+      ],
+      "note": "week-block 95% CI on the raw mean"
+    },
+    {
+      "engine": "H-PB1",
+      "cell": 4,
+      "label": "ER≥0.4",
+      "n": 169,
+      "nModel": 169,
+      "rawMeanR": 0.065,
+      "rawMeanRModel": 0.065,
+      "weeks": 78,
+      "ci95": [
+        -0.133,
+        0.291
+      ],
+      "note": "week-block 95% CI on the raw mean"
+    },
+    {
+      "engine": "H-VT1",
+      "cell": 0,
+      "label": "ER<0.1",
+      "n": 371,
+      "nModel": 371,
+      "rawMeanR": -0.011,
+      "rawMeanRModel": -0.011,
+      "weeks": 116,
+      "ci95": [
+        -0.183,
+        0.172
+      ],
+      "note": "week-block 95% CI on the raw mean"
+    },
+    {
+      "engine": "H-VT1",
+      "cell": 1,
+      "label": "ER 0.1–0.2",
+      "n": 409,
+      "nModel": 409,
+      "rawMeanR": -0.123,
+      "rawMeanRModel": -0.123,
+      "weeks": 119,
+      "ci95": [
+        -0.278,
+        0.066
+      ],
+      "note": "week-block 95% CI on the raw mean"
+    },
+    {
+      "engine": "H-VT1",
+      "cell": 2,
+      "label": "ER 0.2–0.3",
+      "n": 444,
+      "nModel": 444,
+      "rawMeanR": 0.061,
+      "rawMeanRModel": 0.061,
+      "weeks": 120,
+      "ci95": [
+        -0.092,
+        0.2
+      ],
+      "note": "week-block 95% CI on the raw mean"
+    },
+    {
+      "engine": "H-VT1",
+      "cell": 3,
+      "label": "ER 0.3–0.4",
+      "n": 434,
+      "nModel": 434,
+      "rawMeanR": 0.182,
+      "rawMeanRModel": 0.182,
+      "weeks": 117,
+      "ci95": [
+        0.015,
+        0.341
+      ],
+      "note": "week-block 95% CI on the raw mean"
+    },
+    {
+      "engine": "H-VT1",
+      "cell": 4,
+      "label": "ER≥0.4",
+      "n": 879,
+      "nModel": 879,
+      "rawMeanR": 0.199,
+      "rawMeanRModel": 0.199,
+      "weeks": 124,
+      "ci95": [
+        0.048,
+        0.353
+      ],
+      "note": "week-block 95% CI on the raw mean"
+    },
+    {
+      "engine": "RP",
+      "cell": 0,
+      "label": "ER<0.1",
+      "n": 5826,
+      "nModel": 5826,
+      "rawMeanR": -0.014,
+      "rawMeanRModel": -0.014,
+      "weeks": 375,
+      "ci95": [
+        -0.13,
+        0.113
+      ],
+      "note": "week-block 95% CI on the raw mean"
+    },
+    {
+      "engine": "RP",
+      "cell": 1,
+      "label": "ER 0.1–0.2",
+      "n": 4404,
+      "nModel": 4404,
+      "rawMeanR": -0.034,
+      "rawMeanRModel": -0.034,
+      "weeks": 369,
+      "ci95": [
+        -0.154,
+        0.1
+      ],
+      "note": "week-block 95% CI on the raw mean"
+    },
+    {
+      "engine": "RP",
+      "cell": 2,
+      "label": "ER 0.2–0.3",
+      "n": 2009,
+      "nModel": 2009,
+      "rawMeanR": -0.087,
+      "rawMeanRModel": -0.087,
+      "weeks": 314,
+      "ci95": [
+        -0.22,
+        0.062
+      ],
+      "note": "week-block 95% CI on the raw mean"
+    },
+    {
+      "engine": "RP",
+      "cell": 3,
+      "label": "ER 0.3–0.4",
+      "n": 637,
+      "nModel": 637,
+      "rawMeanR": -0.247,
+      "rawMeanRModel": -0.247,
+      "weeks": 191,
+      "ci95": [
+        -0.403,
+        -0.049
+      ],
+      "note": "week-block 95% CI on the raw mean"
+    },
+    {
+      "engine": "RP",
+      "cell": 4,
+      "label": "ER≥0.4",
+      "n": 182,
+      "nModel": 182,
+      "rawMeanR": -0.335,
+      "rawMeanRModel": -0.335,
+      "weeks": 75,
+      "ci95": [
+        -0.537,
+        -0.092
+      ],
+      "note": "week-block 95% CI on the raw mean"
+    },
+    {
+      "engine": "breakout",
+      "cell": 0,
+      "label": "ER<0.1",
+      "n": 24,
+      "nModel": 24,
+      "rawMeanR": 0.029,
+      "rawMeanRModel": 0.029,
+      "weeks": 21,
+      "ci95": [
+        -0.58,
+        0.699
+      ],
+      "note": "below the model floor (n 100): shown, not used"
+    },
+    {
+      "engine": "breakout",
+      "cell": 1,
+      "label": "ER 0.1–0.2",
+      "n": 304,
+      "nModel": 304,
+      "rawMeanR": 0.068,
+      "rawMeanRModel": 0.068,
+      "weeks": 107,
+      "ci95": [
+        -0.066,
+        0.201
+      ],
+      "note": "week-block 95% CI on the raw mean"
+    },
+    {
+      "engine": "breakout",
+      "cell": 2,
+      "label": "ER 0.2–0.3",
+      "n": 588,
+      "nModel": 588,
+      "rawMeanR": -0.116,
+      "rawMeanRModel": -0.116,
+      "weeks": 117,
+      "ci95": [
+        -0.222,
+        -0.014
+      ],
+      "note": "week-block 95% CI on the raw mean"
+    },
+    {
+      "engine": "breakout",
+      "cell": 3,
+      "label": "ER 0.3–0.4",
+      "n": 580,
+      "nModel": 580,
+      "rawMeanR": 0.137,
+      "rawMeanRModel": 0.137,
+      "weeks": 121,
+      "ci95": [
+        0.022,
+        0.253
+      ],
+      "note": "week-block 95% CI on the raw mean"
+    },
+    {
+      "engine": "breakout",
+      "cell": 4,
+      "label": "ER≥0.4",
+      "n": 851,
+      "nModel": 851,
+      "rawMeanR": 0.003,
+      "rawMeanRModel": 0.003,
+      "weeks": 123,
+      "ci95": [
+        -0.097,
+        0.104
+      ],
+      "note": "week-block 95% CI on the raw mean"
+    },
+    {
+      "engine": "squeeze",
+      "cell": 0,
+      "label": "ER<0.1",
+      "n": 265,
+      "nModel": 265,
+      "rawMeanR": 0.157,
+      "rawMeanRModel": 0.157,
+      "weeks": 100,
+      "ci95": [
+        -0.052,
+        0.37
+      ],
+      "note": "week-block 95% CI on the raw mean"
+    },
+    {
+      "engine": "squeeze",
+      "cell": 1,
+      "label": "ER 0.1–0.2",
+      "n": 1360,
+      "nModel": 1360,
+      "rawMeanR": -0.028,
+      "rawMeanRModel": -0.028,
+      "weeks": 124,
+      "ci95": [
+        -0.128,
+        0.078
+      ],
+      "note": "week-block 95% CI on the raw mean"
+    },
+    {
+      "engine": "squeeze",
+      "cell": 2,
+      "label": "ER 0.2–0.3",
+      "n": 1828,
+      "nModel": 1828,
+      "rawMeanR": 0.034,
+      "rawMeanRModel": 0.034,
+      "weeks": 126,
+      "ci95": [
+        -0.064,
+        0.129
+      ],
+      "note": "week-block 95% CI on the raw mean"
+    },
+    {
+      "engine": "squeeze",
+      "cell": 3,
+      "label": "ER 0.3–0.4",
+      "n": 1214,
+      "nModel": 1214,
+      "rawMeanR": 0.011,
+      "rawMeanRModel": 0.011,
+      "weeks": 124,
+      "ci95": [
+        -0.098,
+        0.118
+      ],
+      "note": "week-block 95% CI on the raw mean"
+    },
+    {
+      "engine": "squeeze",
+      "cell": 4,
+      "label": "ER≥0.4",
+      "n": 921,
+      "nModel": 921,
+      "rawMeanR": 0.147,
+      "rawMeanRModel": 0.147,
+      "weeks": 124,
+      "ci95": [
+        0.005,
+        0.294
+      ],
+      "note": "week-block 95% CI on the raw mean"
+    },
+    {
+      "engine": "trend_ride",
+      "cell": 0,
+      "label": "ER<0.1",
+      "n": 41,
+      "nModel": 41,
+      "rawMeanR": -0.077,
+      "rawMeanRModel": -0.077,
+      "weeks": 28,
+      "ci95": [
+        -0.386,
+        0.304
+      ],
+      "note": "below the model floor (n 100): shown, not used"
+    },
+    {
+      "engine": "trend_ride",
+      "cell": 1,
+      "label": "ER 0.1–0.2",
+      "n": 32,
+      "nModel": 32,
+      "rawMeanR": 0.358,
+      "rawMeanRModel": 0.358,
+      "weeks": 27,
+      "ci95": [
+        -0.05,
+        0.801
+      ],
+      "note": "below the model floor (n 100): shown, not used"
+    },
+    {
+      "engine": "trend_ride",
+      "cell": 2,
+      "label": "ER 0.2–0.3",
+      "n": 30,
+      "nModel": 30,
+      "rawMeanR": -0.074,
+      "rawMeanRModel": -0.074,
+      "weeks": 24,
+      "ci95": [
+        -0.372,
+        0.293
+      ],
+      "note": "below the model floor (n 100): shown, not used"
+    },
+    {
+      "engine": "trend_ride",
+      "cell": 3,
+      "label": "ER 0.3–0.4",
+      "n": 17,
+      "nModel": 17,
+      "rawMeanR": 0.332,
+      "rawMeanRModel": 0.332,
+      "weeks": 16,
+      "ci95": [
+        -0.25,
+        0.909
+      ],
+      "note": "below the model floor (n 100): shown, not used"
+    },
+    {
+      "engine": "trend_ride",
+      "cell": 4,
+      "label": "ER≥0.4",
+      "n": 36,
+      "nModel": 36,
+      "rawMeanR": 0.138,
+      "rawMeanRModel": 0.138,
+      "weeks": 24,
+      "ci95": [
+        -0.272,
+        0.544
+      ],
+      "note": "below the model floor (n 100): shown, not used"
+    }
+  ]
+}

@@ -1,0 +1,33 @@
+{
+  "schema": "playbook@1",
+  "label": "past, not odds",
+  "minN": 30,
+  "asOf": 1796889600000,
+  "rows": [
+    {
+      "engine": "DESC-SQR",
+      "tf": "4h",
+      "regime": "trend",
+      "n": 3,
+      "window": {
+        "from": 1796832000000,
+        "to": 1796889600000
+      },
+      "status": "insufficient sample",
+      "tags": []
+    },
+    {
+      "engine": "H-VT1",
+      "tf": "4h",
+      "regime": "range",
+      "n": 1,
+      "window": {
+        "from": 1796832000000,
+        "to": 1796832000000
+      },
+      "status": "insufficient sample",
+      "tags": []
+    }
+  ],
+  "statement": "Past failures described by plan assumption, per engine. Not odds, not a forecast, and not a reason to change a plan."
+}

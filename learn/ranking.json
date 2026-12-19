@@ -1,0 +1,189 @@
+{
+  "version": 1,
+  "states": [
+    {
+      "on": false,
+      "versionId": "pool@1 rule",
+      "tf": "15m",
+      "market": "crypto",
+      "topN": {
+        "n": 4372,
+        "meanR": -0.049
+      },
+      "all": {
+        "n": 18094,
+        "meanR": -0.019
+      },
+      "spreadR": -0.03,
+      "bootstrapPositive": 0.142,
+      "reason": "Ranking off: top picks -0.05R (n 4372) vs all candidates -0.02R (n 18094), crypto 15m; spread ≤ 0; only 14 % of resamples positive (needs 80 %).",
+      "window": {
+        "from": "2024-12-08",
+        "to": "2026-12-06"
+      },
+      "computedAt": "2026-12-10T22:11:52.091Z",
+      "label": "pool@1 rule · crypto 15m"
+    },
+    {
+      "on": false,
+      "versionId": "pool@1 rule",
+      "tf": "1h",
+      "market": "crypto",
+      "topN": {
+        "n": 3714,
+        "meanR": 0.026
+      },
+      "all": {
+        "n": 5716,
+        "meanR": 0.001
+      },
+      "spreadR": 0.025,
+      "bootstrapPositive": 0.948,
+      "reason": "Ranking off: top picks +0.03R (n 3714) vs all candidates +0.00R (n 5716), crypto 1h; .",
+      "window": {
+        "from": "2024-12-08",
+        "to": "2026-12-05"
+      },
+      "computedAt": "2026-12-10T22:11:52.091Z",
+      "label": "pool@1 rule · crypto 1h"
+    },
+    {
+      "on": false,
+      "versionId": "pool@1",
+      "tf": "4h",
+      "market": "crypto",
+      "topN": {
+        "n": 4781,
+        "meanR": -0.036
+      },
+      "all": {
+        "n": 12900,
+        "meanR": 0
+      },
+      "spreadR": -0.036,
+      "bootstrapPositive": 0.093,
+      "reason": "Ranking off: top picks -0.04R (n 4781) vs all candidates +0.00R (n 12900), crypto 4h; spread ≤ 0; only 9 % of resamples positive (needs 80 %).",
+      "window": {
+        "from": "2024-07-01",
+        "to": "2026-12-06"
+      },
+      "computedAt": "2026-12-10T22:11:52.091Z",
+      "label": "pool@1 · crypto 4h"
+    },
+    {
+      "on": false,
+      "versionId": "pool@1 rule",
+      "tf": "1d",
+      "market": "crypto",
+      "topN": {
+        "n": 1141,
+        "meanR": -0.014
+      },
+      "all": {
+        "n": 2149,
+        "meanR": -0.021
+      },
+      "spreadR": 0.007,
+      "bootstrapPositive": 0.555,
+      "reason": "Ranking off: top picks -0.01R (n 1141) vs all candidates -0.02R (n 2149), crypto 1d; only 56 % of resamples positive (needs 80 %).",
+      "window": {
+        "from": "2024-07-01",
+        "to": "2026-12-05"
+      },
+      "computedAt": "2026-12-10T22:11:52.091Z",
+      "label": "pool@1 rule · crypto 1d"
+    },
+    {
+      "on": false,
+      "versionId": "pool@1 rule",
+      "tf": "15m",
+      "market": "gold",
+      "topN": {
+        "n": 2439,
+        "meanR": 0.011
+      },
+      "all": {
+        "n": 2571,
+        "meanR": 0.025
+      },
+      "spreadR": -0.014,
+      "bootstrapPositive": 0.015,
+      "reason": "Ranking off: top picks +0.01R (n 2439) vs all candidates +0.03R (n 2571), gold 15m; spread ≤ 0; only 2 % of resamples positive (needs 80 %).",
+      "window": {
+        "from": "2024-12-08",
+        "to": "2026-12-06"
+      },
+      "computedAt": "2026-12-10T22:11:52.091Z",
+      "label": "pool@1 rule · gold 15m"
+    },
+    {
+      "on": false,
+      "versionId": "pool@1 rule",
+      "tf": "1h",
+      "market": "gold",
+      "topN": {
+        "n": 812,
+        "meanR": 0.047
+      },
+      "all": {
+        "n": 891,
+        "meanR": 0.045
+      },
+      "spreadR": 0.002,
+      "bootstrapPositive": 0.556,
+      "reason": "Ranking off: top picks +0.05R (n 812) vs all candidates +0.04R (n 891), gold 1h; only 56 % of resamples positive (needs 80 %).",
+      "window": {
+        "from": "2024-12-16",
+        "to": "2026-12-06"
+      },
+      "computedAt": "2026-12-10T22:11:52.091Z",
+      "label": "pool@1 rule · gold 1h"
+    },
+    {
+      "on": false,
+      "versionId": "pool@1 rule",
+      "tf": "4h",
+      "market": "gold",
+      "topN": {
+        "n": 232,
+        "meanR": 0.299
+      },
+      "all": {
+        "n": 253,
+        "meanR": 0.321
+      },
+      "spreadR": -0.022,
+      "bootstrapPositive": 0.214,
+      "reason": "Ranking off: top picks +0.30R (n 232) vs all candidates +0.32R (n 253), gold 4h; spread ≤ 0; only 21 % of resamples positive (needs 80 %).",
+      "window": {
+        "from": "2024-07-01",
+        "to": "2026-12-04"
+      },
+      "computedAt": "2026-12-10T22:11:52.091Z",
+      "label": "pool@1 rule · gold 4h"
+    },
+    {
+      "on": false,
+      "versionId": "pool@1 rule",
+      "tf": "1d",
+      "market": "gold",
+      "topN": {
+        "n": 61,
+        "meanR": 0.559
+      },
+      "all": {
+        "n": 65,
+        "meanR": 0.616
+      },
+      "spreadR": -0.057,
+      "bootstrapPositive": 0.054,
+      "reason": "Ranking off: top picks +0.56R (n 61) vs all candidates +0.62R (n 65), gold 1d; spread ≤ 0; only 5 % of resamples positive (needs 80 %); top n 61 < 100.",
+      "window": {
+        "from": "2024-07-05",
+        "to": "2026-11-12"
+      },
+      "computedAt": "2026-12-10T22:11:52.091Z",
+      "label": "pool@1 rule · gold 1d"
+    }
+  ]
+}

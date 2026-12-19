@@ -1,0 +1,1544 @@
+{
+ "CM1": {
+  "crypto": null,
+  "gold": null,
+  "note": "not justified by CM0: #90–#93 not spent"
+ },
+ "CM2": {
+  "crypto": null,
+  "gold": null,
+  "note": "not justified by CM0: #94–#97 not spent"
+ },
+ "CM3": {
+  "crypto": null,
+  "gold": null,
+  "cells": "crypto 4h+1d, gold all",
+  "passed": []
+ },
+ "CM3_table": {
+  "crypto|all": {
+   "B0": {
+    "is": {
+     "n": 947,
+     "avgR": 0.164,
+     "ci": [
+      0.088,
+      0.237
+     ],
+     "win": 0.291,
+     "maxDdR": 57.544,
+     "totalR": 154.959,
+     "perMonth": null,
+     "perDay": null
+    },
+    "oos": {
+     "n": 629,
+     "avgR": 0.163,
+     "ci": [
+      0.047,
+      0.286
+     ],
+     "win": 0.278,
+     "maxDdR": 77.417,
+     "totalR": 102.715,
+     "perMonth": 21.537,
+     "perDay": 0.708
+    }
+   },
+   "T1": {
+    "is": {
+     "n": 949,
+     "avgR": 0.162,
+     "ci": [
+      0.088,
+      0.238
+     ],
+     "win": 0.372,
+     "maxDdR": 62.882,
+     "totalR": 153.379,
+     "perMonth": null,
+     "perDay": null
+    },
+    "oos": {
+     "n": 633,
+     "avgR": 0.163,
+     "ci": [
+      0.049,
+      0.281
+     ],
+     "win": 0.357,
+     "maxDdR": 73.878,
+     "totalR": 103.461,
+     "perMonth": 21.674,
+     "perDay": 0.712
+    }
+   },
+   "T2": {
+    "is": {
+     "n": 947,
+     "avgR": 0.161,
+     "ci": [
+      0.085,
+      0.234
+     ],
+     "win": 0.291,
+     "maxDdR": 58.129,
+     "totalR": 152.399,
+     "perMonth": null,
+     "perDay": null
+    },
+    "oos": {
+     "n": 629,
+     "avgR": 0.175,
+     "ci": [
+      0.056,
+      0.298
+     ],
+     "win": 0.278,
+     "maxDdR": 77.567,
+     "totalR": 110.2,
+     "perMonth": 21.537,
+     "perDay": 0.708
+    }
+   }
+  },
+  "crypto|4h": {
+   "B0": {
+    "is": {
+     "n": 822,
+     "avgR": 0.067,
+     "ci": [
+      -0.002,
+      0.142
+     ],
+     "win": 0.286,
+     "maxDdR": 56.224,
+     "totalR": 54.794,
+     "perMonth": null,
+     "perDay": null
+    },
+    "oos": {
+     "n": 544,
+     "avgR": 0.135,
+     "ci": [
+      0.036,
+      0.241
+     ],
+     "win": 0.281,
+     "maxDdR": 56.048,
+     "totalR": 73.251,
+     "perMonth": 18.627,
+     "perDay": 0.612
+    }
+   },
+   "T1": {
+    "is": {
+     "n": 824,
+     "avgR": 0.066,
+     "ci": [
+      -0.001,
+      0.133
+     ],
+     "win": 0.37,
+     "maxDdR": 59.644,
+     "totalR": 54.131,
+     "perMonth": null,
+     "perDay": null
+    },
+    "oos": {
+     "n": 548,
+     "avgR": 0.131,
+     "ci": [
+      0.029,
+      0.242
+     ],
+     "win": 0.361,
+     "maxDdR": 52.65,
+     "totalR": 72.047,
+     "perMonth": 18.764,
+     "perDay": 0.616
+    }
+   },
+   "T2": {
+    "is": {
+     "n": 822,
+     "avgR": 0.064,
+     "ci": [
+      -0.005,
+      0.139
+     ],
+     "win": 0.286,
+     "maxDdR": 56.97,
+     "totalR": 52.569,
+     "perMonth": null,
+     "perDay": null
+    },
+    "oos": {
+     "n": 544,
+     "avgR": 0.141,
+     "ci": [
+      0.043,
+      0.246
+     ],
+     "win": 0.281,
+     "maxDdR": 56.198,
+     "totalR": 76.615,
+     "perMonth": 18.627,
+     "perDay": 0.612
+    }
+   }
+  },
+  "crypto|1d": {
+   "B0": {
+    "is": {
+     "n": 125,
+     "avgR": 0.801,
+     "ci": [
+      0.535,
+      1.082
+     ],
+     "win": 0.328,
+     "maxDdR": 16,
+     "totalR": 100.165,
+     "perMonth": null,
+     "perDay": null
+    },
+    "oos": {
+     "n": 85,
+     "avgR": 0.347,
+     "ci": [
+      -0.167,
+      0.938
+     ],
+     "win": 0.259,
+     "maxDdR": 26,
+     "totalR": 29.465,
+     "perMonth": 2.91,
+     "perDay": 0.096
+    }
+   },
+   "T1": {
+    "is": {
+     "n": 125,
+     "avgR": 0.794,
+     "ci": [
+      0.529,
+      1.062
+     ],
+     "win": 0.384,
+     "maxDdR": 16,
+     "totalR": 99.249,
+     "perMonth": null,
+     "perDay": null
+    },
+    "oos": {
+     "n": 85,
+     "avgR": 0.37,
+     "ci": [
+      -0.149,
+      0.967
+     ],
+     "win": 0.329,
+     "maxDdR": 25.776,
+     "totalR": 31.415,
+     "perMonth": 2.91,
+     "perDay": 0.096
+    }
+   },
+   "T2": {
+    "is": {
+     "n": 125,
+     "avgR": 0.799,
+     "ci": [
+      0.535,
+      1.079
+     ],
+     "win": 0.328,
+     "maxDdR": 16,
+     "totalR": 99.831,
+     "perMonth": null,
+     "perDay": null
+    },
+    "oos": {
+     "n": 85,
+     "avgR": 0.395,
+     "ci": [
+      -0.131,
+      1.009
+     ],
+     "win": 0.259,
+     "maxDdR": 26.174,
+     "totalR": 33.585,
+     "perMonth": 2.91,
+     "perDay": 0.096
+    }
+   }
+  },
+  "crypto|1h": {
+   "B0": {
+    "is": {
+     "n": 0,
+     "avgR": null,
+     "ci": [
+      0,
+      0
+     ],
+     "win": 0,
+     "maxDdR": 0,
+     "totalR": 0,
+     "perMonth": null,
+     "note": "insufficient sample",
+     "perDay": null
+    },
+    "oos": {
+     "n": 0,
+     "avgR": null,
+     "ci": [
+      0,
+      0
+     ],
+     "win": 0,
+     "maxDdR": 0,
+     "totalR": 0,
+     "perMonth": 0,
+     "note": "insufficient sample",
+     "perDay": 0
+    }
+   },
+   "T1": {
+    "is": {
+     "n": 0,
+     "avgR": null,
+     "ci": [
+      0,
+      0
+     ],
+     "win": 0,
+     "maxDdR": 0,
+     "totalR": 0,
+     "perMonth": null,
+     "note": "insufficient sample",
+     "perDay": null
+    },
+    "oos": {
+     "n": 0,
+     "avgR": null,
+     "ci": [
+      0,
+      0
+     ],
+     "win": 0,
+     "maxDdR": 0,
+     "totalR": 0,
+     "perMonth": 0,
+     "note": "insufficient sample",
+     "perDay": 0
+    }
+   },
+   "T2": {
+    "is": {
+     "n": 0,
+     "avgR": null,
+     "ci": [
+      0,
+      0
+     ],
+     "win": 0,
+     "maxDdR": 0,
+     "totalR": 0,
+     "perMonth": null,
+     "note": "insufficient sample",
+     "perDay": null
+    },
+    "oos": {
+     "n": 0,
+     "avgR": null,
+     "ci": [
+      0,
+      0
+     ],
+     "win": 0,
+     "maxDdR": 0,
+     "totalR": 0,
+     "perMonth": 0,
+     "note": "insufficient sample",
+     "perDay": 0
+    }
+   }
+  },
+  "crypto|15m": {
+   "B0": {
+    "is": {
+     "n": 0,
+     "avgR": null,
+     "ci": [
+      0,
+      0
+     ],
+     "win": 0,
+     "maxDdR": 0,
+     "totalR": 0,
+     "perMonth": null,
+     "note": "insufficient sample",
+     "perDay": null
+    },
+    "oos": {
+     "n": 0,
+     "avgR": null,
+     "ci": [
+      0,
+      0
+     ],
+     "win": 0,
+     "maxDdR": 0,
+     "totalR": 0,
+     "perMonth": 0,
+     "note": "insufficient sample",
+     "perDay": 0
+    }
+   },
+   "T1": {
+    "is": {
+     "n": 0,
+     "avgR": null,
+     "ci": [
+      0,
+      0
+     ],
+     "win": 0,
+     "maxDdR": 0,
+     "totalR": 0,
+     "perMonth": null,
+     "note": "insufficient sample",
+     "perDay": null
+    },
+    "oos": {
+     "n": 0,
+     "avgR": null,
+     "ci": [
+      0,
+      0
+     ],
+     "win": 0,
+     "maxDdR": 0,
+     "totalR": 0,
+     "perMonth": 0,
+     "note": "insufficient sample",
+     "perDay": 0
+    }
+   },
+   "T2": {
+    "is": {
+     "n": 0,
+     "avgR": null,
+     "ci": [
+      0,
+      0
+     ],
+     "win": 0,
+     "maxDdR": 0,
+     "totalR": 0,
+     "perMonth": null,
+     "note": "insufficient sample",
+     "perDay": null
+    },
+    "oos": {
+     "n": 0,
+     "avgR": null,
+     "ci": [
+      0,
+      0
+     ],
+     "win": 0,
+     "maxDdR": 0,
+     "totalR": 0,
+     "perMonth": 0,
+     "note": "insufficient sample",
+     "perDay": 0
+    }
+   }
+  },
+  "gold|all": {
+   "B0": {
+    "is": {
+     "n": 36,
+     "avgR": 0.135,
+     "ci": [
+      -0.181,
+      0.458
+     ],
+     "win": 0.306,
+     "maxDdR": 8.579,
+     "totalR": 4.856,
+     "perMonth": null,
+     "perDay": null
+    },
+    "oos": {
+     "n": 55,
+     "avgR": 0.512,
+     "ci": [
+      0.275,
+      0.791
+     ],
+     "win": 0.491,
+     "maxDdR": 5,
+     "totalR": 28.161,
+     "perMonth": 1.883,
+     "perDay": 0.062
+    }
+   },
+   "T1": {
+    "is": {
+     "n": 37,
+     "avgR": 0.117,
+     "ci": [
+      -0.181,
+      0.422
+     ],
+     "win": 0.378,
+     "maxDdR": 7.679,
+     "totalR": 4.319,
+     "perMonth": null,
+     "perDay": null
+    },
+    "oos": {
+     "n": 56,
+     "avgR": 0.344,
+     "ci": [
+      0.136,
+      0.566
+     ],
+     "win": 0.554,
+     "maxDdR": 4.89,
+     "totalR": 19.277,
+     "perMonth": 1.917,
+     "perDay": 0.063
+    }
+   },
+   "T2": {
+    "is": {
+     "n": 36,
+     "avgR": 0.124,
+     "ci": [
+      -0.191,
+      0.445
+     ],
+     "win": 0.306,
+     "maxDdR": 8.579,
+     "totalR": 4.466,
+     "perMonth": null,
+     "perDay": null
+    },
+    "oos": {
+     "n": 55,
+     "avgR": 0.508,
+     "ci": [
+      0.271,
+      0.789
+     ],
+     "win": 0.473,
+     "maxDdR": 5,
+     "totalR": 27.962,
+     "perMonth": 1.883,
+     "perDay": 0.062
+    }
+   }
+  },
+  "gold|4h": {
+   "B0": {
+    "is": {
+     "n": 30,
+     "avgR": 0.108,
+     "ci": [
+      -0.217,
+      0.496
+     ],
+     "win": 0.3,
+     "maxDdR": 7.579,
+     "totalR": 3.246,
+     "perMonth": null,
+     "perDay": null
+    },
+    "oos": {
+     "n": 12,
+     "avgR": 0.529,
+     "ci": [
+      0.146,
+      0.943
+     ],
+     "win": 0.583,
+     "maxDdR": 1,
+     "totalR": 6.353,
+     "perMonth": 0.411,
+     "note": "insufficient sample",
+     "perDay": 0.013
+    }
+   },
+   "T1": {
+    "is": {
+     "n": 31,
+     "avgR": 0.087,
+     "ci": [
+      -0.249,
+      0.467
+     ],
+     "win": 0.387,
+     "maxDdR": 7.347,
+     "totalR": 2.709,
+     "perMonth": null,
+     "perDay": null
+    },
+    "oos": {
+     "n": 12,
+     "avgR": 0.539,
+     "ci": [
+      0.152,
+      0.95
+     ],
+     "win": 0.667,
+     "maxDdR": 1,
+     "totalR": 6.464,
+     "perMonth": 0.411,
+     "note": "insufficient sample",
+     "perDay": 0.013
+    }
+   },
+   "T2": {
+    "is": {
+     "n": 30,
+     "avgR": 0.108,
+     "ci": [
+      -0.217,
+      0.496
+     ],
+     "win": 0.3,
+     "maxDdR": 7.579,
+     "totalR": 3.246,
+     "perMonth": null,
+     "perDay": null
+    },
+    "oos": {
+     "n": 12,
+     "avgR": 0.529,
+     "ci": [
+      0.146,
+      0.943
+     ],
+     "win": 0.583,
+     "maxDdR": 1,
+     "totalR": 6.353,
+     "perMonth": 0.411,
+     "note": "insufficient sample",
+     "perDay": 0.013
+    }
+   }
+  },
+  "gold|1d": {
+   "B0": {
+    "is": {
+     "n": 6,
+     "avgR": 0.268,
+     "ci": [
+      -0.321,
+      0.946
+     ],
+     "win": 0.333,
+     "maxDdR": 1,
+     "totalR": 1.609,
+     "perMonth": null,
+     "note": "insufficient sample",
+     "perDay": null
+    },
+    "oos": {
+     "n": 1,
+     "avgR": -1,
+     "ci": [
+      -1,
+      -1
+     ],
+     "win": 0,
+     "maxDdR": 1,
+     "totalR": -1,
+     "perMonth": 0.034,
+     "note": "insufficient sample",
+     "perDay": 0.001
+    }
+   },
+   "T1": {
+    "is": {
+     "n": 6,
+     "avgR": 0.268,
+     "ci": [
+      -0.321,
+      0.946
+     ],
+     "win": 0.333,
+     "maxDdR": 1,
+     "totalR": 1.609,
+     "perMonth": null,
+     "note": "insufficient sample",
+     "perDay": null
+    },
+    "oos": {
+     "n": 1,
+     "avgR": -1,
+     "ci": [
+      -1,
+      -1
+     ],
+     "win": 0,
+     "maxDdR": 1,
+     "totalR": -1,
+     "perMonth": 0.034,
+     "note": "insufficient sample",
+     "perDay": 0.001
+    }
+   },
+   "T2": {
+    "is": {
+     "n": 6,
+     "avgR": 0.203,
+     "ci": [
+      -0.333,
+      0.807
+     ],
+     "win": 0.333,
+     "maxDdR": 1,
+     "totalR": 1.22,
+     "perMonth": null,
+     "note": "insufficient sample",
+     "perDay": null
+    },
+    "oos": {
+     "n": 1,
+     "avgR": -1,
+     "ci": [
+      -1,
+      -1
+     ],
+     "win": 0,
+     "maxDdR": 1,
+     "totalR": -1,
+     "perMonth": 0.034,
+     "note": "insufficient sample",
+     "perDay": 0.001
+    }
+   }
+  },
+  "gold|1h": {
+   "B0": {
+    "is": {
+     "n": 0,
+     "avgR": null,
+     "ci": [
+      0,
+      0
+     ],
+     "win": 0,
+     "maxDdR": 0,
+     "totalR": 0,
+     "perMonth": null,
+     "note": "insufficient sample",
+     "perDay": null
+    },
+    "oos": {
+     "n": 30,
+     "avgR": 0.342,
+     "ci": [
+      -0.04,
+      0.733
+     ],
+     "win": 0.367,
+     "maxDdR": 6,
+     "totalR": 10.246,
+     "perMonth": 1.027,
+     "perDay": 0.034
+    }
+   },
+   "T1": {
+    "is": {
+     "n": 0,
+     "avgR": null,
+     "ci": [
+      0,
+      0
+     ],
+     "win": 0,
+     "maxDdR": 0,
+     "totalR": 0,
+     "perMonth": null,
+     "note": "insufficient sample",
+     "perDay": null
+    },
+    "oos": {
+     "n": 31,
+     "avgR": 0.122,
+     "ci": [
+      -0.168,
+      0.431
+     ],
+     "win": 0.419,
+     "maxDdR": 6,
+     "totalR": 3.767,
+     "perMonth": 1.061,
+     "perDay": 0.035
+    }
+   },
+   "T2": {
+    "is": {
+     "n": 0,
+     "avgR": null,
+     "ci": [
+      0,
+      0
+     ],
+     "win": 0,
+     "maxDdR": 0,
+     "totalR": 0,
+     "perMonth": null,
+     "note": "insufficient sample",
+     "perDay": null
+    },
+    "oos": {
+     "n": 30,
+     "avgR": 0.341,
+     "ci": [
+      -0.041,
+      0.732
+     ],
+     "win": 0.333,
+     "maxDdR": 6,
+     "totalR": 10.222,
+     "perMonth": 1.027,
+     "perDay": 0.034
+    }
+   }
+  },
+  "gold|15m": {
+   "B0": {
+    "is": {
+     "n": 0,
+     "avgR": null,
+     "ci": [
+      0,
+      0
+     ],
+     "win": 0,
+     "maxDdR": 0,
+     "totalR": 0,
+     "perMonth": null,
+     "note": "insufficient sample",
+     "perDay": null
+    },
+    "oos": {
+     "n": 12,
+     "avgR": 1.047,
+     "ci": [
+      0.558,
+      1.563
+     ],
+     "win": 0.75,
+     "maxDdR": 1,
+     "totalR": 12.562,
+     "perMonth": 0.411,
+     "note": "insufficient sample",
+     "perDay": 0.013
+    }
+   },
+   "T1": {
+    "is": {
+     "n": 0,
+     "avgR": null,
+     "ci": [
+      0,
+      0
+     ],
+     "win": 0,
+     "maxDdR": 0,
+     "totalR": 0,
+     "perMonth": null,
+     "note": "insufficient sample",
+     "perDay": null
+    },
+    "oos": {
+     "n": 12,
+     "avgR": 0.837,
+     "ci": [
+      0.428,
+      1.289
+     ],
+     "win": 0.833,
+     "maxDdR": 1,
+     "totalR": 10.046,
+     "perMonth": 0.411,
+     "note": "insufficient sample",
+     "perDay": 0.013
+    }
+   },
+   "T2": {
+    "is": {
+     "n": 0,
+     "avgR": null,
+     "ci": [
+      0,
+      0
+     ],
+     "win": 0,
+     "maxDdR": 0,
+     "totalR": 0,
+     "perMonth": null,
+     "note": "insufficient sample",
+     "perDay": null
+    },
+    "oos": {
+     "n": 12,
+     "avgR": 1.032,
+     "ci": [
+      0.543,
+      1.539
+     ],
+     "win": 0.75,
+     "maxDdR": 1,
+     "totalR": 12.387,
+     "perMonth": 0.411,
+     "note": "insufficient sample",
+     "perDay": 0.013
+    }
+   }
+  }
+ },
+ "CS1": {
+  "crypto": {
+   "spent": false,
+   "why": "no CM1/CM2/CM3 piece was chosen in-sample: revpro@2 would equal RP from the next open (#9)"
+  },
+  "gold": {
+   "spent": false,
+   "why": "no CM1/CM2/CM3 piece was chosen in-sample: revpro@2 would equal RP from the next open (#9)"
+  },
+  "registered": false,
+  "note": "#120–#123 not spent; nothing registered"
+ },
+ "CS2": {
+  "isCandidates": 38,
+  "isRpTrades": 36,
+  "gate": "≥ 200 IS candidates and ≥ 60 IS RP-family trades",
+  "run": false,
+  "note": "not yet: IS candidates 38 (need 200), IS RP trades 36 (need 60); #124–#127 not spent"
+ },
+ "U3": {
+  "features3": {
+   "columns": [
+    "u3_ichiPos",
+    "u3_ichiBias",
+    "u3_riskOn"
+   ],
+   "qualification": {
+    "u3_ichiPos": {
+     "rows": [
+      {
+       "bucket": "above",
+       "n": 11516,
+       "lift": 1.078,
+       "ci": [
+        1.018,
+        1.133
+       ]
+      },
+      {
+       "bucket": "inside",
+       "n": 3459,
+       "lift": 1.136,
+       "ci": [
+        0.955,
+        1.313
+       ]
+      },
+      {
+       "bucket": "below",
+       "n": 7705,
+       "lift": 0.822,
+       "ci": [
+        0.713,
+        0.934
+       ]
+      }
+     ],
+     "qualifies": true
+    },
+    "u3_ichiBias": {
+     "rows": [
+      {
+       "bucket": "bullish",
+       "n": 10331,
+       "lift": 1.032,
+       "ci": [
+        1.01,
+        1.054
+       ]
+      },
+      {
+       "bucket": "neutral",
+       "n": 4491,
+       "lift": 1.217,
+       "ci": [
+        1.01,
+        1.39
+       ]
+      },
+      {
+       "bucket": "bearish",
+       "n": 7858,
+       "lift": 0.829,
+       "ci": [
+        0.725,
+        0.946
+       ]
+      }
+     ],
+     "qualifies": true
+    },
+    "u3_patBull": {
+     "rows": [
+      {
+       "bucket": "≥1",
+       "n": 4982,
+       "lift": 1.119,
+       "ci": [
+        0.965,
+        1.282
+       ]
+      }
+     ],
+     "qualifies": false
+    },
+    "u3_patBear": {
+     "rows": [
+      {
+       "bucket": "≥1",
+       "n": 3853,
+       "lift": 0.825,
+       "ci": [
+        0.66,
+        1.044
+       ]
+      }
+     ],
+     "qualifies": false
+    },
+    "u3_riskOn": {
+     "rows": [
+      {
+       "bucket": "on",
+       "n": 15068,
+       "lift": 1.063,
+       "ci": [
+        1.003,
+        1.128
+       ]
+      },
+      {
+       "bucket": "off",
+       "n": 7404,
+       "lift": 0.877,
+       "ci": [
+        0.766,
+        0.989
+       ]
+      }
+     ],
+     "qualifies": true
+    },
+    "u3_volHi": {
+     "rows": [
+      {
+       "bucket": "high",
+       "n": 10482,
+       "lift": 1.021,
+       "ci": [
+        0.934,
+        1.106
+       ]
+      },
+      {
+       "bucket": "low",
+       "n": 12198,
+       "lift": 0.982,
+       "ci": [
+        0.91,
+        1.056
+       ]
+      }
+     ],
+     "qualifies": false
+    }
+   }
+  },
+  "cm4": {
+   "pick": "b",
+   "gold": null,
+   "gates": {
+    "a": {
+     "crypto": {
+      "auc": 0.605,
+      "n": 848,
+      "with": {
+       "n": 253,
+       "avgR": 0.581,
+       "ci": [
+        0.422,
+        0.756
+       ],
+       "win": 0.427,
+       "maxDdR": 12.235,
+       "totalR": 147.025,
+       "perMonth": null,
+       "perDay": null
+      },
+      "without": {
+       "n": 374,
+       "avgR": 0.48,
+       "ci": [
+        0.342,
+        0.618
+       ],
+       "win": 0.356,
+       "maxDdR": 17.129,
+       "totalR": 179.503,
+       "perMonth": null,
+       "perDay": null
+      },
+      "pass": true
+     },
+     "gold": {
+      "auc": 0.603,
+      "n": 38,
+      "with": {
+       "n": 18,
+       "avgR": 0.068,
+       "ci": [
+        -0.268,
+        0.418
+       ],
+       "win": 0.389,
+       "maxDdR": 4.579,
+       "totalR": 1.233,
+       "perMonth": null,
+       "note": "insufficient sample",
+       "perDay": null
+      },
+      "without": {
+       "n": 36,
+       "avgR": 0.135,
+       "ci": [
+        -0.181,
+        0.458
+       ],
+       "win": 0.306,
+       "maxDdR": 8.579,
+       "totalR": 4.856,
+       "perMonth": null,
+       "perDay": null
+      },
+      "pass": false
+     }
+    },
+    "b": {
+     "crypto": {
+      "auc": 0.605,
+      "n": 848,
+      "with": {
+       "n": 244,
+       "avgR": 0.662,
+       "ci": [
+        0.476,
+        0.846
+       ],
+       "win": 0.434,
+       "maxDdR": 12.235,
+       "totalR": 161.625,
+       "perMonth": null,
+       "perDay": null
+      },
+      "without": {
+       "n": 374,
+       "avgR": 0.48,
+       "ci": [
+        0.342,
+        0.618
+       ],
+       "win": 0.356,
+       "maxDdR": 17.129,
+       "totalR": 179.503,
+       "perMonth": null,
+       "perDay": null
+      },
+      "pass": true
+     },
+     "gold": {
+      "auc": 0.603,
+      "n": 38,
+      "with": {
+       "n": 21,
+       "avgR": 0.011,
+       "ci": [
+        -0.292,
+        0.302
+       ],
+       "win": 0.333,
+       "maxDdR": 4.579,
+       "totalR": 0.233,
+       "perMonth": null,
+       "note": "insufficient sample",
+       "perDay": null
+      },
+      "without": {
+       "n": 36,
+       "avgR": 0.135,
+       "ci": [
+        -0.181,
+        0.458
+       ],
+       "win": 0.306,
+       "maxDdR": 8.579,
+       "totalR": 4.856,
+       "perMonth": null,
+       "perDay": null
+      },
+      "pass": false
+     }
+    }
+   }
+  },
+  "referenceGate": {
+   "crypto": {
+    "auc": 0.605,
+    "n": 848,
+    "with": {
+     "n": 253,
+     "avgR": 0.566,
+     "ci": [
+      0.4,
+      0.743
+     ],
+     "win": 0.423,
+     "maxDdR": 12.235,
+     "totalR": 143.194,
+     "perMonth": null,
+     "perDay": null
+    },
+    "without": {
+     "n": 374,
+     "avgR": 0.48,
+     "ci": [
+      0.342,
+      0.618
+     ],
+     "win": 0.356,
+     "maxDdR": 17.129,
+     "totalR": 179.503,
+     "perMonth": null,
+     "perDay": null
+    },
+    "pass": true
+   },
+   "gold": {
+    "auc": 0.606,
+    "n": 38,
+    "with": {
+     "n": 18,
+     "avgR": 0.068,
+     "ci": [
+      -0.268,
+      0.418
+     ],
+     "win": 0.389,
+     "maxDdR": 4.579,
+     "totalR": 1.233,
+     "perMonth": null,
+     "note": "insufficient sample",
+     "perDay": null
+    },
+    "without": {
+     "n": 36,
+     "avgR": 0.135,
+     "ci": [
+      -0.181,
+      0.458
+     ],
+     "win": 0.306,
+     "maxDdR": 8.579,
+     "totalR": 4.856,
+     "perMonth": null,
+     "perDay": null
+    },
+    "pass": false
+   }
+  },
+  "legs": {
+   "crypto": {
+    "legs": [],
+    "steps": [
+     {
+      "leg": "TR",
+      "without": {
+       "n": 323,
+       "avgR": 0.488,
+       "ci": [
+        0.344,
+        0.64
+       ],
+       "win": 0.399,
+       "maxDdR": 12.235,
+       "totalR": 157.494,
+       "perMonth": null,
+       "perDay": null
+      },
+      "with": {
+       "n": 471,
+       "avgR": 0.458,
+       "ci": [
+        0.351,
+        0.564
+       ],
+       "win": 0.439,
+       "maxDdR": 13.992,
+       "totalR": 215.747,
+       "perMonth": null,
+       "perDay": null
+      },
+      "in": false
+     },
+     {
+      "leg": "PB",
+      "without": {
+       "n": 323,
+       "avgR": 0.488,
+       "ci": [
+        0.344,
+        0.64
+       ],
+       "win": 0.399,
+       "maxDdR": 12.235,
+       "totalR": 157.494,
+       "perMonth": null,
+       "perDay": null
+      },
+      "with": {
+       "n": 1934,
+       "avgR": 0.203,
+       "ci": [
+        0.165,
+        0.247
+       ],
+       "win": 0.45,
+       "maxDdR": 51.384,
+       "totalR": 392.395,
+       "perMonth": null,
+       "perDay": null
+      },
+      "in": false
+     },
+     {
+      "leg": "LA",
+      "without": {
+       "n": 323,
+       "avgR": 0.488,
+       "ci": [
+        0.344,
+        0.64
+       ],
+       "win": 0.399,
+       "maxDdR": 12.235,
+       "totalR": 157.494,
+       "perMonth": null,
+       "perDay": null
+      },
+      "with": {
+       "n": 2868,
+       "avgR": 0.206,
+       "ci": [
+        0.174,
+        0.24
+       ],
+       "win": 0.478,
+       "maxDdR": 39.732,
+       "totalR": 591.61,
+       "perMonth": null,
+       "perDay": null
+      },
+      "in": false
+     },
+     {
+      "test": "RP only outside the trend regime",
+      "everywhere": {
+       "n": 323,
+       "avgR": 0.488,
+       "ci": [
+        0.344,
+        0.64
+       ],
+       "win": 0.399,
+       "maxDdR": 12.235,
+       "totalR": 157.494,
+       "perMonth": null,
+       "perDay": null
+      },
+      "outside": {
+       "n": 284,
+       "avgR": 0.523,
+       "ci": [
+        0.366,
+        0.682
+       ],
+       "win": 0.394,
+       "maxDdR": 11.681,
+       "totalR": 148.5,
+       "perMonth": null,
+       "perDay": null
+      },
+      "in": false
+     }
+    ],
+    "rpOutsideTrend": false,
+    "mlCombined": false
+   },
+   "gold": {
+    "legs": [],
+    "steps": [
+     {
+      "leg": "TR",
+      "without": {
+       "n": 36,
+       "avgR": 0.135,
+       "ci": [
+        -0.181,
+        0.458
+       ],
+       "win": 0.306,
+       "maxDdR": 8.579,
+       "totalR": 4.856,
+       "perMonth": null,
+       "perDay": null
+      },
+      "with": {
+       "n": 47,
+       "avgR": 0.165,
+       "ci": [
+        -0.101,
+        0.422
+       ],
+       "win": 0.319,
+       "maxDdR": 8.669,
+       "totalR": 7.746,
+       "perMonth": null,
+       "perDay": null
+      },
+      "in": false
+     },
+     {
+      "leg": "PB",
+      "without": {
+       "n": 36,
+       "avgR": 0.135,
+       "ci": [
+        -0.181,
+        0.458
+       ],
+       "win": 0.306,
+       "maxDdR": 8.579,
+       "totalR": 4.856,
+       "perMonth": null,
+       "perDay": null
+      },
+      "with": {
+       "n": 80,
+       "avgR": 0.112,
+       "ci": [
+        -0.077,
+        0.292
+       ],
+       "win": 0.4,
+       "maxDdR": 12.924,
+       "totalR": 8.955,
+       "perMonth": null,
+       "perDay": null
+      },
+      "in": false
+     },
+     {
+      "leg": "LA",
+      "without": {
+       "n": 36,
+       "avgR": 0.135,
+       "ci": [
+        -0.181,
+        0.458
+       ],
+       "win": 0.306,
+       "maxDdR": 8.579,
+       "totalR": 4.856,
+       "perMonth": null,
+       "perDay": null
+      },
+      "with": {
+       "n": 102,
+       "avgR": 0.022,
+       "ci": [
+        -0.13,
+        0.194
+       ],
+       "win": 0.353,
+       "maxDdR": 11.911,
+       "totalR": 2.204,
+       "perMonth": null,
+       "perDay": null
+      },
+      "in": false
+     },
+     {
+      "test": "RP only outside the trend regime",
+      "everywhere": {
+       "n": 36,
+       "avgR": 0.135,
+       "ci": [
+        -0.181,
+        0.458
+       ],
+       "win": 0.306,
+       "maxDdR": 8.579,
+       "totalR": 4.856,
+       "perMonth": null,
+       "perDay": null
+      },
+      "outside": {
+       "n": 30,
+       "avgR": 0.205,
+       "ci": [
+        -0.142,
+        0.538
+       ],
+       "win": 0.3,
+       "maxDdR": 7.579,
+       "totalR": 6.153,
+       "perMonth": null,
+       "perDay": null
+      },
+      "in": false
+     }
+    ],
+    "rpOutsideTrend": false,
+    "mlCombined": false
+   }
+  },
+  "combinedML": {
+   "crypto": null,
+   "gold": null
+  },
+  "sourceFor": {
+   "crypto": [],
+   "gold": []
+  },
+  "status": "not registered"
+ }
+}

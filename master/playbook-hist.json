@@ -1,0 +1,507 @@
+{
+ "version": "playbook-hist@1",
+ "label": "past, not odds",
+ "window": "history (validation reused + H-C spent)",
+ "minN": 30,
+ "rows": [
+  {
+   "engine": "H-PB1",
+   "cell": "trend",
+   "n": 704,
+   "status": "ok",
+   "reasons": [
+    {
+     "tag": "regime_flipped_in_trade",
+     "k": 239,
+     "n": 704,
+     "shrunk": 0.309,
+     "wilson95": [
+      0.305,
+      0.375
+     ]
+    },
+    {
+     "tag": "trigger_never_held",
+     "k": 179,
+     "n": 704,
+     "shrunk": 0.241,
+     "wilson95": [
+      0.223,
+      0.288
+     ]
+    },
+    {
+     "tag": "stop_too_tight_vs_noise",
+     "k": 1,
+     "n": 704,
+     "shrunk": 0.001,
+     "wilson95": [
+      0,
+      0.008
+     ]
+    }
+   ]
+  },
+  {
+   "engine": "H-PB1",
+   "cell": "range",
+   "n": 4813,
+   "status": "ok",
+   "reasons": [
+    {
+     "tag": "trigger_never_held",
+     "k": 877,
+     "n": 4813,
+     "shrunk": 0.183,
+     "wilson95": [
+      0.172,
+      0.193
+     ]
+    },
+    {
+     "tag": "regime_flipped_in_trade",
+     "k": 809,
+     "n": 4813,
+     "shrunk": 0.169,
+     "wilson95": [
+      0.158,
+      0.179
+     ]
+    },
+    {
+     "tag": "stop_too_tight_vs_noise",
+     "k": 3,
+     "n": 4813,
+     "shrunk": 0.001,
+     "wilson95": [
+      0,
+      0.002
+     ]
+    }
+   ]
+  },
+  {
+   "engine": "H-PB1",
+   "cell": "unknown",
+   "n": 0,
+   "status": "insufficient sample",
+   "reasons": []
+  },
+  {
+   "engine": "H-VT1",
+   "cell": "trend",
+   "n": 1313,
+   "status": "ok",
+   "reasons": [
+    {
+     "tag": "regime_flipped_in_trade",
+     "k": 456,
+     "n": 1313,
+     "shrunk": 0.338,
+     "wilson95": [
+      0.322,
+      0.373
+     ]
+    },
+    {
+     "tag": "trigger_never_held",
+     "k": 315,
+     "n": 1313,
+     "shrunk": 0.24,
+     "wilson95": [
+      0.218,
+      0.264
+     ]
+    },
+    {
+     "tag": "stop_too_tight_vs_noise",
+     "k": 4,
+     "n": 1313,
+     "shrunk": 0.003,
+     "wilson95": [
+      0.001,
+      0.008
+     ]
+    }
+   ]
+  },
+  {
+   "engine": "H-VT1",
+   "cell": "range",
+   "n": 1224,
+   "status": "ok",
+   "reasons": [
+    {
+     "tag": "trigger_never_held",
+     "k": 301,
+     "n": 1224,
+     "shrunk": 0.246,
+     "wilson95": [
+      0.223,
+      0.271
+     ]
+    },
+    {
+     "tag": "regime_flipped_in_trade",
+     "k": 230,
+     "n": 1224,
+     "shrunk": 0.198,
+     "wilson95": [
+      0.167,
+      0.211
+     ]
+    },
+    {
+     "tag": "stop_too_tight_vs_noise",
+     "k": 2,
+     "n": 1224,
+     "shrunk": 0.002,
+     "wilson95": [
+      0,
+      0.006
+     ]
+    }
+   ]
+  },
+  {
+   "engine": "H-VT1",
+   "cell": "unknown",
+   "n": 0,
+   "status": "insufficient sample",
+   "reasons": []
+  },
+  {
+   "engine": "RP",
+   "cell": "trend",
+   "n": 819,
+   "status": "ok",
+   "reasons": [
+    {
+     "tag": "regime_flipped_in_trade",
+     "k": 490,
+     "n": 819,
+     "shrunk": 0.587,
+     "wilson95": [
+      0.564,
+      0.631
+     ]
+    },
+    {
+     "tag": "trigger_never_held",
+     "k": 182,
+     "n": 819,
+     "shrunk": 0.212,
+     "wilson95": [
+      0.195,
+      0.252
+     ]
+    },
+    {
+     "tag": "stop_too_tight_vs_noise",
+     "k": 1,
+     "n": 819,
+     "shrunk": 0.001,
+     "wilson95": [
+      0,
+      0.007
+     ]
+    }
+   ]
+  },
+  {
+   "engine": "RP",
+   "cell": "range",
+   "n": 12239,
+   "status": "ok",
+   "reasons": [
+    {
+     "tag": "regime_flipped_in_trade",
+     "k": 6487,
+     "n": 12239,
+     "shrunk": 0.53,
+     "wilson95": [
+      0.521,
+      0.539
+     ]
+    },
+    {
+     "tag": "trigger_never_held",
+     "k": 1951,
+     "n": 12239,
+     "shrunk": 0.159,
+     "wilson95": [
+      0.153,
+      0.166
+     ]
+    },
+    {
+     "tag": "vol_spike_stopped_out",
+     "k": 32,
+     "n": 12239,
+     "shrunk": 0.003,
+     "wilson95": [
+      0.002,
+      0.004
+     ]
+    }
+   ]
+  },
+  {
+   "engine": "RP",
+   "cell": "unknown",
+   "n": 0,
+   "status": "insufficient sample",
+   "reasons": []
+  },
+  {
+   "engine": "breakout",
+   "cell": "trend",
+   "n": 1431,
+   "status": "ok",
+   "reasons": [
+    {
+     "tag": "regime_flipped_in_trade",
+     "k": 467,
+     "n": 1431,
+     "shrunk": 0.317,
+     "wilson95": [
+      0.303,
+      0.351
+     ]
+    },
+    {
+     "tag": "trigger_never_held",
+     "k": 345,
+     "n": 1431,
+     "shrunk": 0.241,
+     "wilson95": [
+      0.22,
+      0.264
+     ]
+    },
+    {
+     "tag": "room_gone_before_t1",
+     "k": 0,
+     "n": 1431,
+     "shrunk": 0,
+     "wilson95": [
+      0,
+      0.003
+     ]
+    }
+   ]
+  },
+  {
+   "engine": "breakout",
+   "cell": "range",
+   "n": 916,
+   "status": "ok",
+   "reasons": [
+    {
+     "tag": "trigger_never_held",
+     "k": 217,
+     "n": 916,
+     "shrunk": 0.237,
+     "wilson95": [
+      0.21,
+      0.265
+     ]
+    },
+    {
+     "tag": "regime_flipped_in_trade",
+     "k": 96,
+     "n": 916,
+     "shrunk": 0.127,
+     "wilson95": [
+      0.087,
+      0.126
+     ]
+    },
+    {
+     "tag": "room_gone_before_t1",
+     "k": 0,
+     "n": 916,
+     "shrunk": 0,
+     "wilson95": [
+      0,
+      0.004
+     ]
+    }
+   ]
+  },
+  {
+   "engine": "breakout",
+   "cell": "unknown",
+   "n": 0,
+   "status": "insufficient sample",
+   "reasons": []
+  },
+  {
+   "engine": "squeeze",
+   "cell": "trend",
+   "n": 2135,
+   "status": "ok",
+   "reasons": [
+    {
+     "tag": "regime_flipped_in_trade",
+     "k": 670,
+     "n": 2135,
+     "shrunk": 0.305,
+     "wilson95": [
+      0.294,
+      0.334
+     ]
+    },
+    {
+     "tag": "trigger_never_held",
+     "k": 637,
+     "n": 2135,
+     "shrunk": 0.298,
+     "wilson95": [
+      0.279,
+      0.318
+     ]
+    },
+    {
+     "tag": "room_gone_before_t1",
+     "k": 0,
+     "n": 2135,
+     "shrunk": 0,
+     "wilson95": [
+      0,
+      0.002
+     ]
+    }
+   ]
+  },
+  {
+   "engine": "squeeze",
+   "cell": "range",
+   "n": 3453,
+   "status": "ok",
+   "reasons": [
+    {
+     "tag": "trigger_never_held",
+     "k": 1022,
+     "n": 3453,
+     "shrunk": 0.296,
+     "wilson95": [
+      0.281,
+      0.311
+     ]
+    },
+    {
+     "tag": "regime_flipped_in_trade",
+     "k": 429,
+     "n": 3453,
+     "shrunk": 0.128,
+     "wilson95": [
+      0.114,
+      0.136
+     ]
+    },
+    {
+     "tag": "stop_too_tight_vs_noise",
+     "k": 3,
+     "n": 3453,
+     "shrunk": 0.001,
+     "wilson95": [
+      0,
+      0.003
+     ]
+    }
+   ]
+  },
+  {
+   "engine": "squeeze",
+   "cell": "unknown",
+   "n": 0,
+   "status": "insufficient sample",
+   "reasons": []
+  },
+  {
+   "engine": "trend_ride",
+   "cell": "trend",
+   "n": 53,
+   "status": "ok",
+   "reasons": [
+    {
+     "tag": "regime_flipped_in_trade",
+     "k": 33,
+     "n": 53,
+     "shrunk": 0.404,
+     "wilson95": [
+      0.488,
+      0.741
+     ]
+    },
+    {
+     "tag": "trigger_never_held",
+     "k": 6,
+     "n": 53,
+     "shrunk": 0.135,
+     "wilson95": [
+      0.053,
+      0.226
+     ]
+    },
+    {
+     "tag": "room_gone_before_t1",
+     "k": 0,
+     "n": 53,
+     "shrunk": 0,
+     "wilson95": [
+      0,
+      0.068
+     ]
+    }
+   ]
+  },
+  {
+   "engine": "trend_ride",
+   "cell": "range",
+   "n": 103,
+   "status": "ok",
+   "reasons": [
+    {
+     "tag": "regime_flipped_in_trade",
+     "k": 20,
+     "n": 103,
+     "shrunk": 0.287,
+     "wilson95": [
+      0.129,
+      0.281
+     ]
+    },
+    {
+     "tag": "trigger_never_held",
+     "k": 16,
+     "n": 103,
+     "shrunk": 0.146,
+     "wilson95": [
+      0.098,
+      0.238
+     ]
+    },
+    {
+     "tag": "room_gone_before_t1",
+     "k": 0,
+     "n": 103,
+     "shrunk": 0,
+     "wilson95": [
+      0,
+      0.036
+     ]
+    }
+   ]
+  },
+  {
+   "engine": "trend_ride",
+   "cell": "unknown",
+   "n": 0,
+   "status": "insufficient sample",
+   "reasons": []
+  }
+ ],
+ "generatedAt": "2026-12-10T20:40:13.247Z"
+}

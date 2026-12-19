@@ -1,0 +1,63 @@
+{
+ "frozenFor": "v0.5.0 Q5b (old data only)",
+ "trainWindow": [
+  1719792000000,
+  1796601600000
+ ],
+ "cutoff": 1796601600000,
+ "k": 100,
+ "minN": 100,
+ "models": {
+  "revpro": {
+   "id": "expr-revpro-v1",
+   "k": 100,
+   "minN": 100,
+   "prior": -0.024465,
+   "trainN": 561,
+   "cells": {
+    "range": {
+     "n": 535,
+     "mean": -0.022542
+    },
+    "trend": {
+     "n": 26,
+     "mean": -0.064259
+    }
+   }
+  },
+  "pullback": {
+   "id": "expr-pullback-v1",
+   "k": 100,
+   "minN": 100,
+   "prior": 0.009245,
+   "trainN": 73,
+   "cells": {
+    "range": {
+     "n": 69,
+     "mean": 0.015545
+    },
+    "trend": {
+     "n": 4,
+     "mean": -0.104508
+    }
+   }
+  },
+  "thrust": {
+   "id": "expr-thrust-v1",
+   "k": 100,
+   "minN": 100,
+   "prior": 0.008702,
+   "trainN": 1843,
+   "cells": {
+    "range": {
+     "n": 783,
+     "mean": -0.091777
+    },
+    "trend": {
+     "n": 1060,
+     "mean": 0.098736
+    }
+   }
+  }
+ }
+}

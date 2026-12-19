@@ -1,0 +1,147 @@
+{
+ "asOf": "2026-12-19T19:47:19.979Z",
+ "forwardFrom": "2026-12-07T00:00:00.000Z",
+ "evidenceEpoch": "2026-12-11T00:00:00Z",
+ "rows": [
+  {
+   "trial": 136,
+   "registered": true,
+   "clock": "A (trial clock since 2026-12-07)",
+   "n": 4,
+   "nDisplay": 1,
+   "open": 9,
+   "nEffWeeks": 2,
+   "nRequired": 150,
+   "status": "collecting (n 4 of 150)",
+   "pilot": {
+    "label": "v0.6 pilot (pre-epoch)",
+    "closed": 3,
+    "outcomes": [
+     {
+      "id": "H-RP-A|LINK|4h|1796817600000",
+      "exitType": "stop",
+      "r": -1
+     },
+     {
+      "id": "H-RP-A|DOT|4h|1796716800000",
+      "exitType": "other",
+      "r": 0
+     },
+     {
+      "id": "H-RP-A|ONDO|4h|1796803200000",
+      "exitType": "stop",
+      "r": -1
+     }
+    ]
+   },
+   "note": "RP crypto 4h forward candidates (H-RP-A ledger)",
+   "ledgerSha256": "5a1a840101acc093c0a5f3c9952a40be6f8dcb8f93c41d53219bc79f6324193f",
+   "ledgerNote": "n_eff = distinct calendar weeks (plan §4.2 / amendment 2)"
+  },
+  {
+   "trial": 137,
+   "registered": true,
+   "clock": "A (trial clock since 2026-12-07)",
+   "n": 0,
+   "nDisplay": 0,
+   "open": 0,
+   "nEffWeeks": 0,
+   "nRequired": 150,
+   "status": "collecting (n 0 of 150)",
+   "pilot": {
+    "label": "v0.6 pilot (pre-epoch)",
+    "closed": 0,
+    "outcomes": []
+   },
+   "note": "H-PB1 narrowed rule has no forward ledger yet (plan §2.2, Chunk E)",
+   "ledgerSha256": null,
+   "ledgerNote": "n_eff = distinct calendar weeks (plan §4.2 / amendment 2)"
+  },
+  {
+   "trial": 138,
+   "registered": true,
+   "clock": "A (trial clock since 2026-12-07)",
+   "n": 5,
+   "nDisplay": 4,
+   "open": 3,
+   "nEffWeeks": 3,
+   "nRequired": 150,
+   "status": "collecting (n 5 of 150)",
+   "pilot": {
+    "label": "v0.6 pilot (pre-epoch)",
+    "closed": 1,
+    "outcomes": [
+     {
+      "id": "H-VT1|TAO|4h|1796817600000",
+      "exitType": "stop",
+      "r": -1
+     }
+    ]
+   },
+   "note": "H-VT1 thrust forward candidates (H-VT1 ledger)",
+   "ledgerSha256": "a7c54b499c97b95360ba95c76530fc79debaea6df3453dff6488500fae529e18",
+   "ledgerNote": "n_eff = distinct calendar weeks (plan §4.2 / amendment 2)"
+  },
+  {
+   "trial": 139,
+   "registered": true,
+   "clock": "A (trial clock since 2026-12-07)",
+   "n": 0,
+   "nDisplay": 0,
+   "open": 0,
+   "nEffWeeks": 0,
+   "nRequired": 60,
+   "status": "collecting (n 0 of 60)",
+   "pilot": {
+    "label": "v0.6 pilot (pre-epoch)",
+    "closed": 0,
+    "outcomes": []
+   },
+   "note": "meta5 candidate ledger not written yet (Chunk S forward job)",
+   "ledgerSha256": null,
+   "ledgerNote": "n_eff = distinct calendar weeks (plan §4.2 / amendment 2)"
+  },
+  {
+   "trial": 140,
+   "registered": true,
+   "clock": "A (trial clock since 2026-12-07)",
+   "n": 0,
+   "nDisplay": 0,
+   "open": 0,
+   "nEffWeeks": 0,
+   "nRequired": 150,
+   "status": "collecting (n 0 of 150)",
+   "pilot": {
+    "label": "v0.6 pilot (pre-epoch)",
+    "closed": 0,
+    "outcomes": []
+   },
+   "note": "E1–E3 exit ledger not written yet (Chunk E, exits5)",
+   "ledgerSha256": null,
+   "ledgerNote": "n_eff = distinct calendar weeks (plan §4.2 / amendment 2)"
+  },
+  {
+   "trial": 141,
+   "registered": true,
+   "clock": "A (trial clock since 2026-12-07)",
+   "n": 0,
+   "nDisplay": 0,
+   "open": 1,
+   "nEffWeeks": 0,
+   "nRequired": 150,
+   "status": "collecting (n 0 of 150)",
+   "pilot": {
+    "label": "v0.6 pilot (pre-epoch)",
+    "closed": 0,
+    "outcomes": []
+   },
+   "note": "technique selector ledger (SEL-141); no-trade rows are not trades",
+   "ledgerSha256": "99ca5d280a53d7a7392b78347d61b8465b154be4c994c2ea6476b64130106365",
+   "ledgerNote": "n_eff = distinct calendar weeks (plan §4.2 / amendment 2)"
+  }
+ ],
+ "unmappedLedgers": [
+  "DESC-BRR",
+  "DESC-SQR"
+ ]
+}

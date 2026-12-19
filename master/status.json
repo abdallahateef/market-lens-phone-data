@@ -1,0 +1,23 @@
+{
+  "generatedBy": "scripts/master-run.ts",
+  "counts": {
+    "forwardFiles": 4,
+    "candidates": 12,
+    "closedTrades": 7,
+    "notes": {
+      "appended": 0,
+      "unchanged": 4,
+      "superseded": 0,
+      "skipped": 3
+    },
+    "skippedReasons": {
+      "bars missing for entry or exit": 3
+    },
+    "advice": {
+      "rows": 35,
+      "appended": 5,
+      "skippedDuplicate": 30,
+      "candidatesWithoutBars": 4
+    }
+  }
+}
