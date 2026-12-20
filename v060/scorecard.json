@@ -1,6 +1,6 @@
 {
  "version": "scorecard@v060",
- "generatedAt": "2026-12-19T19:47:21.193Z",
+ "generatedAt": "2026-12-20T14:59:05.122Z",
  "evidenceEpoch": "2026-12-11T00:00:00Z",
  "forwardFrom": "2026-12-11T00:00:00Z",
  "descriptive": true,
@@ -99,13 +99,13 @@
    },
    "forwardEvidence": {
     "trial": "#136",
-    "closedDisplay": 1,
+    "closedDisplay": 2,
     "source": "engine/data/v050/forward/H-RP-A.jsonl"
    },
    "notes": [
     "forward: not run (n 0 of 30); no forward rank",
     "history rank is validation (reused) only; the fresh-coin test (H-C, trial #142) did not confirm it: see hcEdgeVsRandom",
-    "forward n 0 here differs from the evidence reader (#136, 1, engine/data/v050/forward/H-RP-A.jsonl); both are shown"
+    "forward n 0 here differs from the evidence reader (#136, 2, engine/data/v050/forward/H-RP-A.jsonl); both are shown"
    ]
   },
   {
@@ -252,13 +252,13 @@
    },
    "forwardEvidence": {
     "trial": "#138",
-    "closedDisplay": 4,
+    "closedDisplay": 5,
     "source": "engine/data/v050/forward/H-VT1.jsonl"
    },
    "notes": [
     "forward: not run (n 0 of 30); no forward rank",
     "H-C: not run for this engine",
-    "forward n 0 here differs from the evidence reader (#138, 4, engine/data/v050/forward/H-VT1.jsonl); both are shown"
+    "forward n 0 here differs from the evidence reader (#138, 5, engine/data/v050/forward/H-VT1.jsonl); both are shown"
    ]
   },
   {
