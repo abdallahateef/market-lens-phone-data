@@ -1,13 +1,13 @@
 {
   "schema": "supervision-score@1",
-  "joined": 3,
-  "pending": 14,
+  "joined": 4,
+  "pending": 13,
   "skipVsConfirm": {
     "name": "skip-advised vs confirm (R per plan)",
     "a": {
       "label": "skip-advised",
-      "n": 3,
-      "meanR": -0.361
+      "n": 4,
+      "meanR": -0.521
     },
     "b": {
       "label": "confirm",
@@ -22,8 +22,8 @@
     "name": "Universal top-ranked engine vs others on the same bar",
     "a": {
       "label": "top-ranked",
-      "n": 2,
-      "meanR": -0.041
+      "n": 3,
+      "meanR": -0.361
     },
     "b": {
       "label": "others",
@@ -46,7 +46,7 @@
   },
   "generatedFrom": {
     "rows": 17,
-    "closed": 16,
+    "closed": 21,
     "pilotRows": 0,
     "pilotClosed": 8,
     "keyFormat": "engine|asset|tf|signalTime",

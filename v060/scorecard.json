@@ -1,6 +1,6 @@
 {
  "version": "scorecard@v060",
- "generatedAt": "2026-12-20T14:59:05.122Z",
+ "generatedAt": "2026-12-21T12:16:49.137Z",
  "evidenceEpoch": "2026-12-11T00:00:00Z",
  "forwardFrom": "2026-12-11T00:00:00Z",
  "descriptive": true,
@@ -252,13 +252,13 @@
    },
    "forwardEvidence": {
     "trial": "#138",
-    "closedDisplay": 5,
+    "closedDisplay": 7,
     "source": "engine/data/v050/forward/H-VT1.jsonl"
    },
    "notes": [
     "forward: not run (n 0 of 30); no forward rank",
     "H-C: not run for this engine",
-    "forward n 0 here differs from the evidence reader (#138, 5, engine/data/v050/forward/H-VT1.jsonl); both are shown"
+    "forward n 0 here differs from the evidence reader (#138, 7, engine/data/v050/forward/H-VT1.jsonl); both are shown"
    ]
   },
   {
@@ -589,8 +589,8 @@
     },
     "forward_live": {
      "window": "forward_live",
-     "status": "not run",
-     "n": 0,
+     "status": "insufficient sample",
+     "n": 1,
      "totalR": null,
      "meanR": null,
      "pf": null,
@@ -604,7 +604,7 @@
    "forwardShrunkMeanR": null,
    "forwardCi95": null,
    "forwardRank": null,
-   "promotionCheck": "promotion check at n 60: not yet (forward n 0 of 60)",
+   "promotionCheck": "promotion check at n 60: not yet (forward n 1 of 60)",
    "historyRank": null,
    "historyMeanR": 0.442,
    "historyN": 334,
@@ -627,7 +627,7 @@
    },
    "forwardEvidence": null,
    "notes": [
-    "forward: not run (n 0 of 30); no forward rank",
+    "forward: insufficient sample (n 1 of 30); no forward rank",
     "H-C: not run for this engine",
     "in-sample (rules chosen on this window): its validation rows were used to set its rules or settings; no history rank"
    ]

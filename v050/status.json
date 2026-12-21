@@ -1,5 +1,5 @@
 {
- "asOf": "2026-12-20T14:59:04.092Z",
+ "asOf": "2026-12-21T12:16:48.108Z",
  "forwardFrom": "2026-12-07T00:00:00.000Z",
  "evidenceEpoch": "2026-12-11T00:00:00Z",
  "rows": [
@@ -61,12 +61,12 @@
    "trial": 138,
    "registered": true,
    "clock": "A (trial clock since 2026-12-07)",
-   "n": 6,
-   "nDisplay": 5,
-   "open": 2,
+   "n": 8,
+   "nDisplay": 7,
+   "open": 0,
    "nEffWeeks": 3,
    "nRequired": 150,
-   "status": "collecting (n 6 of 150)",
+   "status": "collecting (n 8 of 150)",
    "pilot": {
     "label": "v0.6 pilot (pre-epoch)",
     "closed": 1,
@@ -79,7 +79,7 @@
     ]
    },
    "note": "H-VT1 thrust forward candidates (H-VT1 ledger)",
-   "ledgerSha256": "a96b8c3b37a214e28dc05645395c686cab23ff615531949566ef5cb415d68d07",
+   "ledgerSha256": "603871b5c513e4c3eb6229edfcf99a8dadc59f36364ad7cef5b6c0291b30dcc0",
    "ledgerNote": "n_eff = distinct calendar weeks (plan §4.2 / amendment 2)"
   },
   {
@@ -124,19 +124,19 @@
    "trial": 141,
    "registered": true,
    "clock": "A (trial clock since 2026-12-07)",
-   "n": 0,
-   "nDisplay": 0,
-   "open": 1,
-   "nEffWeeks": 0,
+   "n": 1,
+   "nDisplay": 1,
+   "open": 0,
+   "nEffWeeks": 1,
    "nRequired": 150,
-   "status": "collecting (n 0 of 150)",
+   "status": "collecting (n 1 of 150)",
    "pilot": {
     "label": "v0.6 pilot (pre-epoch)",
     "closed": 0,
     "outcomes": []
    },
    "note": "technique selector ledger (SEL-141); no-trade rows are not trades",
-   "ledgerSha256": "99ca5d280a53d7a7392b78347d61b8465b154be4c994c2ea6476b64130106365",
+   "ledgerSha256": "0f8c4d15105f2d5348242733b308ecbc69c33581ca7577cde670a38c6dc6bb0e",
    "ledgerNote": "n_eff = distinct calendar weeks (plan §4.2 / amendment 2)"
   }
  ],
