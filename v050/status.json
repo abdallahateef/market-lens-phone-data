@@ -1,5 +1,5 @@
 {
- "asOf": "2026-12-21T12:16:48.108Z",
+ "asOf": "2026-12-22T12:04:38.503Z",
  "forwardFrom": "2026-12-07T00:00:00.000Z",
  "evidenceEpoch": "2026-12-11T00:00:00Z",
  "rows": [
@@ -7,12 +7,12 @@
    "trial": 136,
    "registered": true,
    "clock": "A (trial clock since 2026-12-07)",
-   "n": 5,
-   "nDisplay": 2,
-   "open": 8,
+   "n": 6,
+   "nDisplay": 3,
+   "open": 7,
    "nEffWeeks": 3,
    "nRequired": 150,
-   "status": "collecting (n 5 of 150)",
+   "status": "collecting (n 6 of 150)",
    "pilot": {
     "label": "v0.6 pilot (pre-epoch)",
     "closed": 3,
@@ -35,7 +35,7 @@
     ]
    },
    "note": "RP crypto 4h forward candidates (H-RP-A ledger)",
-   "ledgerSha256": "36b96026432f0e93e49f818bb79486c7030a392d6f7e275ad1ded1cfaf7f8ded",
+   "ledgerSha256": "7799b4be50471ce6684718bb919adddafdef0f30a43a7f263d7a18bbc4bfcbb8",
    "ledgerNote": "n_eff = distinct calendar weeks (plan §4.2 / amendment 2)"
   },
   {

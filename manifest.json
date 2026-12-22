@@ -1,7 +1,7 @@
 {
   "schema": 1,
-  "generatedAt": "2026-12-21T12:17:03.072Z",
-  "commit": "d6d26ca2357b6f485f69fed8d528853b8ce56e10",
+  "generatedAt": "2026-12-22T12:04:56.968Z",
+  "commit": "622ad6998f77aa06deebec0d7aac0436c69b062c",
   "files": [
     {
       "path": "backtest/detector_breakout_retest@1.json",
@@ -350,13 +350,13 @@
     },
     {
       "path": "v050/forward/DESC-SQR.jsonl",
-      "sha256": "4a4cfb787b138c09663fa7f2e8fa5e35043bbd9c6d386cf1795b292b82d3c9c7",
-      "bytes": 9191
+      "sha256": "21eb504ff7e6b34d11da72f9591d6c41e488a0614f38633b8e8b71ce3ae6178d",
+      "bytes": 9479
     },
     {
       "path": "v050/forward/H-RP-A.jsonl",
-      "sha256": "36b96026432f0e93e49f818bb79486c7030a392d6f7e275ad1ded1cfaf7f8ded",
-      "bytes": 11565
+      "sha256": "7799b4be50471ce6684718bb919adddafdef0f30a43a7f263d7a18bbc4bfcbb8",
+      "bytes": 11842
     },
     {
       "path": "v050/forward/H-VT1.jsonl",
@@ -370,7 +370,7 @@
     },
     {
       "path": "v050/forward/checkpoint.json",
-      "sha256": "63d2ce7828e8f4c74c840dafc8ec00c820260cc20973c271dfe62c4666a212e2",
+      "sha256": "2ae30bbf4915066a481ebfb6228fe21960ffae7ad8a69126702cf9b15fb7fe3b",
       "bytes": 919
     },
     {
@@ -390,12 +390,12 @@
     },
     {
       "path": "v050/status-log.json",
-      "sha256": "f3635004d3ed6bc5cda391fc8bde371b5ef411cf194cca1fb6fac4b2f5221717",
-      "bytes": 60364
+      "sha256": "81e0545affdf3b40bd7d5d132d8fdcec79877e170a87ccec4754884e8bdf40e4",
+      "bytes": 64226
     },
     {
       "path": "v050/status.json",
-      "sha256": "c5499e7246edfda0a4e4725966234ee6a7415267678937981ebeb751bd138066",
+      "sha256": "fbb2da81ccb34e9ee7ceaf13aaafec2eb4c790e5bf6a272eaba181b68d65a674",
       "bytes": 3714
     },
     {
@@ -410,7 +410,7 @@
     },
     {
       "path": "v060/scorecard.json",
-      "sha256": "6c6c5e5b5b89de0496a87c38d138c6a1e55cc04083ad8a9e61e73b1317becce4",
+      "sha256": "c53c9da65a55590748806106057e165bcf1d2a203d70e20b293e940703af8d6e",
       "bytes": 17214
     },
     {
@@ -425,13 +425,13 @@
     },
     {
       "path": "v060/supervision-score.json",
-      "sha256": "df4617edd35cd1df7b04ee5985d421082febde2dd5a31638a3bdd59d033293c2",
+      "sha256": "0955731e14c6e69db7abbfa3b067f36be2c9a6e51983f07f20b7a12bc34f79b3",
       "bytes": 1339
     },
     {
       "path": "v070/integrity.json",
-      "sha256": "dc164189f599d8c6e9a59797d34189d3636b05b434173a126b4986409b3755fa",
-      "bytes": 27560
+      "sha256": "f40b6cb55a0fae79be789d21e127606deef4b46330c3aca06cda5f5c049966e4",
+      "bytes": 27318
     }
   ]
 }
