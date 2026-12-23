@@ -1,7 +1,7 @@
 {
   "schema": "supervision-score@1",
   "joined": 5,
-  "pending": 13,
+  "pending": 15,
   "skipVsConfirm": {
     "name": "skip-advised vs confirm (R per plan)",
     "a": {
@@ -45,8 +45,8 @@
     "note": "counted, never scored on a display (docs/SPOTTING_LOG.md §25)"
   },
   "generatedFrom": {
-    "rows": 18,
-    "closed": 23,
+    "rows": 20,
+    "closed": 25,
     "pilotRows": 0,
     "pilotClosed": 8,
     "keyFormat": "engine|asset|tf|signalTime",

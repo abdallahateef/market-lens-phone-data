@@ -1,6 +1,6 @@
 {
  "version": "scorecard@v060",
- "generatedAt": "2026-12-22T12:04:39.712Z",
+ "generatedAt": "2026-12-23T11:51:29.874Z",
  "evidenceEpoch": "2026-12-11T00:00:00Z",
  "forwardFrom": "2026-12-11T00:00:00Z",
  "descriptive": true,
@@ -99,13 +99,13 @@
    },
    "forwardEvidence": {
     "trial": "#136",
-    "closedDisplay": 3,
+    "closedDisplay": 4,
     "source": "engine/data/v050/forward/H-RP-A.jsonl"
    },
    "notes": [
     "forward: not run (n 0 of 30); no forward rank",
     "history rank is validation (reused) only; the fresh-coin test (H-C, trial #142) did not confirm it: see hcEdgeVsRandom",
-    "forward n 0 here differs from the evidence reader (#136, 3, engine/data/v050/forward/H-RP-A.jsonl); both are shown"
+    "forward n 0 here differs from the evidence reader (#136, 4, engine/data/v050/forward/H-RP-A.jsonl); both are shown"
    ]
   },
   {
