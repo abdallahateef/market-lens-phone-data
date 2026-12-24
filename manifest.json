@@ -1,7 +1,7 @@
 {
   "schema": 1,
-  "generatedAt": "2026-12-23T11:51:45.732Z",
-  "commit": "a39113a314bb00b37880d36292a442d74bfcec0e",
+  "generatedAt": "2026-12-24T11:57:26.157Z",
+  "commit": "ccfe0dd07ee1b2deb165213b4f89bc55ba6e0986",
   "files": [
     {
       "path": "backtest/detector_breakout_retest@1.json",
@@ -370,7 +370,7 @@
     },
     {
       "path": "v050/forward/checkpoint.json",
-      "sha256": "ae45024da46f3f36bf2a1e2bfcc8c5a35147231d22c0cace142a4d3999b7de22",
+      "sha256": "2b7b94cf9cb7e743419e07c6509513c89f7180922a06afe47e3e22d0d0d3da32",
       "bytes": 919
     },
     {
@@ -390,12 +390,12 @@
     },
     {
       "path": "v050/status-log.json",
-      "sha256": "15055aea0001fbe480b33c8c1332420e0944d400ebed53a0ced6bc10945324dc",
-      "bytes": 68088
+      "sha256": "b749810a6d41c008d7b613d0d0f5f6aa83cdf410a01347c5f1d9e6431505571d",
+      "bytes": 71950
     },
     {
       "path": "v050/status.json",
-      "sha256": "5ce25c2245497ac5ca3769eea3a689977c4eb5421a4de2f8874a1145935961a4",
+      "sha256": "e4bf0e4bc49fde0e5fe3eafc9ba234d78c8b3617c6208063d2378b699d8d7bf1",
       "bytes": 3714
     },
     {
@@ -410,7 +410,7 @@
     },
     {
       "path": "v060/scorecard.json",
-      "sha256": "f2c52f61c0753b1dc6560e1d8bd0cba4983927ce65ee7d957cff0bfaedeb7e62",
+      "sha256": "132021c57720104f143ae1f9c4295258f80616b6f7c6861d78223d163d2cd00a",
       "bytes": 17214
     },
     {
@@ -425,13 +425,13 @@
     },
     {
       "path": "v060/supervision-score.json",
-      "sha256": "d2ca83caffeaeb418ebe4eca96a0f325329ca9bb41d18c3734c7149764c922aa",
+      "sha256": "82467f40bc3b02989b52a5ce895351a07edc2b1073722b59848f94815ec1e1a8",
       "bytes": 1339
     },
     {
       "path": "v070/integrity.json",
-      "sha256": "4981f35a1dcedba0dee7834613d8187c4ea9fdf90ec53b5c646c8f3042b5801a",
-      "bytes": 28809
+      "sha256": "8bbf0731b474ec98473927b540bb407b3f13ea59032addea896063c2a8fc1998",
+      "bytes": 28041
     }
   ]
 }

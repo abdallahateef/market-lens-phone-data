@@ -1,13 +1,13 @@
 {
  "schema": "integrity@1",
- "generatedAt": "2026-12-23T11:51:42.174Z",
+ "generatedAt": "2026-12-24T11:57:22.245Z",
  "evidenceEpoch": "2026-12-11T00:00:00Z",
  "trialClockFrom": "2026-12-07T00:00:00.000Z",
  "bar": "4h",
  "candleSource": "engine/data/cache (local candle cache; no network)",
  "baseline": {
   "source": "git HEAD",
-  "generatedAt": "2026-12-22T12:04:53.947Z",
+  "generatedAt": "2026-12-23T11:51:42.174Z",
   "rule": "committed row hashes must be a prefix of the current ledger (append-only); a sha256 change with an appended prefix is information"
  },
  "ledgers": [
@@ -58,8 +58,8 @@
    "sha256": "a6b463599464fe1d1f4928f275f6c6cc5733914915770aa8f726ff548b9c790e",
    "trialSeries": false,
    "registeredTrial": null,
-   "baselineStatus": "appended",
-   "appendedSinceBaseline": 2,
+   "baselineStatus": "unchanged",
+   "appendedSinceBaseline": 0,
    "fundingMissing": {
     "candidates": 14,
     "missing": 0,
@@ -111,8 +111,8 @@
    "sha256": "a776b647aff6d7eb1a88bfd9425601eeb7ca9cb6a0fe321f86ed40c7ee6ce71f",
    "trialSeries": true,
    "registeredTrial": true,
-   "baselineStatus": "appended",
-   "appendedSinceBaseline": 1,
+   "baselineStatus": "unchanged",
+   "appendedSinceBaseline": 0,
    "fundingMissing": {
     "candidates": 13,
     "missing": 0,
@@ -156,8 +156,8 @@
    "sha256": "8accfc7cea19bca9b3ed26bb6fbdab60ad3c8f5a7d9db039e513d46debc775eb",
    "trialSeries": true,
    "registeredTrial": true,
-   "baselineStatus": "appended",
-   "appendedSinceBaseline": 3,
+   "baselineStatus": "unchanged",
+   "appendedSinceBaseline": 0,
    "fundingMissing": {
     "candidates": 11,
     "missing": 0,
@@ -200,8 +200,8 @@
    "sha256": "ff77e2a3fd6b41f1658a66e9c52e92b9dc5939c6721cc68154aa30355b5a7eb4",
    "trialSeries": true,
    "registeredTrial": true,
-   "baselineStatus": "appended",
-   "appendedSinceBaseline": 3,
+   "baselineStatus": "unchanged",
+   "appendedSinceBaseline": 0,
    "fundingMissing": {
     "candidates": 24,
     "missing": 0,
@@ -465,40 +465,12 @@
    "series": "SEL-141",
    "id": "SEL-141|ALGO|4h|1797926400000",
    "detail": "barTime 1797926400000 is earlier than the previous candidate row (per-asset append order)"
-  },
-  {
-   "code": "ledger_appended",
-   "severity": "info",
-   "series": "DESC-SQR",
-   "id": "DESC-SQR",
-   "detail": "2 row(s) appended since the committed baseline; committed rows unchanged"
-  },
-  {
-   "code": "ledger_appended",
-   "severity": "info",
-   "series": "H-RP-A",
-   "id": "H-RP-A",
-   "detail": "1 row(s) appended since the committed baseline; committed rows unchanged"
-  },
-  {
-   "code": "ledger_appended",
-   "severity": "info",
-   "series": "H-VT1",
-   "id": "H-VT1",
-   "detail": "3 row(s) appended since the committed baseline; committed rows unchanged"
-  },
-  {
-   "code": "ledger_appended",
-   "severity": "info",
-   "series": "SEL-141",
-   "id": "SEL-141",
-   "detail": "3 row(s) appended since the committed baseline; committed rows unchanged"
   }
  ],
  "flagCounts": {
   "error": 0,
   "warn": 0,
-  "info": 30
+  "info": 26
  },
  "exitOnEntryBar": [
   {
@@ -756,7 +728,7 @@
   "H-VT1|HYPE|4h|1797134400000: the stop was not reached on the fill bar (the stored exit does not match the bar). Fill bar open 61.99, high 62.05, low 60.6, stop 59.84866379127863; rule exit null = nullR, stored -0.5884176407554298R (DOES NOT MATCH).",
   "Clock: trial clock A (2026-12-07) decides trial calls; display clock B (2026-12-11) is every display count. Pilot rows (between them) are counted, never scored.",
   "Checkpoint freshness: engine/data/forward/*.json (registry replay) was last written 2026-12-06 with no closed rows, so the committed scorecard's forward column is stale until the server's live replay is available.",
-  "Ledger checkpoint runAt 2026-12-23T11:46:05.709Z; scanned through bar 1797998400000.",
+  "Ledger checkpoint runAt 2026-12-24T11:51:31.741Z; scanned through bar 1798084800000.",
   "GOLD splice (15m): -0.1293 % at effective 2025-12-11T08:00:00.000Z (stamped 2025-12-11T08:00:00.000Z; XAUUSDT open 4217; PAXG 15m open 4222.46 at 2025-12-11T08:00:00.000Z).",
   "GOLD splice (1h): -0.1293 % at effective 2025-12-11T08:00:00.000Z (stamped 2025-12-11T08:00:00.000Z; XAUUSDT open 4217; PAXG 15m open 4222.46 at 2025-12-11T08:00:00.000Z).",
   "GOLD splice (4h): -0.1293 % at effective 2025-12-11T08:00:00.000Z (stamped 2025-12-11T08:00:00.000Z; XAUUSDT open 4217; PAXG 15m open 4222.46 at 2025-12-11T08:00:00.000Z).",
