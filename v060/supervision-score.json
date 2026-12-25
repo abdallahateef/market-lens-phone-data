@@ -1,13 +1,13 @@
 {
   "schema": "supervision-score@1",
-  "joined": 5,
-  "pending": 22,
+  "joined": 6,
+  "pending": 23,
   "skipVsConfirm": {
     "name": "skip-advised vs confirm (R per plan)",
     "a": {
       "label": "skip-advised",
-      "n": 5,
-      "meanR": -0.417
+      "n": 6,
+      "meanR": -0.514
     },
     "b": {
       "label": "confirm",
@@ -22,8 +22,8 @@
     "name": "Universal top-ranked engine vs others on the same bar",
     "a": {
       "label": "top-ranked",
-      "n": 4,
-      "meanR": -0.271
+      "n": 5,
+      "meanR": -0.417
     },
     "b": {
       "label": "others",
@@ -45,8 +45,8 @@
     "note": "counted, never scored on a display (docs/SPOTTING_LOG.md §25)"
   },
   "generatedFrom": {
-    "rows": 27,
-    "closed": 25,
+    "rows": 29,
+    "closed": 35,
     "pilotRows": 0,
     "pilotClosed": 8,
     "keyFormat": "engine|asset|tf|signalTime",

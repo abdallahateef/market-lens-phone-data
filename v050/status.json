@@ -1,5 +1,5 @@
 {
- "asOf": "2026-12-24T11:57:07.535Z",
+ "asOf": "2026-12-25T11:51:18.774Z",
  "forwardFrom": "2026-12-07T00:00:00.000Z",
  "evidenceEpoch": "2026-12-11T00:00:00Z",
  "rows": [
@@ -9,7 +9,7 @@
    "clock": "A (trial clock since 2026-12-07)",
    "n": 7,
    "nDisplay": 4,
-   "open": 6,
+   "open": 7,
    "nEffWeeks": 3,
    "nRequired": 150,
    "status": "collecting (n 7 of 150)",
@@ -35,7 +35,7 @@
     ]
    },
    "note": "RP crypto 4h forward candidates (H-RP-A ledger)",
-   "ledgerSha256": "a776b647aff6d7eb1a88bfd9425601eeb7ca9cb6a0fe321f86ed40c7ee6ce71f",
+   "ledgerSha256": "2d6ad0144b6b94736d7f5dadfa4cc2e6f45d515ccc3158ec6e50ca8ab1df4deb",
    "ledgerNote": "n_eff = distinct calendar weeks (plan §4.2 / amendment 2)"
   },
   {
@@ -61,12 +61,12 @@
    "trial": 138,
    "registered": true,
    "clock": "A (trial clock since 2026-12-07)",
-   "n": 8,
-   "nDisplay": 7,
-   "open": 3,
-   "nEffWeeks": 3,
+   "n": 16,
+   "nDisplay": 15,
+   "open": 0,
+   "nEffWeeks": 4,
    "nRequired": 150,
-   "status": "collecting (n 8 of 150)",
+   "status": "collecting (n 16 of 150)",
    "pilot": {
     "label": "v0.6 pilot (pre-epoch)",
     "closed": 1,
@@ -79,7 +79,7 @@
     ]
    },
    "note": "H-VT1 thrust forward candidates (H-VT1 ledger)",
-   "ledgerSha256": "8accfc7cea19bca9b3ed26bb6fbdab60ad3c8f5a7d9db039e513d46debc775eb",
+   "ledgerSha256": "0ba9fe4ae604adf0ee8ef8e422a7c6711d3ebe80bb3d43619481e5ca86a73105",
    "ledgerNote": "n_eff = distinct calendar weeks (plan §4.2 / amendment 2)"
   },
   {
@@ -124,19 +124,19 @@
    "trial": 141,
    "registered": true,
    "clock": "A (trial clock since 2026-12-07)",
-   "n": 1,
-   "nDisplay": 1,
+   "n": 2,
+   "nDisplay": 2,
    "open": 0,
-   "nEffWeeks": 1,
+   "nEffWeeks": 2,
    "nRequired": 150,
-   "status": "collecting (n 1 of 150)",
+   "status": "collecting (n 2 of 150)",
    "pilot": {
     "label": "v0.6 pilot (pre-epoch)",
     "closed": 0,
     "outcomes": []
    },
    "note": "technique selector ledger (SEL-141); no-trade rows are not trades",
-   "ledgerSha256": "ff77e2a3fd6b41f1658a66e9c52e92b9dc5939c6721cc68154aa30355b5a7eb4",
+   "ledgerSha256": "62db836bc2baedef6b99fe8b92bb73159ccf493f7cda750c39d559c532bd1af1",
    "ledgerNote": "n_eff = distinct calendar weeks (plan §4.2 / amendment 2)"
   }
  ],
