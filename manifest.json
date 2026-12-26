@@ -1,7 +1,7 @@
 {
   "schema": 1,
-  "generatedAt": "2026-12-25T11:51:38.949Z",
-  "commit": "be5671f9e2ed329bc800941b4cee77f8f815c1d6",
+  "generatedAt": "2026-12-26T11:21:53.208Z",
+  "commit": "3390f70b7892d2d8607887c84484d9985676b996",
   "files": [
     {
       "path": "backtest/detector_breakout_retest@1.json",
@@ -345,8 +345,8 @@
     },
     {
       "path": "v050/forward/DESC-BRR.jsonl",
-      "sha256": "7b455e49d0d6ceba2cfca75f8f796d369f8d598548bcee41057935591fd905af",
-      "bytes": 3885
+      "sha256": "dd6578f79a38f60e4d16a426163e7c6bcdbc2bf4b6c954eb4d794bf43317da41",
+      "bytes": 5996
     },
     {
       "path": "v050/forward/DESC-SQR.jsonl",
@@ -370,7 +370,7 @@
     },
     {
       "path": "v050/forward/checkpoint.json",
-      "sha256": "42509603918a687f08b4780b89e239e4720c51662c7bbe0b2fed3bff2c322f67",
+      "sha256": "432576822dbc230f033f76c11ed3e70ab23265840416df4324c244ab5398f05c",
       "bytes": 919
     },
     {
@@ -390,12 +390,12 @@
     },
     {
       "path": "v050/status-log.json",
-      "sha256": "1be43772f3432378f6d6b88ce43220c87a8afbc8933f924bb621c56ff142c187",
-      "bytes": 75815
+      "sha256": "aa5f276537d49ce8616db9ecdfab12e0a61c3782b00860f03a90c39740aaf900",
+      "bytes": 79680
     },
     {
       "path": "v050/status.json",
-      "sha256": "4845970409879c5e0aebfb88ff1c1bc29d1b661fec8c802c9507d33441aa2057",
+      "sha256": "5cd06c902448a052354ffed277450872bf8ade3f9e30a57c98025aa40d6dc148",
       "bytes": 3717
     },
     {
@@ -410,7 +410,7 @@
     },
     {
       "path": "v060/scorecard.json",
-      "sha256": "1b94b3e47ffc5a0453d7cee27aef7b175a040f4f807656bc579169d1c174b4ac",
+      "sha256": "cc32654fd2f77161aaf306d08549fd4fddacf07b9f735601d738b4b3af0e3c5f",
       "bytes": 17216
     },
     {
@@ -425,13 +425,13 @@
     },
     {
       "path": "v060/supervision-score.json",
-      "sha256": "c8d7aa2f261cbb77c6a3f5ac342d20a877411f90e48d14fb354b983db9ebbb24",
+      "sha256": "2374d88119677876e5f8b73b4afdc2a2f99bd3e8abcd69f4ffb519cf617e2541",
       "bytes": 1339
     },
     {
       "path": "v070/integrity.json",
-      "sha256": "0dcffbe8d14376e14e22ffee45e74b823931966bbc8606c2cead1af61d610830",
-      "bytes": 35026
+      "sha256": "d5dbf1c81a29fbd1b4d25963ae8717169189527a4b0017acfd30564099e8bdf1",
+      "bytes": 34620
     }
   ]
 }
